@@ -1,0 +1,211 @@
+﻿--------------- strings=34 language=german
+---------------
+Es gibt keinen Grund zurückzugehen.
+	Ich werde nach Mary suchen....<SEPARATORB>
+---------------
+Die Straße ist blockiert. Auf diesem
+	Weg komm' ich nicht weiter.
+
+Auf diesem Weg schaffe ich's nicht
+	zum Park. Ich muss einen anderen
+	Weg finden.<SEPARATORB>
+---------------
+Etwas entlang der Straße ist
+	eingestürzt. Auf diesem Weg
+	komm' ich nicht weiter.
+
+Auf diesem Weg schaffe ich's nicht
+	zum Park. Ich muss einen anderen
+	Weg finden.<SEPARATORB>
+---------------
+Tot ... könnte es diese Kreatur
+	gewesen sein ... ?
+
+Was geht in dieser Stadt vor...?<SEPARATORB>
+---------------
+Es ist etwas darauf geschrieben.
+
+Schade, dass ich's nicht lesen kann,
+	weil die Oberfläche abgerieben
+	wurde.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Reste des <HIDDEN-TEXT>XXXX<HIDDEN-TEXT> Sumpfes
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Die <HIDDEN-TEXT>XX Met<HIDDEN-TEXT>er Land, die dieses
+	Monume<HIDDEN-TEXT>nt umgeb<HIDDEN-TEXT>en, waren
+	ursprünglich Sumpf, der aber
+	später aufg<HIDDEN-TEXT>efüllt wur<HIDDEN-TEXT>de.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Vo<HIDDEN-TEXT>n alt<HIDDEN-TEXT>ers her w<HIDDEN-TEXT>urde die<HIDDEN-TEXT>ser
+	Sumpf Blutsumpf genannt, weil
+	die <HIDDEN-TEXT>Scharfric<HIDDEN-TEXT>hter hier das
+	Was<HIDDEN-TEXT>ser aus<HIDDEN-TEXT>gossen, in dem sie
+	ihre Hin<HIDDEN-TEXT>richtungswerkze<HIDDEN-TEXT>uge
+	gewaschen hatten.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Vielleicht ist das d<HIDDEN-TEXT>er Grund,<HIDDEN-TEXT>
+	<HIDDEN-TEXT>wa<HIDDEN-TEXT>rum viele Le<HIDDEN-TEXT>ute behaupte<HIDDEN-TEXT>n,
+	in dieser Gegend G<HIDDEN-TEXT>espenster<HIDDEN-TEXT>
+	<HIDDEN-TEXT>gesehe<HIDDEN-TEXT>n zu haben.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Reste des <HIDDEN-TEXT>XXXX<HIDDEN-TEXT> Sumpfes
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Die <HIDDEN-TEXT>XX Met<HIDDEN-TEXT>er Land, die dieses
+	Monume<HIDDEN-TEXT>nt umgeb<HIDDEN-TEXT>en, waren
+	ursprünglich Sumpf, der aber
+	später aufg<HIDDEN-TEXT>efüllt wur<HIDDEN-TEXT>de.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Vo<HIDDEN-TEXT>n alt<HIDDEN-TEXT>ers her w<HIDDEN-TEXT>urde die<HIDDEN-TEXT>ser
+	Sumpf Blutsumpf genannt, weil
+	die <HIDDEN-TEXT>Scharfric<HIDDEN-TEXT>hter hier das
+	Was<HIDDEN-TEXT>ser aus<HIDDEN-TEXT>gossen, in dem sie
+	ihre Hin<HIDDEN-TEXT>richtungswerkze<HIDDEN-TEXT>uge
+	gewaschen hatten.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Vielleicht ist das d<HIDDEN-TEXT>er Grund,<HIDDEN-TEXT>
+	<HIDDEN-TEXT>wa<HIDDEN-TEXT>rum viele Le<HIDDEN-TEXT>ute behaupte<HIDDEN-TEXT>n,
+	in dieser Gegend G<HIDDEN-TEXT>espenster<HIDDEN-TEXT>
+	<HIDDEN-TEXT>gesehe<HIDDEN-TEXT>n zu haben.<SEPARATORB>
+---------------
+Ich kann jetzt nicht entkommen.
+
+Es ist gefährlich, dem Monster
+	den Rücken zuzukehren.<SEPARATORB>
+---------------
+Oh...
+---------------
+Ist es tot? 
+	Was zum Teufel ist es?
+---------------
+Es ist nicht menschlich...
+---------------
+Oh ja.
+---------------
+...dieses Ding kaputt?
+---------------
+Ja..........Ich bi............
+	Komm' .....................s...
+---------------
+....... ....................... dic......
+---------------
+......... .....................get.............
+---------------
+Jam.........
+---------------
+Was zum ...?
+---------------
+Ich nehme es trotzdem besser mit. 
+	Ich könnte es brauchen.
+---------------
+Ich habe den <COLOR-GREEN>Schlüssel zum
+	Apartment<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ich habe den <COLOR-GREEN>Schlüssel zum
+	Apartment<COLOR-WHITE> benutzt.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Ich werde alles niederschreiben,
+	was ich bisher erfahren habe.
+	Vielleicht hilft dir das irgendwie.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Wenn du dies liest, dann bin ich
+	wahrscheinlich tot.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Ich sah die Dämonen. Ich bin
+	sicher, dass sie da waren. Aber
+	mein Freund sagt, er hätte
+	nichts gesehen. Wenn das
+	stimmt, heißt das, dass ich sie
+	mir nur eingebildet habe?
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Aber, ob der menschenfressende
+	Dämon echt war oder eine Art
+	von Halluzination, ein Traumbild
+	meines Geistes... eines weiß ich
+	ganz sicher: Ich bin jenseits
+	aller Hoffnung.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Es scheint, dass sie von Licht
+	angezogen werden. Daher sind
+	Menschen, die Licht brauchen,
+	um sehen zu können, ihre
+	natürliche Beute. Sie reagieren
+	auch sehr stark auf Geräusche.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Wenn du am Leben bleiben willst,
+	dann bleibst du am besten im
+	Dunkeln sitzen und bist still.
+	Aber selbst das wird dich
+	wahrscheinlich nicht schützen.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Wenn du versuchst, gegen sie zu
+	kämpfen, dann ist es ganz wichtig,
+	dass du dich entspannst. Es ist
+	gefährlich, eine Waffe abzufeuern,
+	wenn du verrückt bist vor Angst.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Ziele gut und betätige dann den
+	Abzug. Und vergiss nicht, sie
+	fertig zu machen. Ich glaube,
+	dass die meisten dieser Kreaturen
+	getötet werden können, auch
+	wenn sie mehr wegstecken als
+	Menschen.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Lauf weg.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Lauf weg! Lauf weg! Lauf weg!
+	Lauf weg! Lauf weg! Lauf weg!
+	Lauf weg! Lauf weg! Lauf weg!<SEPARATORB>
+---------------
+Da liegt ein Notizblock auf dem
+	Boden.<SEPARATORB>
+---------------
+Ein zerrissenes Notizblatt liegt
+	auf dem Boden.<SEPARATORB>
+---------------
+Sind diese Flecken... Blut!?
+---------------
+Dieser Schatten gerade eben...
+---------------
+Dieser Schatten gerade
+	eben beunruhigt mich.
+	Was war das...?<SEPARATORB>
+---------------
+Die Tür, die in Dunkelheit erwacht
+	und sich in Alpträume öffnet.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Oder vielleicht bist du ein Narr.
+	Die Wahrheit verrät die Menschen
+	im allgemeinen.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Ein Teil dieses Abgrunds ist
+	in der alten Gesellschaft.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Der Schlüssel zur
+	Gesellschaft liegt im Park.
+	Zu Füßen der betenden Frau,
+	unter der Erde, in einem Kasten.
+	Um ihn zu öffnen, brauche
+	ich einen Schraubenschlüssel.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Mein Patient hat ihn dort vergraben.
+	Ich wusste es, habe aber nichts
+	unternommen. Ich war beunruhigt,
+	so ein Ding in der Nähe zu haben.
+	Ich suchte nicht nach der Wahrheit,
+	ich suchte nach Ruhe und
+	Gelassenheit.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Ich habe auch dieses Ding gesehen.
+	Ich floh, aber das Museum
+	war auch abgeriegelt.
+	Jetzt wagt niemand mehr,
+	sich diesem Platz zu nähern.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Wenn du immer noch
+	weitermachen willst,
+	James,
+	dann bete ich zu Gott, dass er
+	deiner ewiger Seele gnädig ist.<SEPARATORB>
+---------------
+Ich habe einen <COLOR-GREEN>Schraubenschlüssel<COLOR-WHITE>.<SEPARATORB>

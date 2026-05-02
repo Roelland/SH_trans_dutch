@@ -1,0 +1,64 @@
+﻿--------------- strings=11 language=german
+---------------
+Da liegt ein Fetzen Papier auf
+	dem Boden.
+
+Es ist nur Gekritzelt...
+	Hm, da steht etwas.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Sie ist ein engel keiner weiß es nur
+	ich kann die Dame der Tür sehen sie
+	können nicht über ihre Fadenbrücke
+	gehen sie fallen durch die schwere
+	ihrer verbrechen.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Wie aufgedunsene und hässliche
+	leichen ihre sünden sie vernichtet
+	sie sünde und sünder gleichermaßen
+	sie rettet mich sie ist ein engel.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Sie ist ein engel keiner weiß es nur
+	ich kann die Dame der Tür sehen sie
+	können nicht über ihre Fadenbrücke
+	gehen sie fallen durch die schwere
+	ihrer verbrechen.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Wie aufgedunsene und hässliche
+	leichen ihre sünden sie vernichtet
+	sie sünde und sünder gleichermaßen
+	sie rettet mich sie ist ein engel.<SEPARATORB>
+---------------
+Ich habe den <COLOR-GREEN>Kupferring<COLOR-WHITE> auf die
+	"Hand" der Frau im Gemälde gelegt.<SEPARATORB>
+---------------
+Ich habe den <COLOR-GREEN>Bleiring<COLOR-WHITE> auf die "Hand"
+	der Frau im Gemälde gelegt.<SEPARATORB>
+---------------
+Ich drücke auf die Knöpfe, aber
+	der Aufzug rührt sich nicht.<SEPARATORB>
+---------------
+An der Tür ist das Gemälde
+	einer Frau.
+
+Bizarrerweise erscheint die Hand
+	auf dem Gemälde in 3-D und
+	steht hervor.<SEPARATORB>
+---------------
+Ich drücke die Taste,
+	aber nichts passiert.<SEPARATORB>
+---------------
+Auf dem Bett liegt ein Stück Papier.
+
+Es steht etwas drauf, aber es ist
+	zu dunkel, um es lesen zu können.<SEPARATORB>
+---------------
+Hier sind leere
+	Medikamentflaschen.
+	Hat Maria die genommen?
+
+Ist Maria jetzt auch krank...?<SEPARATORB>
+---------------
+Maria ist nicht hier...
+	Wo könnte sie hingegangen sein?<SEPARATORB>
+---------------
+Hier gibt's nichts Nützliches.<SEPARATORB>

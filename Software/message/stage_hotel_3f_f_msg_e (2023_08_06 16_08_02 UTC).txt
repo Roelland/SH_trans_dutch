@@ -1,0 +1,145 @@
+﻿--------------- strings=61 language=english
+---------------
+I push the button but nothing
+	happens.<SEPARATORB>
+---------------
+There's a VCR here.
+	It looks like I'll be able to use it.<SEPARATORB>
+---------------
+I took a video tape from the VCR.<SEPARATORB>
+---------------
+I used the <COLOR-GREEN>hotel stairway key<COLOR-WHITE>.<SEPARATORB>
+---------------
+I used the <COLOR-GREEN>key to room 312<COLOR-WHITE>.<SEPARATORB>
+---------------
+Are you taping again?
+	C'mon...
+---------------
+I don't know why, but I just
+	love it here.
+---------------
+It's so peaceful.
+---------------
+You know what I heard?
+---------------
+This whole area used to be a
+	sacred place.
+---------------
+I think I can see why.
+---------------
+It's too bad we have to leave...
+---------------
+Please promise you'll take me
+	again, James. 
+---------------
+Mary...
+---------------
+So there you are, James.
+---------------
+Did you get the letter?
+	Did you find Mary?
+---------------
+If not, let's get going already.
+---------------
+Okay?
+---------------
+Mary's gone.
+---------------
+She's dead.
+---------------
+Liar!
+---------------
+That's a lie!
+---------------
+No, that's not true...
+---------------
+She... she died 'cause she was sick?
+---------------
+No.
+---------------
+I killed her.
+---------------
+You killer!
+---------------
+Why'd you do it?!
+	I hate you!!
+---------------
+I want her back! 
+	Give her back to me!
+---------------
+I knew it!
+	You didn't care about her!
+---------------
+I hate you, James!
+	I hate you! I hate you! I hate you!
+---------------
+She was always waiting for you...
+	Why? Why...
+---------------
+I'm sorry...
+---------------
+The Mary you know isn't here.
+---------------
+Laura, I'm sorry.
+---------------
+James.
+	Where are you?
+---------------
+I'm waiting.
+	I'm waiting for you.
+---------------
+Please come to me.
+---------------
+Do you hate me?
+---------------
+Is that why you won't come?
+---------------
+That voice...
+---------------
+Please, hurry...
+---------------
+Are you lost?
+---------------
+I'm near.
+	I'm waiting nearby, James.
+---------------
+Please...
+	I want to see you, James.
+---------------
+Can't you hear me?
+---------------
+James...
+	Please, James...
+---------------
+James... James... James...
+---------------
+There's a television here.
+	Even when it's plugged in,
+	all I get is snow.<SEPARATORB>
+---------------
+There's nothing to see.<SEPARATORB>
+---------------
+I don't need the VCR anymore.<SEPARATORB>
+---------------
+There's nothing interesting written
+	in the memo book.<SEPARATORB>
+---------------
+There's a painting hanging
+	on the wall. It looks like a
+	landscape of this area.<SEPARATORB>
+---------------
+Sorry... Ah...
+---------------
+Who...who are you..?
+---------------
+Have you seen a little girl around here?
+---------------
+Short, black hair...
+---------------
+What are you talking about...?
+---------------
+Anyway, listen...
+---------------
+Have you seen my wife...her name's Mary?
+---------------
+Aaarrgghhh!!!

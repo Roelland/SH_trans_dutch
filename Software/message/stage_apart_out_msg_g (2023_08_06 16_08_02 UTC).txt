@@ -1,0 +1,110 @@
+﻿--------------- strings=9 language=german
+---------------
+Was ist das...
+	Ah, so'n Klatschmagazin.
+
+<CENTER-PARAGRAPH><COLOR-BLUE> Die Polizei gab heute bekannt,
+	dass Walter Sullivan, der am 18.
+	dieses Monats für den brutalen
+	Mord an Billy Locane und seiner
+	Schwester Miriam verhaftet
+	worden war, am Morgen des 22.
+	in seiner Gefängniszelle
+	Selbstmord beging.
+
+<CENTER-PARAGRAPH><COLOR-BLUE> Laut Polizeibericht stach sich
+	Sullivan mit einem Suppenlöffel in
+	den Hals und durchtrennte dabei
+	die Halsschlagader.
+	 Als der Wärter ihn fand, war
+	Sullivan bereits an Blutverlust
+	gestorben. Der Löffel steckte
+	5 cm tief in seinem Hals.
+
+<CENTER-PARAGRAPH><COLOR-BLUE> Ein alter Schulfreund von Walter
+	Sullivan aus dessen Heimatstadt
+	Pleasant River sagte: "Er sah
+	nicht wie einer aus, der Kinder
+	umbringen würde.
+
+<CENTER-PARAGRAPH><COLOR-BLUE> Aber ich erinnere mich, dass er
+	kurz vor seiner Verhaftung alle
+	möglichen seltsamen Sachen
+	sagte, wie z. B. 'Er versucht, mich
+	zu töten. Er versucht, mich zu
+	bestrafen. Das Monster... der
+	rote Teufel. Vergib mir. Ich hab's
+	getan, aber ich war's nicht!'."
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Der Schulfreund fügte dann hinzu:
+	"Wenn ich jetzt so drüber
+	nachdenke, war er wohl ein
+	bisschen durchgedreht.".<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE> Die Polizei gab heute bekannt,
+	dass Walter Sullivan, der am 18.
+	dieses Monats für den brutalen
+	Mord an Billy Locane und seiner
+	Schwester Miriam verhaftet
+	worden war, am Morgen des 22.
+	in seiner Gefängniszelle
+	Selbstmord beging.
+
+<CENTER-PARAGRAPH><COLOR-BLUE> Laut Polizeibericht stach sich
+	Sullivan mit einem Suppenlöffel in
+	den Hals und durchtrennte dabei
+	die Halsschlagader.
+	 Als der Wärter ihn fand, war
+	Sullivan bereits an Blutverlust
+	gestorben. Der Löffel steckte
+	5 cm tief in seinem Hals.
+
+<CENTER-PARAGRAPH><COLOR-BLUE> Ein alter Schulfreund von Walter
+	Sullivan aus dessen Heimatstadt
+	Pleasant River sagte: "Er sah
+	nicht wie einer aus, der Kinder
+	umbringen würde.
+
+<CENTER-PARAGRAPH><COLOR-BLUE> Aber ich erinnere mich, dass er
+	kurz vor seiner Verhaftung alle
+	möglichen seltsamen Sachen
+	sagte, wie z. B. 'Er versucht, mich
+	zu töten. Er versucht, mich zu
+	bestrafen. Das Monster... der
+	rote Teufel. Vergib mir. Ich hab's
+	getan, aber ich war's nicht!'."
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Der Schulfreund fügte dann hinzu:
+	"Wenn ich jetzt so drüber
+	nachdenke, war er wohl ein
+	bisschen durchgedreht.".<SEPARATORB>
+---------------
+Die Tür lässt sich nicht öffnen.
+
+Es kommt mir vor, als würde
+	etwas von der anderen Seite
+	dagegen drücken.<SEPARATORB>
+---------------
+Müll,
+	kann ich nicht brauchen.<SEPARATORB>
+---------------
+Auf der anderen Seite der Tür gibt
+	es keine Nottreppe.
+
+Ob sie beim Bau des
+	Nachbargebäudes abgerissen wurde?
+
+Ich glaube, ich kann in das Gebäude
+	nebenan gelangen, wenn ich durch
+	das Fenster vor mir steige.<SEPARATORB>
+---------------
+Ich habe eine <COLOR-GREEN>Münze [Schlange]<COLOR-WHITE>.<SEPARATORB>
+---------------
+Der Müllsack ist zerrissen und
+	der Inhalt überall verstreut.<SEPARATORB>
+---------------
+Ich habe eine <COLOR-GREEN>Münze [Alter Mann]<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ich glaube, ich sehe mich in dieser
+	Wohnung noch etwas um.
+	Etwas stimmt hier nicht.<SEPARATORB>

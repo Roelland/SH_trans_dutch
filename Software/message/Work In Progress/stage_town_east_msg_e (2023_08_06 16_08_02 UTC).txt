@@ -1,0 +1,189 @@
+﻿--------------- strings=34 language=english
+---------------
+There's no reason to go back.
+	I'm going to look for Mary...<SEPARATORB>
+---------------
+The road is blocked.
+	I can't go any further this way.
+
+I can't make it to the park this
+	way. I'll have to find another way.<SEPARATORB>
+---------------
+There's been a cave-in on the
+	road. I can't go any further this way.
+
+I can't make it to the park this
+	way. I'll have to find another way.<SEPARATORB>
+---------------
+Dead... Could it have been
+	that creature?
+
+What's going on in this town?<SEPARATORB>
+---------------
+Something is written on it.
+
+Too bad I can't read it because the
+	surface has been rubbed away.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Remains of <HIDDEN-TEXT>XXXX<HIDDEN-TEXT> Swamp
+
+<CENTER-PARAGRAPH><COLOR-BLUE>The <HIDDEN-TEXT>x met<HIDDEN-TEXT>ers of land surroun<HIDDEN-TEXT>ding<HIDDEN-TEXT>
+	<HIDDEN-TEXT>th<HIDDEN-TEXT>is monument was originally
+	swamp, but was later fil<HIDDEN-TEXT>led in.<HIDDEN-TEXT>
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Fr<HIDDEN-TEXT>om lo<HIDDEN-TEXT>ng ago, t<HIDDEN-TEXT>he swamp wa<HIDDEN-TEXT>s
+	nicknamed Blood Swamp because
+	the <HIDDEN-TEXT>execution<HIDDEN-TEXT>ers poured the wat<HIDDEN-TEXT>er<HIDDEN-TEXT>
+	<HIDDEN-TEXT>u<HIDDEN-TEXT>sed to wash the ex<HIDDEN-TEXT>ecution to<HIDDEN-TEXT>ols
+	in here.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Perhaps it's fo<HIDDEN-TEXT>r that reason t<HIDDEN-TEXT>hat
+	many pe<HIDDEN-TEXT>ople clai<HIDDEN-TEXT>m to have s<HIDDEN-TEXT>een<HIDDEN-TEXT>
+	<HIDDEN-TEXT>ghosts i<HIDDEN-TEXT>n the area.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Remains of <HIDDEN-TEXT>XXXX<HIDDEN-TEXT> Swamp
+
+<CENTER-PARAGRAPH><COLOR-BLUE>The <HIDDEN-TEXT>x met<HIDDEN-TEXT>ers of land surroun<HIDDEN-TEXT>ding<HIDDEN-TEXT>
+	<HIDDEN-TEXT>th<HIDDEN-TEXT>is monument was originally
+	swamp, but was later fil<HIDDEN-TEXT>led in.<HIDDEN-TEXT>
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Fr<HIDDEN-TEXT>om lo<HIDDEN-TEXT>ng ago, t<HIDDEN-TEXT>he swamp wa<HIDDEN-TEXT>s
+	nicknamed Blood Swamp because
+	the <HIDDEN-TEXT>execution<HIDDEN-TEXT>ers poured the wat<HIDDEN-TEXT>er<HIDDEN-TEXT>
+	<HIDDEN-TEXT>u<HIDDEN-TEXT>sed to wash the ex<HIDDEN-TEXT>ecution to<HIDDEN-TEXT>ols
+	in here.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Perhaps it's fo<HIDDEN-TEXT>r that reason t<HIDDEN-TEXT>hat
+	many pe<HIDDEN-TEXT>ople clai<HIDDEN-TEXT>m to have s<HIDDEN-TEXT>een<HIDDEN-TEXT>
+	<HIDDEN-TEXT>ghosts i<HIDDEN-TEXT>n the area.<SEPARATORB>
+---------------
+I can't escape right now.
+
+It's dangerous to turn my back on this monster.<SEPARATORB>
+---------------
+Oh...
+---------------
+Is it dead? 
+	What the hell is it?
+---------------
+It's not human...
+---------------
+Oh yeah.
+---------------
+This thing broken?
+---------------
+Ja.......... I'm........e...
+	Come to .....................s...
+---------------
+..............ting f................
+---------------
+.............id you k.............
+---------------
+Jam.......
+---------------
+What the...
+---------------
+I'd better take it anyway. 
+	I might need it.
+---------------
+I got the <COLOR-GREEN>apartment gate key<COLOR-WHITE>.<SEPARATORB>
+---------------
+I used the <COLOR-GREEN>apartment gate key<COLOR-WHITE>.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>I'm going to write everything that
+	I've learned so far. Maybe that will
+	help you out somehow.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>If you're reading this, 
+	it probably means I'm
+	already dead.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>I saw those demons. They were
+	there, I'm certain. But my friend
+	says he didn't see anything.
+	If that's true, does that mean
+	that what I saw was an illusion?
+
+<CENTER-PARAGRAPH><COLOR-BLUE>But whether that demon that
+	ate human beings was real, or
+	whether it was just some kind
+	of hallucination that my mind
+	dreamed up, one thing I know
+	for sure is that I'm beyond all
+	hope.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>It seems that they're attracted to
+	light. That's why people who need
+	light to see are their natural prey.
+	They also react strongly to sound.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>If you want to go on living,
+	you'd be better off just sitting
+	in the dark and staying quiet.
+	But even that probably won't
+	save you.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>If you're going to try to fight them,
+	the most important thing is to relax.
+	It's dangerous to fire a gun while
+	you're all crazy with fear.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Take good aim, and then squeeze
+	the trigger. And don't forget to
+	finish them off. I think most of
+	those creatures can be killed,
+	even if they are tougher than
+	people.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Run away.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Run away! Run away! Run away!
+	Run away! Run away! Run away!
+	Run away! Run away! Run away!<SEPARATORB>
+---------------
+There's a memo pad on the ground.<SEPARATORB>
+---------------
+A torn memo page is on the ground.<SEPARATORB>
+---------------
+Are these marks... blood!?
+---------------
+That shadow just now...
+---------------
+That shadow just now bothers me.
+	What was that?<SEPARATORB>
+---------------
+<COLOR-BLUE>The door that wakes in darkness,
+	opening into nightmares.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Or perhaps you are a fool.
+	The truth usually betrays people.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>A part of that abyss is
+	in the old society.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>The key to the society
+	is in the park.
+	At the foot of the praying
+	woman, inside of the ground,
+	inside of a box.
+	To open it, I need a wrench.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>My patient buried it there.
+	I knew, but did nothing.
+	It made me uneasy to have
+	such a thing near.
+	I wasn't looking for the truth,
+	I was looking for tranquility.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>I also saw that thing.
+	I fled, but the museum
+	was sealed as well.
+	Now, no one dares to
+	approach that place.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>If you still do not wish to stop,
+	James,
+	I pray to the Lord to have
+	mercy on your eternal soul.<SEPARATORB>
+---------------
+I got a <COLOR-GREEN>wrench<COLOR-WHITE>.<SEPARATORB>

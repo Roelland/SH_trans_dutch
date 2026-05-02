@@ -1,0 +1,75 @@
+﻿--------------- strings=16 language=english
+---------------
+I can't hear anything anymore.<SEPARATORB>
+---------------
+The title is "Crimson Ceremony"
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Speak.
+	I am the Crimson One.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>The lies and the mist are
+	not they but I.
+	You all know that I am One.
+	Yes, and the One is I.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Believers hearken to me!
+	Twenty score men and
+	seven thousand beasts.
+	Heed my words and speaketh them
+	to all, that they shall ever be
+	obeyed even under the light of
+	the proud and merciless sun.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>I shall bring down bitter vengeance
+	upon thee and thou shalt suffer
+	my eternal wrath.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>The beauty of the withering flower
+	and the last struggles of the dying
+	man, they are my blessings.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Thou shalt ever call upon me and
+	all that is me in the place that is
+	silent.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Oh, proud fragrance of life which
+	flies towards the heart. Oh Cup
+	which brims with the whitest of
+	wine, it is in thee that all begins.<SEPARATORB>
+---------------
+I got a <COLOR-GREEN>book: "Crimson Ceremony"<COLOR-WHITE>.<SEPARATORB>
+---------------
+Mary's going to die?
+	You... you must be joking...
+---------------
+I'm very sorry.
+---------------
+But you're a doctor!
+	It's your job to heal people!
+---------------
+How can you just let her die!?
+---------------
+Please, calm down.
+---------------
+As her doctor, I promise I'll do
+	what I can.
+---------------
+But... there's still no effective
+	treatment for her condition.
+---------------
+How long does she have?
+---------------
+I'm afraid I'm not sure.
+---------------
+Three years at most.
+	Perhaps six months...
+---------------
+It's impossible to say with
+	certainty.
+---------------
+There's a book here.
+	It doesn't look like it will be
+	of any particular use.<SEPARATORB>
+---------------
+Tourist brochures are lined up here.
+	I'm not interested in them right now.<SEPARATORB>

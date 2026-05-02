@@ -1,0 +1,48 @@
+﻿--------------- strings=10 language=german
+---------------
+Da drin stöber' ich lieber nicht
+	herum. Ich glaub' nicht, dass
+	ich sehen will, was drin ist.<SEPARATORB>
+---------------
+Da ist ein Loch im Fußboden.
+	Ich kann keinen Boden sehen.
+
+Wie weit führt das...?
+
+Wirst du hinuntergehen?<SELECT-YES-OR-NO>
+---------------
+Noch ein Loch... Muss ich
+	wirklich hinunterspringen..?
+
+Wirst du hinuntergehen?<SELECT-YES-OR-NO>
+---------------
+Sieht aus, als wäre das Schloss
+	kaputt. Ich kann sie nicht öffnen.
+
+Als ich mich der Tür nähere,
+	dringt schon der Hauch eines
+	üblen Geruchs heraus.<SEPARATORB>
+---------------
+Die Leiche riecht ekelerregend
+	nach fauligem Fleisch.<SEPARATORB>
+---------------
+Diese Leiche...stammt sie aus
+	diesem Loch?<SEPARATORB>
+---------------
+...Hat sich das gerade bewegt
+	oder habe ich mir das nur
+	eingebildet?<SEPARATORB>
+---------------
+......Mein Gott.
+	In dem Loch...
+
+...Das hab' ich nicht gesehen.<SEPARATORB>
+---------------
+Ein abscheulicher Gestank
+	kommt aus dem Loch.<SEPARATORB>
+---------------
+Da ist etwas in dem Loch.
+	Es sieht aus wie...
+
+Völlig zerstückelt...nein, ich k-kann,
+	ich kann nicht mehr hinsehen...<SEPARATORB>

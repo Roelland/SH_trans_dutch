@@ -1,0 +1,58 @@
+﻿--------------- strings=24 language=german
+---------------
+Mama!
+---------------
+Mama, ich habe nach dir gesucht.
+---------------
+Jetzt bist nur noch du übrig.
+---------------
+Vielleicht... Vielleicht kann ich
+	mich dann ausruhen.
+---------------
+Mama, warum rennst du denn weg?
+---------------
+Du bist nicht Mama.
+---------------
+Du bist es...
+	Es, es tut mir leid...
+---------------
+Angela, nicht....
+---------------
+Danke, dass du mich gerettet hast...
+---------------
+Aber ich wünschte, du hättest es
+	nicht getan.
+---------------
+Sogar Mama sagte es....
+---------------
+Ich hab verdient, was passiert ist...
+---------------
+Nein, Angela, das stimmt nicht!
+---------------
+Nein. Bedaure mich nicht.
+	Ich bin es nicht wert...
+---------------
+Oder vielleicht meinst du,
+	du könntest mich retten?
+	Wirst du mich lieben?
+---------------
+Dich um mich kümmern? 
+	Alle meine Schmerzen heilen?
+---------------
+Genau das hab ich mir gedacht.
+---------------
+James.
+	Gib mir das Messer wieder.
+---------------
+Nein ... Das werde ich nicht tun.
+---------------
+Hebst du es für dich selbst auf?
+---------------
+Für mich? Nein... ich würde
+	nie Selbstmord begehen...
+---------------
+Es ist höllisch heiß hier drinnen.
+---------------
+Du siehst es auch?
+---------------
+Für mich ist es immer so.

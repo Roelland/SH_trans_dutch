@@ -1,0 +1,13 @@
+﻿--------------- strings=6 language=german
+---------------
+Sie lief hier entlang.
+---------------
+Gibt es einen anderen Weg?
+---------------
+Ja, es gibt einen anderen.
+---------------
+Durch diese Tür hier.
+---------------
+Zwecklos. Sie ist verschlossen.
+---------------
+James, du kommst da nicht durch.

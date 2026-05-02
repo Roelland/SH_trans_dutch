@@ -1,0 +1,325 @@
+﻿--------------- strings=38 language=german
+---------------
+<COLOR-BLUE>Dieser Mann wurde wegen Mordes
+	gehängt. Recht und Rache wurden
+	damit Genüge getan.<SEPARATORB>
+---------------
+<COLOR-BLUE>Dieser Mann wurde wegen
+	Diebstahls gehängt. Recht und
+	Rache wurden damit Genüge getan.<SEPARATORB>
+---------------
+<COLOR-BLUE>Dieser Mann wurde wegen
+	Entführung gehängt. Recht und
+	Rache wurden damit Genüge getan.<SEPARATORB>
+---------------
+<COLOR-BLUE>Dieser Mann wurde wegen Betrugs
+	gehängt. Recht und Rache wurden
+	damit Genüge getan.<SEPARATORB>
+---------------
+<COLOR-BLUE>Dieser Mann wurde wegen
+	Unterschlagung gehängt. Recht und
+	Rache wurden damit Genüge getan.<SEPARATORB>
+---------------
+<COLOR-BLUE>Dieser Mann wurde wegen
+	Körperverletzung gehängt.
+	Recht und Rache wurden
+	damit Genüge getan.<SEPARATORB>
+---------------
+<COLOR-BLUE>Dieser Mann wurde wegen
+	Fälscherei gehängt. Recht und
+	Rache wurden damit Genüge getan.<SEPARATORB>
+---------------
+<COLOR-BLUE>Dieser Mann wurde wegen
+	Brandstiftung gehängt. Recht und
+	Rache wurden damit Genüge getan.<SEPARATORB>
+---------------
+Sein Gesicht ist mit einem Blatt
+	Papier bedeckt. Darauf steht
+	etwas geschrieben.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Er hat ein schlimmes
+	Verbrechen begangen.
+	Er hat ein glückliches Heim in
+	einen Haufen Asche verwandelt.
+	Dafür sollte er sterben.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Auch sie begingen Verbrechen. 
+	Sie versuchten, andere zu
+	betrügen und zu beschwindeln.
+	Also ist auch ihre Belohnung
+	nur natürlich.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Selbst ihm kann nicht
+	vergeben werden,
+	meinem Freund ohne linke Hand.
+	Und so kümmert sein
+	Tod mich nicht.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Und was ist mit ihm?
+	Auch er ist nicht ohne Sünde.
+	Hier gibt es nur einen,
+	der unschuldig ist.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Das vermisste Kind war
+	nirgends zu finden,
+	Und so gab es keinen
+	Beweis für seine Schuld.
+	Sein Tod war eine Tragödie.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Mehr will ich nicht sagen.
+	Es war weder Gerechtigkeit
+	noch Vergeltung.<SEPARATORB>
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Tote Männer, tote Männer
+	baumeln in 'nem Baum
+	Wieviele tote Männer
+	sind da anzuschaun?
+	Die Zungen blau und
+	das Gesicht aschgrau
+	Wie sie sich drehen
+	und wiegen, oh schau
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Der erste, er mordete
+	den Metzgermann
+	Briet ihn in der großen
+	Pfanne dann
+	Serviert ihn seinen
+	hungrigen Gästen
+	Und gab auf deren Bitten
+	Nachschlag zum Besten 
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Der Nächste mit Lachen
+	und Zuckerwerk
+	Stahl arme Kinder von
+	den Straßen am Berg
+	An Männer in gar
+	widerlicher Kleidung
+	Verkauft er die Braven
+	als deren Sklaven
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Der Dieb brach ein in
+	ein Haus bei Nacht
+	Und hatte einen bösen
+	Schreck, der Tropf
+	Am Morgen ist er im
+	Gefängnis erwacht
+	Denn er hatte sich mit
+	Bier gefüllt den Kropf.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Der Künstler mit der sicheren Hand
+	Malt Geldscheine jetzt
+	für Pfand und Tand
+	Aber der Regen war sein Verderben
+	Die Tinte rann, sein
+	Leben liegt in Scherben
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Mit dem Versprechen
+	eines großen Ertrags
+	Nahm er Gold, das er
+	nicht verdient, des Tags
+	Hortet und packt
+	es fort, so sacht
+	Verschwand still und
+	heimlich in der Nacht
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Zu Asche verbrannt
+	zwei Häuser und ein Haus
+	Der Sheriff weiß nicht
+	ein noch aus
+	Sieht einen Fremden
+	in der Stadt mit Vase
+	Sperrt ihn ein und schlägt
+	ihm platt die Nase
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Tote Männer, tote Männer
+	baumeln in 'nem Baum
+	Wieviele tote Männer sind
+	da anzuschaun?
+	Sechs Fuß lang und
+	sechs Mann breit
+	Um ihren Hals die
+	Schlinge liegt bereit<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Ich habe nicht den Wunsch zu
+	sterben. Aber morgen werde ich
+	die dreizehn Stufen ersteigen.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Bitte - so antwortet mit doch,
+	Warum muss ich am Morgen
+	sterben?
+
+<CENTER-PARAGRAPH><COLOR-BLUE> Der Häftling neben mir glaubte
+	mir. "Weil sie alle verrückt sind,
+	deshalb." sagte er.
+	 Seine Meinung ändert nichts,
+	ich weiß. "Jetzt weißt du, warum
+	ich gegen sie losgeschlagen
+	habe", murmelte er.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Der Mann, der gestern hingerichtet
+	wurde, der, der sagte, er verkaufe
+	Träume, sagte, das sei nicht wahr.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Aber der Mann, der übermorgen
+	für das Stehlen von Kindern
+	hingerichtet wird, schrie zurück,
+	dass es wahr sei.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Der Mann, der heute gehängt wurde,
+	antwortete nicht. "Sie töten mich so
+	oder so," sagte er. Er wurde bei der
+	Unterschlagung öffentlicher Gelder
+	geschnappt, und so gibt es für ihn
+	keine Hoffnung auf Gnade.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Der Mann, der immer leise vor sich
+	hin lächelt, sagte: "Ich bin glücklich,
+	denn ich werde bald bei ihr sein".
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Ich habe nicht den Wunsch zu
+	sterben. Mich verlangt es nur, nach
+	Hause zurückzukehren. Aber ich
+	weiß, dass bleibt ein Traum. Zwar
+	habe ich nichts getan, doch wird mir
+	dieses Verbrechen zur Last gelegt.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Jemand errette mich. Dies ist keine
+	Strafe. Sie dürsten nach Blut und
+	ich bin ihr Opferlamm!<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Wir können den Sünder mit dem
+	Tod bestrafen, doch was nützt es?
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Im Namen der Vergeltung haben
+	wir heute an einer bitteren
+	Komödie teilgenommen.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Du, wie du da baumelst,
+	aufgeknüpft an deinem Halse,
+	unverziehen und verflucht von allen.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Fünf von ihnen begingen
+	Verbrechen, sechs gingen einen
+	heben und wurden dort gefangen
+	genommen.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Nur einer von ihnen war unschuldig,
+	aber das wussten sie nicht.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Die verräterischen Blutspuren
+	sind Beweis ihrer Schuld.
+	Mit Füßen getreten und so
+	erschaffen, sie sind die Pfade
+	in die Hölle oder in das Nichts.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Die weißen Verbände
+	blutrot befleckt,
+	Die Überreste auf der verbrannten
+	schwarzen Erde,
+	Die geflüsterten Schreie
+	der Jungfrau.
+	Sie sind nur ein bedeutungsloser
+	Vertrag.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Sie sind auch ein Zeichen der Schuld.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Eines jedoch wurde begangen
+	ohne einen Grund.
+	Es wurde begangen aus Angst
+	und einer übervollen Fantasie.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Sich alleine am Ende
+	eines Seils zu drehen,
+	das ist nichts weniger als
+	eine Schade für uns alle.<SEPARATORB>
+---------------
+Da hängt ein Seil von der Decke.
+
+Wirst du daran ziehen?<SELECT-YES-OR-NO>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Nur der ohne Sünde ist,
+	kann dir hier helfen.
+	Ziehe fälschlicherweise am
+	Seil eines Kriminellen und 
+	deine Belohnung wird dir
+	auf die wunderlichste 
+	Weise zuteil werden.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Hütet Euch jedoch vor der Strafe
+	gesendet, keine Proben<SEPARATORB>
+---------------
+Ich glaube, es gibt keinen Grund
+	mehr, noch länger daran zu ziehen.<SEPARATORB>
+---------------
+Der Griff kann erst gedreht werden, 
+	nachdem die Handschellen
+	abgenommen wurden.<SEPARATORB>
+---------------
+Hier steht ein Name auf
+	dem Grabstein.
+
+<COLOR-BLUE>Eddie Dombrowski<SEPARATORB>
+---------------
+Hier steht ein Name auf
+	dem Grabstein.
+
+<COLOR-BLUE>Angela Orosco<SEPARATORB>
+---------------
+Hier steht ein Name auf
+	dem Grabstein.
+
+<COLOR-BLUE>James Sunderland<SEPARATORB>
+---------------
+Maria?
+---------------
+Maria...?
+---------------
+Maria, nein...
+---------------
+Was ist mit dir geschehen?
+---------------
+Warum...warum...
+---------------
+Mary.....
+---------------
+In diesem Raum gibt es nichts
+	mehr für mich....<SEPARATORB>
+---------------
+Ich habe den <COLOR-GREEN>Schlüssel des fälschlich
+	Angeklagten<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ich habe den <COLOR-GREEN>Schlüssel des fälschlich
+	Angeklagten<COLOR-WHITE> benutzt.<SEPARATORB>
+---------------
+Hier steht ein Name auf
+	dem Grabstein.
+
+<COLOR-BLUE>Walter Sullivan<SEPARATORB>
+---------------
+Der Name auf dem Grabstein ist zu
+	zerkratzt, um ihn lesen zu können.<SEPARATORB>
+---------------
+Hier ist eine Grabinschrift.
+
+<COLOR-BLUE>Dieser Verbrecher trank eine letzte 
+	Flasche Bier, bevor er hingerichtet 
+	und hier zur ewigen Ruhe gebettet
+	wurde.<SEPARATORB>
+---------------
+Hier steht ein Name auf
+	dem Grabstein.
+
+<COLOR-BLUE>Miriam K. -"Verräterin"<SEPARATORB>
+---------------
+Hier ist ein tiefes Loch.
+	Aber es ist nichts darin.<SEPARATORB>
+---------------
+Hier kann ich nichts mehr tun.
+
+Ich will nicht, aber ich werde sie 
+	einfach hier zurücklassen müssen...<SEPARATORB>
+---------------
+Hier liegt das Papier, das
+	das Gesicht der Leiche bedeckte.<SEPARATORB>
+---------------
+Wirst du gehen?<SELECT-YES-OR-NO>

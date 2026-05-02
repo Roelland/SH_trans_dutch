@@ -1,0 +1,41 @@
+﻿--------------- strings=16 language=english
+---------------
+James, I've been waiting.
+---------------
+Mary...
+---------------
+I'm sorry it took so long.
+---------------
+Didn't you want to see me?
+---------------
+Yes, I wanted to see you.
+	Even an illusion of you...
+---------------
+That's why I came here.
+---------------
+That's not true, is it?
+	You killed me...
+---------------
+I couldn't watch you suffer.
+---------------
+Don't make excuses, James.
+---------------
+I know I was a burden on you.
+---------------
+You must have hated me.
+	That's why you got rid of me.
+---------------
+It's true... I may have had some 
+	of those feelings.
+---------------
+It was a long three years...
+	I was... tired.
+---------------
+And that's why you needed 
+	this "Maria" person?
+---------------
+James, do you really think I could
+	ever forgive you for what you did?
+---------------
+I can't turn back now.
+	This is no time to run away.<SEPARATORB>

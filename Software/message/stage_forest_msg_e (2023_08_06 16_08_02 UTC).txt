@@ -1,0 +1,111 @@
+﻿--------------- strings=43 language=english
+---------------
+There's something in the well.
+
+What's that?
+
+Looking at this makes me feel like
+	someone's groping around inside
+	my skull.
+
+It gives me a weird feeling...<SEPARATORB>
+---------------
+Just a normal gravestone.
+	It's got nothing to do with me.<SEPARATORB>
+---------------
+This must be Silent Hill's
+	graveyard.<SEPARATORB>
+---------------
+It's quiet. There's no sign of
+	anyone but us.<SEPARATORB>
+---------------
+I got a <COLOR-GREEN>chainsaw<COLOR-WHITE>.<SEPARATORB>
+---------------
+Excuse me, I...
+---------------
+I, I'm sorry... I, I...
+	I was just...
+---------------
+No, it's okay.
+	I didn't mean to scare you.
+---------------
+I'm kind of lost.
+---------------
+Lost?
+---------------
+Yeah, I'm looking for Silent Hill. 
+	Is this the right way?
+---------------
+Um, yeah...
+---------------
+It's hard to see with this fog, 
+	but there's only the one road.
+---------------
+You can't miss it.
+---------------
+Thanks.
+---------------
+But...
+---------------
+Yes?
+---------------
+I think you'd better stay away.
+---------------
+This, uh... this town... there's
+	something "wrong" with it.
+---------------
+It's kind of hard to explain, but...
+---------------
+Is it dangerous?
+---------------
+Maybe... And it's not just the
+	fog either... It's...
+---------------
+Okay, I got it. I'll be careful.
+---------------
+I'm not lying!
+---------------
+No, I believe you.
+---------------
+It's just... I guess I really don't
+	care if it's dangerous or not.
+---------------
+I'm going to town either way.
+---------------
+But why?
+---------------
+I'm looking for... someone.
+---------------
+Who, who, who is it?
+---------------
+Someone... very important to me.
+---------------
+I'd do anything if I could be with
+	her again.
+---------------
+Me too. I'm looking for my mama...
+	I mean my mother.
+---------------
+It's been so long since I've
+	seen her.
+---------------
+I thought my father and brother
+	were here, but... I can't find
+	them either...
+---------------
+I'm sorry... It's not your problem.
+---------------
+No, I... I hope you find them.
+---------------
+Yeah, you too.
+---------------
+What is it?
+---------------
+Oh, nothing...
+	It sure is quiet here, huh?
+---------------
+I guess...
+---------------
+Aren't you looking for someone?
+---------------
+That's right...

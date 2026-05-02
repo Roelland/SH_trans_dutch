@@ -1,0 +1,262 @@
+﻿--------------- strings=72 language=german
+---------------
+Een foto...<SEPARATORB>
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Drie klinkende munten en vijf gaten bevrijden.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Aan het ene eind zit
+	zij, de Verleider.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De wind van achteren,
+	maakt de vrouw speels.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De Vormloze,
+	Nul, ligt het verst van heels.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Een Oude naast
+	een Slang is zot. 
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Het is links 
+	waar de Gevangene wegrot.<SEPARATORB>
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Eerste is van hem,
+	hij is Weergaloos.
+	Stil en leeg,
+	onbevreesd en harteloos. 
+	Naast hem zit iemand die weet,
+	De plek van de dienaar ligt
+	naast de troon. 
+	
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE> Tientallen benen,
+	maar geen enkele teen.
+	Naast de Verborgene 
+	gaat er een.
+	Verleider van dromen,
+	schepsel van Hades,
+	ligt verder van	een	Man 
+	en dichter bij een Dame. 
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Man en vrouw zijn 
+	onverschillig op de roep van de Raaf
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Hoe Stil en Verborgen ze zijn nadien.
+	Ze laten zich alleen niet aan jou zien
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Keer terug naar waar
+	zij u zouden halen. 
+	En zegeningen zullen
+	op u neerdalen.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Ik spreek achter de
+	de Poolster en niet frontaal.
+	De geboorte van de zon is
+	het begin van dit verhaal.<SEPARATORB>
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Zij die munten in de mistige
+	Ether hebben geworpen
+	Hangen onze zielen met zondig
+	gewicht beladen
+	Ze vallen naar de aarde, hun
+	lichtheid verworpen.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>	Om de zonden goed te maken
+	die ze hebben begaan.
+	Wanneer ze bij het vallen
+	driemaal intoneren,
+	dan zal het geluk
+	in harmonie met jou zijn.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De Gehoornde liet de eerste
+	toon niet klinken
+	Niettemin zijn vanaf daar alle
+	zonden gevallen.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De brenger van leven en
+	de Brenger van Schande
+	De zonden van de laatste
+	hebben steeds minder bestaansrecht.
+	
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Maar daar in het gevolg van de oude,
+	De ziel van de vormloze vóór,
+	Angst in rimpels.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De onberispelijke, stil, zijn
+	Honger gestild en verminderd
+	Is dan het minst in zonde
+	Met al zijn verlangens verlicht.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Voor de ergste van de zondaars
+	Moge zijn plaats aangewezen zijn
+	En als het geluk hem gunstig gezind is
+	Moge zijn ziel gezalfd worden.<SEPARATORB>
+---------------
+Er staat iets geschreven
+	op het bureau.<SEPARATORB>
+---------------
+Een rij van vijf ronde deuken, 
+	,2 cm diep, zitten 
+	in de tafel .<SEPARATORB>
+---------------
+In welk gat zet je de
+	munt?<SEPARATORB>
+---------------
+Welke munt neem je eruit?<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>munt [Gevangene]<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>sleutel van het Lyne huis<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb <COLOR-GREEN>witte chrism<COLOR-WHITE>.<SEPARATORB>
+---------------
+Er is niets interessants
+	op het bureau.<SEPARATORB>
+---------------
+Oh ... jij bent het.
+---------------
+Ja.
+---------------
+Ik ben James.
+---------------
+Angela.
+---------------
+Angela... oké.
+---------------
+Ik weet niet wat je van plan bent,
+---------------
+maar er is altijd een andere manier.
+---------------
+Echt waar?
+---------------
+Maar...
+---------------
+Je bent hetzelfde als ik.
+---------------
+Het is makkelijker om gewoon te rennen.
+---------------
+Bovendien, het is wat we verdienen.
+---------------
+Nee... ik ben niet zoals jij.
+---------------
+Ben je bang?
+---------------
+Ik... het spijt me.
+---------------
+Het is oké...
+---------------
+Heb je je moeder gevonden?
+---------------
+Nog niet. Ze is nergens.
+---------------
+Woonde ze in dit flatgebouw?
+---------------
+Ik weet het niet...
+---------------
+Dus alles wat je weet is dat ze in
+	deze stad woonde?
+---------------
+Wat heb je gezegd?
+---------------
+Hoe weet je dat?
+---------------
+Nou...
+---------------
+Ik dacht gewoon, omdat dit is waar
+	je naar haar op zoek bent.
+---------------
+Hoe zou ik het anders weten?
+---------------
+Ja...
+---------------
+Heb ik gelijk?
+---------------
+Ik ben zo moe...
+---------------
+Dus, waarom kwam je naar deze
+	stad toe?
+---------------
+Ik... het spijt me.
+---------------
+Heb je de persoon gevonden waar je naar op zoek was?
+---------------
+Nog niet.
+---------------
+Haar naam is Mary. Ze is mijn vrouw...
+---------------
+Het spijt me.
+---------------
+Het is oké.
+---------------
+Hoe dan ook, ze is dood.
+	Ik weet niet waarom ik denk dat ze hier is.
+---------------
+Is ze dood?
+---------------
+Maak je geen zorgen, ik ben niet gek.
+	Teminste, ik denk van niet.
+---------------
+Ik moet mijn mama vinden...<SEPARATORB>
+---------------
+Zal ik met je meegaan?<SEPARATORB>
+---------------
+Deze stad is gevaarlijk.<SEPARATORB>
+---------------
+Nu begrijp ik wat je bedoelde daar
+	op de begraafplaats.<SEPARATORB>
+---------------
+Ik red me wel alleen.
+	Bovendien, ik zal je alleen maar ophouden.<SEPARATORB>
+---------------
+En wat doe je met... dat?<SEPARATORB>
+---------------
+Wil je het voor me bewaren?<SEPARATORB>
+---------------
+Natuurlijk. Geen probleem.<SEPARATORB>
+---------------
+Als ik het zou houden...<SEPARATORB>
+---------------
+....dan weet ik niet wat ik zou doen.<SEPARATORB>
+---------------
+Nee!!<SEPARATORB>
+---------------
+Het spijt me... Ik ben stout geweest...
+	Alsjeblieft, niet doen...<SEPARATORB>
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Aan de rechterkant is de dame.
+	Aan de linkerkant is de oude.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>In het midden kruipt de ander.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Nu blijven er slechts twee plaatsen over,
+	Maar wees niet bang voor nu,
+	De puzzel is klaar.
+	De puzzel is klaar.<SEPARATORB>
+---------------
+De deur gaat niet open.
+
+Het voelt alsof een kracht
+	de deur vanaf de
+	andere kant gesloten houdt.
+
+Bijna alsof ik iets of iemand moet vinden
+	voordat het me binnen zal laten.<SEPARATORB>
+---------------
+Er staat niets in de boekenkast
+	wat nuttig lijkt te zijn.<SEPARATORB>
+---------------
+Een knuffeldier.
+	Het behoorde waarschijnlijk toe aan het
+	kind dat hier vroeger woonde.<SEPARATORB>
+---------------
+Een kaart van de Verenigde Staten.
+	Er is niets bijzonders aan.<SEPARATORB>
+---------------
+Er liggen tijdschriften op de vloer.
+	Er is hier niets ongewoons.<SEPARATORB>
+---------------
+Het lijkt er niet op dat hier iets
+	nuttigs is.<SEPARATORB>
+---------------
+Er is niets dat er nuttig uitziet.<SEPARATORB>
+---------------
+Er is niets dat lijkt
+	van enig nut te zijn.<SEPARATORB>

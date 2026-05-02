@@ -1,0 +1,325 @@
+﻿--------------- strings=113 language=english
+---------------
+What happened to that girl?
+
+Is she really okay by herself
+	in a town like this?<SEPARATORB>
+---------------
+The ground is raised up only here.
+
+Could there be something under
+	here?
+
+Will you dig?<SELECT-YES-OR-NO>
+---------------
+A small metal box was buried.
+
+The small metal box is fastened
+	by bolts. I can't open the lid.<SEPARATORB>
+---------------
+The small metal box is fastened
+	by bolts. I can't open the lid.<SEPARATORB>
+---------------
+There was a key inside the box.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Victim of persecution
+	by t<HIDDEN-TEXT>he Christi<HIDDEN-TEXT>ans.
+	Jenni<HIDDEN-TEXT>fer<HIDDEN-TEXT> Carroll lived
+	with pride and honor.
+	What happened here
+	shall never be forgotten.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Patrick Chester, son of Edward.
+	He fought and died
+	for the people, for liberty,
+	and for all of our tomorrows.
+	His memory lives on.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>In memory of the sixty-seven
+	who died of illness and now sleep
+	beneath the lake.<SEPARATORB>
+---------------
+Something is written on it, but
+	it's impossible to read because
+	its surface has been rubbed away.<SEPARATORB>
+---------------
+There's an old, strong-looking
+	padlock attached to it.<SEPARATORB>
+---------------
+I got a <COLOR-GREEN>book: "Lost Memories"<COLOR-WHITE>.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>The name comes from the legend
+	of the people whose land was
+	stolen from them.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>They called this place "The Place
+	of the Silent Spirits." By "Spirits,"
+	they meant not only their dead
+	relatives, but also the spirits that
+	they believed inhabited the trees,
+	rocks and water around them.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>According to legend, this was
+	where the holiest ceremonies
+	took place.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>But it was not the ancestors of
+	those who now live in this town
+	that first stole the land from these
+	people. There were others who
+	came before.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>In those days, this town went by
+	another name. But that name is
+	now hopelessly lost in the veils
+	of time.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>All we know is that there was
+	another name, and that for some
+	reason the town was once
+	abandoned by its residents.<SEPARATORB>
+---------------
+You!
+---------------
+It was you, wasn't it? 
+	You're the one who stepped
+	on my hand.
+---------------
+I don't know...
+---------------
+Maybe I did...
+---------------
+What's a little girl like you doing
+	here, anyway?
+---------------
+Huh?
+	Are you blind or something?
+---------------
+What's that letter?
+---------------
+None of your business.
+---------------
+You didn't love Mary anyway!
+---------------
+Wait!
+---------------
+How do you know Mary's name!?
+---------------
+Mary? 
+---------------
+No... you're not.
+---------------
+Do I look like your girlfriend?
+---------------
+No... my late wife.
+---------------
+I can't believe it...
+---------------
+You could be her twin.
+	Your face, your voice...
+---------------
+Just your hair and clothes are
+	different.
+---------------
+My name... is Maria.
+---------------
+I don't look like a ghost, 
+	do I?
+---------------
+See? Feel how warm I am?
+---------------
+You're really not Mary...
+---------------
+I told you, I'm Maria.
+---------------
+Sorry, I was... confused.
+---------------
+Where are you going?
+---------------
+I'm looking for Mary. 
+	Have you seen her? 
+---------------
+Didn't you say she died?
+---------------
+Oh yeah... three years ago.
+---------------
+But I got a letter from her!
+	She said she was waiting
+	in our "special place."
+---------------
+And that's here?
+---------------
+Anyway, I haven't seen her.
+---------------
+Is this your only "special place?"
+---------------
+Well, there's the hotel too,
+	I guess.
+---------------
+The one on the lake?
+	I wonder if it's still there...
+---------------
+The Lakeview Hotel? 
+	Yeah, it's still there.
+---------------
+So, the hotel was your "special
+	place," huh?
+---------------
+I'll bet it was.
+---------------
+Don't get so mad.
+	I was just joking.
+---------------
+Anyway, it's not that way.
+	It's this way.
+---------------
+You're coming with me?
+---------------
+You were gonna just leave me?
+---------------
+No, but...
+---------------
+With all these monsters around?
+---------------
+No, I just...
+---------------
+I'm all alone here. 
+	Everyone else is gone...
+---------------
+I look like Mary, don't I? 
+	You loved her, right?
+---------------
+Or maybe, you hated her...
+---------------
+Don't be ridiculous.
+---------------
+So it's okay?
+---------------
+Yeah, fine.
+---------------
+I'll wait here. I hate bowling.
+---------------
+I didn't come here to play,
+	you know?
+---------------
+Hurry back, okay?
+---------------
+Did a little girl run out of here?
+---------------
+Yeah, she was too fast for me!
+---------------
+Aren't you gonna go after her?
+---------------
+The hotel isn't this way.
+	Is that okay?
+---------------
+Where are you going?
+---------------
+This isn't the way that little
+	girl went.
+---------------
+I got a <COLOR-GREEN>steel pipe<COLOR-WHITE>.<SEPARATORB>
+---------------
+I got a <COLOR-GREEN>wrench<COLOR-WHITE>.<SEPARATORB>
+---------------
+I used the <COLOR-GREEN>wrench<COLOR-WHITE>.<SEPARATORB>
+---------------
+I got the <COLOR-GREEN>old bronze key<COLOR-WHITE>.<SEPARATORB>
+---------------
+I used the <COLOR-GREEN>old bronze key<COLOR-WHITE>.<SEPARATORB>
+---------------
+Over there!
+---------------
+I got the <COLOR-GREEN>dog key<COLOR-WHITE> from
+	the doghouse.<SEPARATORB>
+---------------
+There's nothing more to do here.
+	Guess I'll go back to looking for Mary.<SEPARATORB>
+---------------
+You killed Mary again?
+---------------
+That wasn't Mary.
+	Mary's gone.
+---------------
+That was just something I...
+---------------
+Maria?
+---------------
+Maria.
+---------------
+What, James?
+---------------
+I want you...
+	I want you, with me...
+---------------
+Are you sure?
+---------------
+C'mon. Let's get out of here.
+---------------
+What about Mary?
+---------------
+It's okay,
+	I have you.
+---------------
+I have to go after Laura.
+	I can't just leave her all alone. 
+
+Also, maybe she'll be able to
+	tell me something about Mary.<SEPARATORB>
+---------------
+Just a normal wall.
+	The graffiti looks like it
+	was done by a child.<SEPARATORB>
+---------------
+Just normal garbage.
+	There's no point in
+	fishing around in here.<SEPARATORB>
+---------------
+<COLOR-BLUE>Rosewater Park<SEPARATORB>
+---------------
+There's nothing inside.<SEPARATORB>
+---------------
+There's a map here.<SEPARATORB>
+---------------
+<COLOR-BLUE>Lakeview Hotel<SEPARATORB>
+---------------
+Maria's dead.
+	I couldn't protect her.
+---------------
+And Laura has run off somewhere.
+---------------
+Once again,
+	I couldn't do anything to help.
+---------------
+Mary...
+	What should I do?
+---------------
+Are you... really waiting
+	somewhere for me?
+---------------
+Or is this your way of taking...
+---------------
+I'm going to find Mary.
+	It's the only thing
+	I have left to hope for.
+---------------
+<COLOR-BLUE>Silent Hill Historical Society<SEPARATORB>
+---------------
+This bridge is ruined.
+	I can't get to the hotel from here.<SEPARATORB>
+---------------
+<COLOR-BLUE>Heaven's Night<SEPARATORB>
+---------------
+<COLOR-BLUE>Jacks Inn<SEPARATORB>
+---------------
+<COLOR-BLUE>Pete's Bowl-O-Rama<SEPARATORB>
+---------------
+Boats to Lakeside Amusement Park
+	and Lakeview Hotel.<SEPARATORB>
+---------------
+I copied it onto my own map.<SEPARATORB>
+---------------
+So this is that park...
+---------------
+Mary...
+	Are you here?

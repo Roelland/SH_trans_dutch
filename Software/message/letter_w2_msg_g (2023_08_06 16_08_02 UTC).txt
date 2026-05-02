@@ -1,0 +1,5 @@
+﻿--------------- strings=2 language=german
+---------------
+James...
+---------------
+<TEXT-POS-120>Du hast mich glücklich gemacht.

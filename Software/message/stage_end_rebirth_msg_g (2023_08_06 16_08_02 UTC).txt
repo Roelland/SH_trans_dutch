@@ -1,0 +1,35 @@
+﻿--------------- strings=13 language=german
+---------------
+James.
+---------------
+Maria.
+---------------
+Ich bin fertig mit dir.
+---------------
+Was!?
+	Aber ich bin alles, was du wolltest!
+---------------
+Mary ist tot. Begreifst du nicht?
+	Sie kommt nicht zurück!
+---------------
+Aber ich kann dir gehören...
+	Ich werde immer für dich da sein.
+---------------
+Ich werde dich nie so wie sie
+	verletzen!
+---------------
+Also warum willst du mich nicht!
+---------------
+Weil du nicht Mary bist.
+---------------
+Ohne Mary kann ich einfach nicht
+	weiter machen.
+---------------
+James.
+---------------
+Komm schon, James.
+	Mach keine Witze.
+---------------
+Ich kann jetzt nicht umkehren.
+	Das ist der falsche Zeitpunkt,
+	um wegzurennen.<SEPARATORB>

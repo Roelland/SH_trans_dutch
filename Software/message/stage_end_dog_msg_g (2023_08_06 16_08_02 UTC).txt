@@ -1,0 +1,3 @@
+﻿--------------- strings=1 language=german
+---------------
+Das war also alles dein Werk!

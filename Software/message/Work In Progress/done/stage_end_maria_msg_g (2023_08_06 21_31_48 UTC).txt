@@ -1,0 +1,41 @@
+﻿--------------- strings=16 language=german
+---------------
+James, ik heb op je gewacht.
+---------------
+Mary...
+---------------
+Sorry dat het zo lang duurde.
+---------------
+Wilde je me niet zien?
+---------------
+Ja, ik wilde je zien.
+	Zelfs een illusie van jou...
+---------------
+Daarom ben ik hier gekomen.
+---------------
+Dat is niet waar, toch?
+	Je hebt me vermoord...
+---------------
+Ik kon niet aanzien hoe je leed.
+---------------
+Geen excuses maken, James.
+---------------
+Ik weet dat ik een last voor je was.
+---------------
+Je moet me gehaat hebben.
+	Daarom heb je me weggedaan.
+---------------
+Het is waar... Ik heb misschien 
+	wel wat van die gevoelens gehad.
+---------------
+Het waren drie lange jaren...
+	Ik was... moe.
+---------------
+En daarom had je 
+	deze "Maria" nodig?
+---------------
+James, denk je echt dat ik je ooit
+	kan vergeven voor wat je hebt gedaan?
+---------------
+Ik kan nu niet meer terug.
+	Je kunt niet meer weglopen.<SEPARATORB>

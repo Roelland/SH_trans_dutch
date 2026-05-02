@@ -1,0 +1,38 @@
+﻿--------------- strings=9 language=german
+---------------
+<COLOR-BLUE>Nacht des Himmels<SEPARATORB>
+---------------
+Ein ganz normaler Tisch.
+	Nichts ungewöhliches dran.<SEPARATORB>
+---------------
+...Eine ganz normale Bühne.
+	Nichts daran ist seltsam.<SEPARATORB>
+---------------
+Eine leere Dose, Spüle,
+	ein Pappkarton... Das ist alles
+	nutzlos für mich.<SEPARATORB>
+---------------
+Der Karton ist leer.<SEPARATORB>
+---------------
+Ein Stapel Pappkartons.
+	Sieht nicht so aus, als gäbe
+	es hier irgendetwas nützliches.<SEPARATORB>
+---------------
+Alkohol.
+	Den brauch' ich jetzt nicht.
+
+Nicht, dass ich nicht trinken würde.
+	Ich trinke sogar recht viel.
+
+Um den Schmerz und die Einsamkeit
+	zu vergessen.... Aber das Trinken
+	ändert nie wirklich etwas.
+
+...Jedenfalls brauche ich das jetzt
+	nicht. Ich muss etwas erledigen.<SEPARATORB>
+---------------
+Alkohol.
+	Sonst gibt's nichts Interessantes.<SEPARATORB>
+---------------
+Eine Blumenvase.
+	Sonst gibt's nichts Interessantes.<SEPARATORB>

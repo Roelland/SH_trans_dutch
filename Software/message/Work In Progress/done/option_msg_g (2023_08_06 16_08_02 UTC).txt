@@ -1,0 +1,510 @@
+﻿--------------- strings=254 language=german
+---------------
+Afsluiten
+---------------
+Optiemodus afsluiten
+---------------
+Helderheidsniveau
+---------------
+Schermhelderheid aanpassen
+---------------
+      Aanpassen tot verticale lijnen vaag verschijnen.
+                         (Standaardniveau: 3)
+---------------
+Ｌ<XOFFSET-02>ｅ<XOFFSET-04>ｖ<XOFFSET-04>ｅ<XOFFSET-06>ｌ<XOFFSET-04>　<VARIABLE-01>
+---------------
+Besturingsopties
+---------------
+Besturingsconfiguratie wijzigen
+---------------
+AFSLUITEN
+---------------
+Type <VARIABLE-01>
+---------------
+Invoeren
+---------------
+Annuleren
+---------------
+Overslaan
+---------------
+Actie
+---------------
+Richten
+---------------
+Licht
+---------------
+Rennen/Beschermen
+---------------
+Zoekweergave
+---------------
+Links opslaan
+---------------
+Rechts opslaan
+---------------
+Pauze
+---------------
+Item
+---------------
+Kaart
+---------------
+Optie
+---------------
+RESET
+---------------
+Schermpositie
+---------------
+Schermpositie aanpassen
+---------------
+X: <VARIABLE-01>  Y: <VARIABLE-02>
+---------------
+Trilling
+---------------
+Trillingsintensiteit controller aanpassen
+---------------
+Zacht
+---------------
+Hard
+---------------
+Auto Laden
+---------------
+Auto-laden instellen bij opstarten
+---------------
+Luidsprekerconfig.
+---------------
+Selecteer luidsprekerconfiguratie
+---------------
+Stereo
+---------------
+Stereo/Luidspreker
+---------------
+Stereo/Koptelefoon
+---------------
+Mono
+---------------
+BGM Volume
+---------------
+Achtergrondmuziek volume aanpassen
+---------------
+SFX Volume
+---------------
+Volume geluidseffecten aanpassen
+---------------
+Wapen gereed
+---------------
+Stel gedrag in om wapen gereed te maken
+---------------
+Drukken
+---------------
+Schakelen
+---------------
+Bloedkleur
+---------------
+Bloedkleur aanpassen
+---------------
+Groen
+---------------
+Violet
+---------------
+Zwart
+---------------
+Zoekweergave
+---------------
+Stel gedrag in om zoekweergave te gebruiken
+---------------
+Terugtocht Draaien
+---------------
+Stel draairichting in voor terugtocht
+---------------
+Beweging
+---------------
+Stel standaard bewegingssnelheid in
+---------------
+Automatisch Richten
+---------------
+Stel automatisch richten aan/uit in
+---------------
+Weergavemodus
+---------------
+Stel zoekweergave knopeffect in
+---------------
+Zoeken
+---------------
+Zelfweergave
+---------------
+Munitie Aanpassen
+---------------
+Aanpassen vermenigvuldiger voor munitie pickups
+---------------
+x <VARIABLE-01>
+---------------
+Aan
+---------------
+Uit
+---------------
+Normaal
+---------------
+Omgekeerd
+---------------
+ＯＰＴ<XOFFSET-03>Ｉ<XOFFSET-03>ＯＮＳ
+---------------
+ＧＡＭＥ　ＯＰＴ<XOFFSET-03>Ｉ<XOFFSET-03>ＯＮＳ
+---------------
+Ondertitels
+---------------
+Ondertitels inschakelen
+---------------
+Taal
+---------------
+Selecteer spel taal
+---------------
+Japans
+---------------
+Engels
+---------------
+Duits
+---------------
+Frans
+---------------
+Italiaans
+---------------
+Spaans
+---------------
+Besturingstype
+---------------
+Roterend (3D)
+---------------
+Directioneel (2D)
+---------------
+Stel karakterbewegingsstijl in
+---------------
+Herstellen
+---------------
+Instellingen wijzigen?
+---------------
+Ja.
+---------------
+Nee.
+---------------
+Rondzoeken
+---------------
+Bewegen/Draaien
+---------------
+Kaart
+---------------
+Ingezoomd
+---------------
+Uitgezoomd
+---------------
+Ruis Effect
+---------------
+Ruisfilter inschakelen
+---------------
+Stel standaard weergavegrootte in voor kaarten
+---------------
+Rechts richten
+---------------
+Links richten
+---------------
+Lopen
+---------------
+Rennen
+---------------
+Analoog
+---------------
+Stel geluidskwaliteit in
+---------------
+Geluidskwaliteit
+---------------
+Goed
+---------------
+Draai Links:
+---------------
+Draai Rechts:
+---------------
+Voorwaarts bewegen:
+---------------
+Achterwaarts bewegen:
+---------------
+Links uitwijken:
+---------------
+Rechts uitwijken:
+---------------
+Actie/Bevestigen:
+---------------
+Annuleren:
+---------------
+Overslaan/Pauzeren:
+---------------
+Rennen/Beschermen:
+---------------
+Zoekweergave:
+---------------
+Inventaris:
+---------------
+Licht Aan/Uit:
+---------------
+Kaart:
+---------------
+Gezondheid Gebruiken:
+---------------
+Wapen gereed:
+---------------
+Volgend wapen:
+---------------
+Vorig wapen:
+---------------
+Herladen:
+---------------
+Wapen deactiveren:
+---------------
+Snel opslaan:
+---------------
+Snel laden:
+---------------
+Links bewegen:
+---------------
+Rechts bewegen:
+---------------
+Voorwaarts bewegen:
+---------------
+Achterwaarts bewegen:
+---------------
+Doelwit links wisselen:
+---------------
+Doelwit rechts wisselen:
+---------------
+Actie:
+---------------
+Annuleren:
+---------------
+Overslaan / Pauzeren:
+---------------
+Rennen / Beschermen:
+---------------
+Zoekmodus:
+---------------
+Inventaris:
+---------------
+Licht Aan / Uit:
+---------------
+Kaart:
+---------------
+Gezondheid gebruiken:
+---------------
+Richtvergrendeling:
+---------------
+Volgend wapen:
+---------------
+Vorig wapen:
+---------------
+Herladen:
+---------------
+Wapen deactiveren:
+---------------
+Snel opslaan:
+---------------
+Snel laden:
+---------------
+Reset
+---------------
+???
+---------------
+Functie
+---------------
+Toetsenbord
+---------------
+Joypad
+---------------
+X1-As
+---------------
+Y1-As
+---------------
+X2-As
+---------------
+Y2-As
+---------------
+X3-As
+---------------
+Y3-As
+---------------
+Knop
+---------------
+Terug
+---------------
+Gedaan
+---------------
+Geavanceerde Opties
+---------------
+ＡＤＶＡＮＣＥＤ　ＯＰＴ<XOFFSET-03>Ｉ<XOFFSET-03>ＯＮＳ
+---------------
+Resolutie
+---------------
+320 x 240
+---------------
+640 x 480
+---------------
+800 x 600
+---------------
+1024 x 768
+---------------
+1280 x 1024
+---------------
+1600 x 1200
+---------------
+Schaduwen
+---------------
+Uit
+---------------
+Aan
+---------------
+Mist
+---------------
+Simpel
+---------------
+Complex
+---------------
+Geavanceerde Filters
+---------------
+Software 3D Geluid
+---------------
+Geen Virtualisatie
+---------------
+Lichte Virtualisatie
+---------------
+Volledige Virtualisatie
+---------------
+Hardware 3D gebruikt
+---------------
+Dolby Digital 5.1
+---------------
+Niet Beschikbaar
+---------------
+Spel Opties
+---------------
+Bekijk extra gameplay opties
+---------------
+Bekijk grafische en geluidsopties
+---------------
+Lens Flare
+---------------
+Hoge Res. Texturen
+---------------
+Mono
+---------------
+Stereo
+---------------
+Quadrafonisch
+---------------
+Surround
+---------------
+5.1 Audio
+---------------
+7.1 Audio
+---------------
+Koptelefoon
+---------------
+Direct
+---------------
+Schermresolutie aanpassen
+---------------
+Dynamische schaduwen
+---------------
+Stel mistcomplexiteit in
+---------------
+Schakel nabewerkingseffecten in
+---------------
+Stel software 3D-geluidskwaliteit in
+---------------
+Schakel Dolby Digital 5.1-geluid in
+---------------
+Schakel lensflare-effecten in
+---------------
+Schakel hoge resolutie texturen in
+---------------
+Film Menu
+---------------
+ＭＯＶ<XOFFSET-03>Ｉ<XOFFSET-03>Ｅ　ＭＥＮＵ
+---------------
+Bekijk de in-game FMV's
+---------------
+Kies een film om te bekijken
+---------------
+Introductie Collage
+---------------
+Introductie Collage - Gesproken Versie
+---------------
+James in het toilet
+---------------
+James en Angela op de begraafplaats
+---------------
+James en Eddie in de appartementen
+---------------
+Angela met haar mes
+---------------
+James vindt Laura op de muur
+---------------
+James ontmoet Maria aan de waterkant
+---------------
+Hotel flashback
+---------------
+Maria en James in het ziekenhuis
+---------------
+Maria achter tralies
+---------------
+Eddie op de vloer
+---------------
+Eddie confronteert James
+---------------
+De videoband van Mary
+---------------
+Maria - Einde
+---------------
+Rebirth - Einde
+---------------
+In Water - Einde
+---------------
+Verlaten - Einde
+---------------
+Born From a Wish - Einde
+---------------
+DOG - Einde
+---------------
+SH2 E3 2001 Trailer
+---------------
+SH3 E3 2002 Trailer
+---------------
+SH2 PC Credits
+---------------
+SH3 TGS 2002 Trailer
+---------------
+LADEN
+---------------
+DOORGAAN
+---------------
+NIEUW SPEL
+---------------
+OPTIES
+---------------
+FILMS
+---------------
+AFSLUITEN
+---------------
+HOOFDSCENARIO: BRIEF UIT SILENT HEAVEN
+---------------
+SUBSCENARIO: GEBOREN UIT EEN WENS
+---------------
+ACTIENIVEAU
+---------------
+RAADSELNIVEAU
+---------------
+MOEILIJK
+---------------
+NORMAAL
+---------------
+GEMAKKELIJK
+---------------
+BEGINNER
+---------------
+HOOFDSCENARIO: Letter From Silent Heaven
+---------------
+SUBSCENARIO: Born From A Wish

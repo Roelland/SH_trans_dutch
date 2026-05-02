@@ -1,0 +1,721 @@
+﻿--------------- strings=252 language=german
+---------------
+Gebruik
+---------------
+Herladen
+---------------
+Volume Aanpassen
+---------------
+Knop
+---------------
+Aan
+---------------
+Uit
+---------------
+Onderzoek
+---------------
+Gebruiken
+---------------
+Weg doen 
+---------------
+Optie
+---------------
+Kaart
+---------------
+Notities
+---------------
+Status
+---------------
+Uitrusting
+---------------
+Bevel
+---------------
+Combineren
+---------------
+Ik kan dit hier niet gebruiken.<SEPARATORB>
+---------------
+Dit heeft geen nut.<SEPARATORB>
+---------------
+Deze combinatie is niet logisch.<SEPARATORB>
+---------------
+Gezondheids-drankje
+---------------
+Herstelt energie door voeding. 
+	Milde herstelling.
+---------------
+EHBO-koffer
+---------------
+Herstelt energie door wondverzorging.
+	Gemiddelde herstelling.
+---------------
+Ampulle(n)
+---------------
+Herstelt energy door pijnmedicatie
+	Sterke herstelling. 
+---------------
+Pistool
+---------------
+Een vol magazijn houd 10 kogels.
+	Licht handpistool, weinig tegenslag
+	en gemakkelijk te gebruiken.
+---------------
+Pistool munitie. 
+---------------
+Kogels voor een pistool.
+---------------
+Shotgun
+---------------
+Max. 6 patronen. Zwaar in de hand,
+	maar schiet op meerdere vijanden
+	tegelijkertijd. 
+---------------
+Shotgun munitie
+---------------
+Hagelpatronen voor een shotgun.
+---------------
+Jachtgeweer
+---------------
+Max. 4 patronen. Veel tussentijd tussen 
+	de schoten, maar is zeer krachtig. 
+---------------
+Jachtgeweer munitie
+---------------
+Patronen voor jachtgeweer. 
+---------------
+Revolver 
+---------------
+Max. 10 patronen. 
+	Gemakkelijk te gebruiken, maar niet krachtig. 
+---------------
+Revolverpatrone(n) 
+---------------
+Patronen voor de revolver.
+---------------
+Hyper-spuitbus 
+---------------
+Vreemde spuitbus.
+	Werkingen zijn onbekend.
+---------------
+Houten plank
+---------------
+Houten plank met een roestige spijker op het eind. 
+	Niet krachtig, maar gemakkelijk om te gebruiken. 
+---------------
+Stalen pijp
+---------------
+Een pijp van één meter lang. 
+	Niet erg destructief, maar met een brede reikwijdte.
+---------------
+Groot Mes
+---------------
+Een enorm wapen, gedragen door Pyramid Head. 
+	Lastig om te gebruik, maar zeer dodelijk.
+---------------
+Kettingzaag
+---------------
+Benzine-aangedreven kettingzaag.
+	Extreem hoge aanvalskracht. 
+---------------
+Chinees hakmes 
+---------------
+Vierkantig mes. 
+	Lelijk, maar krachtig en gemakkelijk om te gebruiken. 
+---------------
+Zaklamp
+---------------
+AAN/UIT schakelaar.
+	Op dit moment in borstzak. 
+---------------
+Radio
+---------------
+Kleine, draagbare radio. 
+	Het ruist als monsters in de buurt zijn.
+---------------
+Foto van Mary
+---------------
+Een foto van haar toen ze nog gezond was. 
+---------------
+Brief van Mary
+---------------
+Het is absoluut Mary's naam met haar
+	handschrift op de envelop.
+---------------
+Laura's brief
+---------------
+Brief, waarschijnlijk gegeven aan Laura door Mary. 
+---------------
+Videoband
+---------------
+Een videoband die ik drie jaar geleden was vergeten in het hotel. 
+---------------
+Angela's mes
+---------------
+Het mes van Angela. Ik ben niet van
+	plan om dit wapen te gebruiken.
+---------------
+Hondensleutel
+---------------
+Gevonden in een hondenhuis.
+	Geen idee waar ik het kan gebruiken.
+---------------
+Appartement sleutel
+---------------
+Een oude sleutel die ik heb gevonden op straat.
+---------------
+Sleutel van kamer 202
+---------------
+"202" staat geschreven op de sleutel.
+	Gevonden in kamer 208.
+---------------
+Klok sleutel
+---------------
+Er zit een kleine klok op het uiteinde van de sleutel.
+	Het zat in een gat van de muur in kamer 202.
+---------------
+Binnenplaats sleutel
+---------------
+Deursleutel die leid naar de westzijde-trap
+	van de binnenplaats. 
+---------------
+Brandtrap Sleutel
+---------------
+Deze sleutel opent de deur naar de brandtrap
+	in de gang. Gevonden op de derde verdieping.
+---------------
+Lyne's Huisleutel
+---------------
+Gevonden in het muntenpuzzel bureau. 
+	Op het label staat "Lyne."
+---------------
+Trappenhuis sleutel
+---------------
+De sleutel voor de deur naar het westelijke  
+	trappenhuis van het appartement.
+---------------
+Onderzoekskamer sleutel
+---------------
+"Onderzoekskamer" staat op het label.
+	Gevonden in de dokters jaszak 
+	in de mannen kleedkamer.
+---------------
+Dak sleutel
+---------------
+Sleutel voor toegang tot het dak.
+	Gevonden op de 3e verdieping waar Maria ligt te rusten.
+---------------
+"Paarse Stier" sleutel
+---------------
+Op de sleutel staat een paarse stier getekend. 
+	Gevonden op het bureau van documenatiekamer. 
+---------------
+"Lapis-Oog" Sleutel
+---------------
+Een oog is uitgesneden aan de bovenkant van de sleutel. 
+	De iris is gemaakt van een lapis lazuli.
+---------------
+Lift sleutel
+---------------
+"Lift voor Patiëntenafdeling" staat op het label. 
+	Gevonden in het afvoerputje.
+---------------
+Kelder opslagruimte sleutel
+---------------
+Het zat in de muur met dat vreemde schilderij. 
+	Het is de keldersleutel van het ziekenhuis opslagruimte.
+---------------
+Entree balie sleutel
+---------------
+Gevonden in het bureau van de directie.
+	Sleutels van de ziekenhuis balie.
+---------------
+Oude bronze sleutel
+---------------
+Antieke bronze sleutel. Het lag verborgen
+	achter een standbeeld in het park.
+---------------
+Spiraaltekst sleutel
+---------------
+Sleutel met een slanke, 8 cm lange cilinder eraan vast.
+	De cilinder is gegraveerd met een spiraalvormig schrift.
+---------------
+Sleutel van de Vervolgden
+---------------
+Sleutel achtergelaten door een gevangene die 
+	ten onrechte is geëxecuteerd.
+---------------
+Sleutel van Hotelkamer 312
+---------------
+De sleutel van kamer 312 in het hotel.
+	Het lag achter de balie van de receptie.
+---------------
+Sleutel van Hotelkamer 204
+---------------
+Sleutel van kamer 204
+	Gevonden in de koffer bij de garderobe.
+---------------
+Personeelslift sleutel
+---------------
+Een label met daarop "Personeelslift."
+	Gevonden in kamer 204.
+---------------
+Bar sleutel
+---------------
+Sleutel de ondergrondse hotelbar die naar de lang leidt. 
+	Gevonden in de stookruimte. 
+---------------
+"Vis" Sleutel
+---------------
+Sleutel met vis-vormige sleutelhanger. 
+	Het lag op een tafel in het restaurant. 
+---------------
+Hotel trappenhuis sleutel 
+---------------
+Deursleutel van de trap naar 
+	de hal op de 3e verdieping. 
+	Het was verborgen in de grote muziekdoos in de lobby.
+---------------
+Sixpack Frisdrank
+---------------
+Zware sixpack met bedorven frisdrank.  
+	Het lag in de gang van de 1ste verdieping. 
+---------------
+Munt [Slang]
+---------------
+Grote munt met de afbeelding van een slang. 
+	Gevonden in het zwembad zonder water. 
+---------------
+Munt [Oude Man]
+---------------
+Grote munt met de afbeelding van een kale, oude man. 
+	Gevonden in de vuilbak. 
+---------------
+Munt [Gevangene]
+---------------
+Grote munt met de afbeelding van een gevangene. 
+	Gevonden in het westelijke gedeelte van appartement.
+---------------
+Haar
+---------------
+Een lange, bruine haar.
+	Het zat in de "Kist"
+---------------
+Gebogen naald. 
+---------------
+Roestige, gebogen naald. Verstopt in de 
+	knuffel bij de kleedkamer.
+---------------
+Batterij
+---------------
+Opgeraapt in het ziekenhuis.
+	Een doodgewone batterij. 
+---------------
+Koperen ring
+---------------
+Ik vond het in de kelder van het ziekenhuis.	
+	Het is gegraveerd met een afbeelding van een spin.
+---------------
+Loden ring
+---------------
+Ring uit de koelkast.
+	Het is gegraveerd met een walgelijk, opgeblazen gezicht.
+---------------
+Moersleutel
+---------------
+Ik vond dit op een veranda in Lindsey Street.
+	Het is gereedschap voor het draaien van bouten en moeren.
+---------------
+Tablet van "De Onderdrukker"
+---------------
+Metalen tablet met "De Onderdrukker" getekend
+	op één zijde. Gevonden in de cel.
+---------------
+Tablet van "Gulzig Varken"
+---------------
+Metalen tablet met "Gulzig Varken" getekend
+	op één zijde. Gevonden in de eetkamer.
+---------------
+Tablet van "De Verleidster"
+---------------
+Metalen tablet met "Verleidster" getekend
+	op één zijde. Gevonden in de douche-ruimte.
+---------------
+Hoefijzer
+---------------
+Metalen hoefijzer.
+	Het hing in de deur van het plein.
+---------------
+Aansteker
+---------------
+Metalen aansteker. Het lijkt erop dat de vlam
+	sterker is dan een normale aanstekers.
+---------------
+Wassen pop
+---------------
+Pop gesneden uit was.
+	Het lag in een cel.
+---------------
+Kabelknipper
+---------------
+Gereedschap om draden of elektrische kabels door te knippen.
+---------------
+Verdunner
+---------------
+Klein blikje gevuld met verdunner.
+	Het lag in de lift.
+---------------
+"De Kleine Zeemeermin" muziekdoos
+---------------
+Muziekdoos met een figuur uit het
+	sprookje "De Kleine Zeemeermin".
+	Gevonden bij de tuinfontein. 
+---------------
+"Assepoester" muziekdoos
+---------------
+Muziekdoos met een figuur uit het
+	sprookje "Assepoester".
+	Gevonden in de koffer in kamer 202.
+---------------
+"Sneeuwwitje" muziekdoosje
+---------------
+Muziekdoos met een figuur uit het
+	sprookje "Sneeuwwitje".
+	Gevonden in de bijkeuken.
+---------------
+Blikopener
+---------------
+Gereedschap voor het openen van blikjes.
+---------------
+Gloeilamp
+---------------
+Gevonden in het blikje in de keuken van de bar.
+	Normale gloeilamp.
+---------------
+Roestkleurig ei
+---------------
+Het is zo groot als een kwartel-ei.
+	Pyramid Head hield het vast.
+---------------
+Scharlakenrood ei
+---------------
+Ongeveer zo groot als een kwartelei.
+	Piramidekop hield het vast.
+---------------
+Boek "Verloren Herinneringen"
+---------------
+Een boek over de geschiedenis en legendes
+	van deze stad en de omgeving.
+---------------
+Boek "Bloedrode Ceremonie"
+---------------
+Over een of andere oude god.
+	Auteur onbekend.
+---------------
+Wit chrisma 
+---------------
+Glazen flesje met melkwitte zalfolie.
+---------------
+Kelk van obsidiaan
+---------------
+Oud uitziende kelk gesneden uit puur
+	obsidiaan. Gevonden in het oude museum.
+---------------
+Blauwe edelsteen
+---------------
+Misschien kan ik het ergens gebruiken...
+---------------
+Wit bord
+---------------
+Wit metalen bord met vierkante gaten
+	erin gestanst. Gevonden in de gang 
+	van 2e verdieping.
+---------------
+Zwart bord
+---------------
+Zwart metalen bord met vierkante gaten
+	erin gestanst. Gevonden in de tuin
+	van de 2e verdieping.
+---------------
+Rood bord
+---------------
+Rode metalen plank met vierkante gaten
+	erin gestanst. Gevonden in de tuin
+	van de 2e verdieping.
+---------------
+Acacia sleutel
+---------------
+Gegraveerd met een Acacia bloem.
+	Gevonden in een stenen plaat.
+---------------
+Lucifers
+---------------
+Er zijn nog maar twee a drie lucifers over.
+	Gevonden in de kinderkamer.
+---------------
+Verjaardagskaart en cadeau
+---------------
+Een verjaardagskaart en ongeopend cadeau van Amy.
+---------------
+Witte vloeistof
+---------------
+Klein flesje gevuld met een onbekende
+	witte vloeistof. Op het etiket staat: 
+	"Ik ontken u."
+---------------
+Het lijkt erop dat het hetzelfde type 
+	batterij is	van de zaklamp.
+---------------
+Het mes is bevlekt met iets roods.
+---------------
+Nu ik er aan denk, er was een
+	grote klok aanwezig in kamer 208...
+---------------
+Op de achterkant van de munt staat een halve maan.
+---------------
+Het lijkt op een oude man.
+---------------
+De gevangene lijkt op een vrouw.
+---------------
+Er staat "binnenplaats."
+---------------
+Er werd op mijn hand getrapt toen ik het 
+	probeerde  te pakken. Ik vraag me af wat er is gebeurd
+	met dat kind?
+---------------
+Op het label staat
+	"brandtrap."
+---------------
+Er was een brandtrap aan het 
+	westelijke eind van de gang, op de 2e verdieping.
+	Misschien kan ik hem daar gebruiken?
+---------------
+Dit moet de sleutel zijn die in dat briefje wordt genoemd.
+	Degene die "achter was gelaten bij oom David."
+---------------
+Er staat "Noordzijde Trappenhuis."
+---------------
+Er staat "Het is twijfel die u lijdt 
+	naar het vagevuur."
+---------------
+Kamer 312 is de kamer waar Mary en
+	ik drie jaar geleden verbleven.
+---------------
+Op het label staat "Silent Hill" geschreven
+	met mijn handschrift.
+---------------
+Dit is de videoband
+	die ik destijds heb opgenomen. 
+---------------
+In de steel is een slang gekerfd.
+---------------
+<<CENTER-PARAGRAPH><COLOR-BLUE>In mijn slapeloze dromen,
+	zie ik die stad.
+	Silent Hill.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Je beloofde dat je 
+	daar naar toe zou brengen.
+	Maar je hebt het nooit gedaan.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik ben daar nu alleen...
+	Op onze "speciale plek..."
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Wachtend op jou...<SEPARATORB>
+---------------
+Er is niets geschreven op
+	het briefpapier.<SEPARATORB>
+---------------
+Er zit niets in de envelop.
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Mijn liefste Laura, 
+	Ik laat deze brief achter bij Rachel
+	om aan je te geven als ik er niet meer ben.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik ben nu ver weg. 
+	Op een rustige, mooie plek.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Vergeef me dat ik geen afscheid 
+	heb genomen	voordat ik vertrok.
+	
+<CENTER-PARAGRAPH><COLOR-BLUE>Zorg goed voor jezelf, Laura. 
+
+<CENTER-PARAGRAPH><COLOR-BLUE> Wees lief voor de zusjes.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>En Laura, over James...
+	Ik weet dat je hem haat, omdat je denkt dat hij 
+	niet aardig voor me is, maar alsjeblieft...
+	geef hem een kans.
+	
+<CENTER-PARAGRAPH><COLOR-BLUE>Het is waar dat hij een beetje nors is, 
+	en niet veel lacht. Maar daaronder is hij echt
+	een lief persoon.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Laura...
+	Ik heb van je gehouden als mijn 
+	eigen dochter. 
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Als dingen anders waren gelopen,
+	hoopte ik je te adopteren.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Laura, van harte gefeliciteerd met je achtste verjaardag.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Jouw beste vriendin voor het leven,
+	Mary<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>De naam komt van de legende
+	van de mensen wiens land gestolen was.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Ze noemden deze plaats "De plaats
+	van de Stille Geesten." Met "Geesten,"
+	bedoelden ze niet alleen hun dode
+	familieleden, maar ook geesten
+	waarvan ze geloofden dat ze in de bomen,
+	rotsen en water rondom hen woonden.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Volgens de legende was dit
+	de plek waar de heiligste ceremonies
+	plaatsvonden.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Maar het waren niet de voorouders 
+	van de mensen die nu in deze stad wonen, maar diegene die het 
+	land van de oorspronkelijke bewoners hebben afgepakt. 
+	Er waren andere voor hen. 
+
+<CENTER-PARAGRAPH><COLOR-BLUE>In die tijd droeg deze stad
+	een andere naam. Maar die naam is
+	nu hopeloos verloren in de sluier
+	van de tijd.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Wat we weten is dat 
+	er een andere naam was en dat, voor een bepaalde reden, 
+	de stad werd verlaten door haar inwoners<SEPARATORB>
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Spreek.
+	Ik ben de Bloedrode.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De leugens en de nevel zijn 
+	niet zij, maar ik.
+	Jullie weten allemaal dat ik Eén ben.
+	Ja, en de Eén ben ik.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Gelovigen, hoor mij!
+	Twintig maal twintig mannen en
+	zevenduizend beesten.
+	Luister naar mijn woorden 
+	en spreek ze uit tot allen
+	dat zij zich onderwerpen onder 
+	het licht van de trotse 
+	en genadeloze zon.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Bittere wraak zal ik 
+	op u brengen en	gij zult mijn eeuwige toorn ondergaan.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De schoonheid van de verwelkende bloem
+	en de laatste strijd van de stervende
+	man, dit zijn mijn zegeningen.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Op de plaats der stilte,
+	zult gij mij, en alles wat in mij zit, altijd aanroepen.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Oh, trotse geur van het leven die
+	naar het hart vliegt. Oh kelk
+	die bruist met de witste
+	wijn, het is in u 
+	dat alles begint.<SEPARATORB>
+---------------
+Zit dit ding zonder batterijen?
+	Er is geen licht als ik op de knop druk.
+---------------
+Is dit het kapot?
+	Er gebeurd niets als ik op de schakelaar druk. 
+---------------
+Ik heb het <COLOR-GREEN>Gezondheids-drankje<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>EHBO-koffer<COLOR-WHITE>	op de plank gelegd.<SEPARATORB>
+---------------
+ik heb de <COLOR-GREEN>Ampulle<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb het <COLOR-GREEN>pistool<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+ik heb de <COLOR-GREEN>pistool munitie<COLOR-WHITE>	op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>shotgun<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>shotgun munitie <COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb het <COLOR-GREEN>jachtgeweer<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>jachtgeweer munitie<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>hyper spuitbus<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>plank<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>stalen pijp<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb het <COLOR-GREEN>grote mes<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>kettingzaag<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>zaklamp<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>radio<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>foto van Mary<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>brief van Mary<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb <COLOR-GREEN>Laura's brief<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb <COLOR-GREEN>Angela's mes<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>onderzoekskamer sleutel<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>sleutel van hotelkamer 312<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>verdunner<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>"De Kleine Zeemeermin" muziekdoos<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>"Assepoester" muziekdoos<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb het <COLOR-GREEN>"Verloren Herinneringen" boek<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb het <COLOR-GREEN>witte chrisma<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>kelk van obsidiaan<COLOR-WHITE>
+	op de plank gelegd.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>hondensleutel<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+---------------
+Op de achterkant staat een grafsteen.
+---------------
+Op de achterkant staat een nest met eieren.
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Als de Witte Adem is gevonden,
+	zal ik dit ding opdragen.
+	Oh Geest van de Mist,
+	Schenk ons eeuwig geluk.
+
+...staat er op de achterkant geschreven.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Als de Duistere Graal is gevonden,
+	zal ik dit ding opdragen.
+	Jij die de dood ontkent,
+	Schenk ons eeuwig geluk.
+
+...staat er op de achterkant geschreven.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Wanneer de Bloedrode Woorden zijn gevonden,
+	zal ik dit ding opdragen.
+	Oh Goden, diep in slaap.
+	Geef ons eeuwig geluk.
+	
+...staat er op de achterkant geschreven.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>AAN MIJN LIEFSTE PAPA
+	GELUKKIGE VERJAARDAG!
+	VAN AMY BALDWIN<SEPARATORB>
+---------------
+Optie
+---------------
+Ik heb de <COLOR-GREEN>blauwe edelsteen<COLOR-WHITE>
+	op de plank gelegd.<SEPARATORB>

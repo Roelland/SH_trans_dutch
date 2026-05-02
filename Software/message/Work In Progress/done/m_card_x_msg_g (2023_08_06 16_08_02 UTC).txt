@@ -1,0 +1,484 @@
+﻿--------------- strings=217 language=german
+---------------
+Opslaan op elke positie
+---------------
+Onbekende naam
+---------------
+<COLOR-WHITE>Bos
+---------------
+<COLOR-WHITE>Parkeerplaats
+---------------
+<COLOR-WHITE>Caravan
+---------------
+<COLOR-WHITE>Zuid-West Appartment,  Trap
+---------------
+<COLOR-WHITE>Appartment, 2E Kamer
+---------------
+<COLOR-WHITE>Westzijde Appartment, 1E Kamer
+---------------
+<COLOR-WHITE>Westzijde Appartment, 2E Kamer
+---------------
+<COLOR-WHITE>Motel
+---------------
+<COLOR-WHITE>Ziekenuis Kantoor
+---------------
+<COLOR-WHITE>Ziekenuis 3E Patiëntkamer
+---------------
+<COLOR-WHITE>Ziekenuis 1E Gang
+---------------
+<COLOR-WHITE>Ziekenuis Trappenhuis
+---------------
+<COLOR-WHITE>Ziekenuis Entreebalie
+---------------
+<COLOR-WHITE>Historisch Genootschapsgebouw
+---------------
+<COLOR-WHITE>Gevangenis-Kantine
+---------------
+<COLOR-WHITE>Gevangenis Toilet
+---------------
+<COLOR-WHITE>Lift
+---------------
+<COLOR-WHITE>Gang, Labyrint
+---------------
+<COLOR-WHITE>Catacombe
+---------------
+<COLOR-WHITE>Pier
+---------------
+<COLOR-WHITE>Hotel Lobby
+---------------
+<COLOR-WHITE>Hotel Personeelslift Kamer
+---------------
+<COLOR-WHITE>Hotel 3E, Gang
+---------------
+<COLOR-WHITE>Hotel, 1E, Gang
+---------------
+Selecteer spel gegevens
+---------------
+MEMORY CARD(PS2) controleren
+---------------
+MEMORY CARD(PS2) niet geplaatst.
+---------------
+MEMORY CARD(PS2) niet geformatteerd.
+---------------
+Wil je het formateren?
+---------------
+Dit is geen	MEMORY CARD(PS2)
+---------------
+Vervang voor een MEMORY CARD (PS2)
+	met 94 KB of meer vrije ruimte.
+---------------
+Geen gegevens beschikbaar.
+---------------
+Gegevens zijn corrupt.
+---------------
+<COLOR-BLUE>Opslaan Mogelijk
+---------------
+Nieuw bestand opslaan
+---------------
+Formateren.
+---------------
+Formateer fout.
+---------------
+<COLOR-BLUE>Bezig met opslaan...
+---------------
+Opgeslagen.
+---------------
+Fout tijdens opslaan.
+---------------
+Laden.
+---------------
+Laden voltooid.
+---------------
+Laadfout.
+---------------
+Gegevens is corrupt.
+---------------
+Gegevens overschrijven?
+---------------
+Opslaan stoppen?
+---------------
+MEMORY CARD slot 1
+---------------
+MEMORY CARD slot 2
+---------------
+Aantalen 
+---------------
+Onvoldoende ruimte op 
+	MEMORY CARD(PS2).
+
+Om op te slaan, moet je schijfruimte op 
+	je MEMORY CARD(PS2) van 94 KB
+	of meer beschikbaar hebben. 
+
+Je kunt niks opslaan gedurende de game.
+	Wil je alsnog toch beginnen?
+---------------
+MEMORY CARD(PS2) niet geplaatst.
+
+Om op te slaan, moet je schijfruimte op 
+	je MEMORY CARD(PS2) van 94 KB
+	of meer beschikbaar hebben. 
+
+Je kunt het spel niet opslaan.
+	Wil je alsnog toch beginnen?
+---------------
+Vervang het alsjeblieft met een
+	 MEMORY CARD(PS2) van 94 KB
+	of meer schijfruimte beschikbaar. 
+---------------
+Niet voldoende ruimte
+---------------
+Actie
+---------------
+Raadsel
+---------------
+Makkelijk
+---------------
+Normaal 
+---------------
+Moeilijk
+---------------
+Datum
+---------------
+Tijd
+---------------
+Opslaan
+---------------
+MEMORY CARD(PS2) niet
+	verplaatsen of verwijderen.
+	Reset of schakel console niet uit.
+---------------
+SILENT HILL 2 File <VARIABLE-01>
+---------------
+Kan geen nieuwe bestand aanmaken. 
+---------------
+Wil je daadwerkelijk de spelvoorgang verwijderen?
+---------------
+<COLOR-BLUE>Verwijderen...
+---------------
+Verwijdering voltooid. 
+---------------
+Er is een fout opgetreden tijdens het verwijderen.
+---------------
+<VARIABLE-01> KB nodig voor een extra gamesave 
+---------------
+<VARIABLE-01> KB nodig voor een nieuwe gamesave 
+---------------
+Vrije ruimte: <VARIABLE-01> KB
+---------------
+Verwijder met Backspace
+---------------
+Game data van MEMORY CARD(PS2)
+	in MEMORY CARD slot 1 wordt geladen
+---------------
+Game data van MEMORY CARD(PS2)
+	in MEMORY CARD slot 2 wordt geladen
+---------------
+Autom. laden voltooid.
+---------------
+？？？？？？？２　Ｆ<XOFFSET-04>ｉ<XOFFSET-08>ｌ<XOFFSET-06>ｅ<XOFFSET-02><VARIABLE-01>
+---------------
+Extra
+---------------
+Beginner
+---------------
+Game Resultaat
+---------------
+<COLOR-WHITE>Maria: Villa, Woonmaker  
+---------------
+<COLOR-WHITE>Maria: Villa 1E Gang  
+---------------
+<COLOR-WHITE>Maria: West Appartment 1E
+---------------
+MU
+---------------
+MU 1A
+---------------
+MU 1B
+---------------
+MU 2A
+---------------
+MU 2B
+---------------
+MU 3A
+---------------
+MU 3B
+---------------
+MU 4A
+---------------
+MU 4B
+---------------
+Memory Unit
+---------------
+Memory Unit 1A
+---------------
+Memory Unit 1B
+---------------
+Memory Unit 2A
+---------------
+Memory Unit 2B
+---------------
+Memory Unit 3A
+---------------
+Memory Unit 3B
+---------------
+Memory Unit 4A
+---------------
+Memory Unit 4B
+---------------
+HD  
+---------------
+Opslag Map
+---------------
+Tijdens het opslaan,
+---------------
+Tijdens het laden,
+---------------
+was verwijderd. 
+---------------
+Druk op Return om verder te gaan.
+---------------
+PC niet uitschakelen
+---------------
+Verwijder geen opslagschijf of controllers.
+---------------
+Druk op START. 
+---------------
+Verbind de controller 
+	en druk op START om verder te gaan. 
+---------------
+<VARIABLE-01> KB nodig voor een extra gamesave. 
+---------------
+<VARIABLE-01> KB nodig voor een nieuwe gamesave.   
+---------------
+Memory Unit niet gevonden. 
+---------------
+Vrije ruimte: <VARIABLE-01> Blok  
+---------------
+Memory Unit controleren.
+---------------
+Harde Schijf controleren.
+---------------
+Verwijder de data van de
+	Xbox Dashboard.  
+---------------
+Onvoldoende ruimte op
+	Memory Unit. 
+
+Om je spelgegevens op te slaan,
+	moeten er minstens 6 blokken 
+	op de harde schijf of 13 blokken
+	op de Memory Unit nodig.
+
+Je kunt het spel niet opslaan.
+	Wil je alsnog toch beginnen?
+---------------
+Te weinig ruimte op de
+	Harde schijf: Maak <VARIABLE-01> blokken vrij
+	in de Xbox Dashboard.<SEPARATORB>
+---------------
+Voor de beste speelervaring met 
+	"Silent Hill 2: Restless Dream" 
+	is het aan te raden de gegevens 
+	eerst op de harde schijf op te slaan.
+---------------
+Gegevens opslaan op je harde schijf?
+---------------
+<VARIABLE-01> bloks nodig. 
+---------------
+Ca. <VARIABLE-01> bloks nodig. 
+---------------
+Selecteer "Installeren" in het Titelscherm 
+	om de gegevens op harde schijf te installeren.
+---------------
+Selecteer "Installeren" in het Optiemenu 
+	om de gegevens op harde schijf te installeren.
+---------------
+Druk op A-knop om verder te gaan.
+---------------
+Installatie gestart. 
+---------------
+Gegevens worden geinstaleert
+	Schakel Xbox niet uit.
+---------------
+Installatie voltooid.
+---------------
+Installatie mislukt.
+---------------
+Installeren effecten
+---------------
+Harde Schijf controleren ... 
+---------------
+Installatie afgerond. 
+---------------
+<COLOR-RED>Save game is beschadigd.
+---------------
+Map is beschadigd.
+---------------
+Memory Unit is niet geformatteerd.
+---------------
+Memory Unit "<VARIABLE-01>" opslaan.
+---------------
+Niet mogelijk om op te slaan. 
+---------------
+<COLOR-BLUE>Laden gamesave...
+---------------
+Niet mogelijk om gamesave te laden.
+---------------
+Verwijderen mislukt. 
+---------------
+Press START to continue.
+---------------
+The Xbox memory unit <VARIABLE-01>
+	was removed during use.
+---------------
+<VARIABLE-01> KB needed for additional save
+---------------
+<VARIABLE-01> KB needed for new game save
+---------------
+Free space: <VARIABLE-01> KB
+---------------
+Insufficient space on the Hard Disk. 
+	Reserve <VARIABLE-01> block from the
+	Xbox Dashboard.<SEPARATORB>
+---------------
+To save your game data, at least 6
+	blocks on the Hard Disk or 13 blocks
+	on the Memory Unit are needed.
+
+You cannot save during the game.
+	Do you wish to begin anyway?
+---------------
+Is het echt mogelijk dit te verwijderen?
+---------------
+Unable to delete saved game.
+---------------
+No folder.
+---------------
+<COLOR-BLUE>Opslaan Mogelijk
+---------------
+SILENT HILL 2 Save Files
+---------------
+？？？？？？？２　？？？？<VARIABLE-01>
+---------------
+Kan geen nieuwe map aanmaken.
+---------------
+Level Null
+---------------
+<COLOR-WHITE>TGS-Modus
+---------------
+<COLOR-WHITE>Toilet/Caravan/Bar
+---------------
+<COLOR-WHITE>Observatiedek 
+---------------
+<COLOR-WHITE>Bos
+---------------
+<COLOR-WHITE>Stad, Oost
+---------------
+<COLOR-WHITE>App. Oostzijde 1E
+---------------
+<COLOR-WHITE>App. Oostzijde 2E
+---------------
+<COLOR-WHITE>App. Oostzijde 3E W
+---------------
+<COLOR-WHITE>App. Oostzijde 3E O
+---------------
+<COLOR-WHITE>App. Westzijde 1E
+---------------
+<COLOR-WHITE>App. Westzijde 2E
+---------------
+<COLOR-WHITE>Appartement Trap
+---------------
+<COLOR-WHITE>Appartement, Buiten
+---------------
+<COLOR-WHITE>Stad, West
+---------------
+<COLOR-WHITE>Bowlingbaan
+---------------
+<COLOR-WHITE>Heaven's Night, steegje
+---------------
+<COLOR-WHITE>Heaven's Night
+---------------
+<COLOR-WHITE>Ziekenhuis, 1E
+---------------
+<COLOR-WHITE>Ziekenhuis, 2E
+---------------
+<COLOR-WHITE>Ziekenhuis, 3E
+---------------
+<COLOR-WHITE>Ziekenhuistrap/Lift
+---------------
+<COLOR-WHITE>Ziekenhuis-alt. 1E W
+---------------
+<COLOR-WHITE>Ziekenhuis-alt, 1E O
+---------------
+<COLOR-WHITE>Ziekenhuis-alt., 2E 
+---------------
+<COLOR-WHITE>Ziekenhuis-alt., 3E
+---------------
+<COLOR-WHITE>Ziekenhuis-alt., Trap/Kelder
+---------------
+<COLOR-WHITE>Ziekenhuis-alt., Gang
+---------------
+<COLOR-WHITE>Historisch Genootschapsgebouw 
+---------------
+<COLOR-WHITE>Vreemd Gebied 1
+---------------
+<COLOR-WHITE>Vreemd Gebied 2
+---------------
+<COLOR-WHITE>Gevangenis Noord
+---------------
+<COLOR-WHITE>Gevangenis Zuid
+---------------
+<COLOR-WHITE>Ondergrondse Gevangenis
+---------------
+<COLOR-WHITE>West-Labyrinth
+---------------
+<COLOR-WHITE>Oost-Labyrinth
+---------------
+<COLOR-WHITE>Noord-Labyrinth
+---------------
+<COLOR-WHITE>Eddie Eindbaas
+---------------
+<COLOR-WHITE>Meer
+---------------
+<COLOR-WHITE>Hotel Kelder
+---------------
+<COLOR-WHITE>Hotel, 1E
+---------------
+<COLOR-WHITE>Hotel, 2E
+---------------
+<COLOR-WHITE>Hotel, 3E
+---------------
+<COLOR-WHITE>Hotel, Kelder, alt.
+---------------
+<COLOR-WHITE>Hotel, 1E, alt.
+---------------
+<COLOR-WHITE>Hotel, 2E, alt.
+---------------
+<COLOR-WHITE>Hotel, 3E, alt.
+---------------
+<COLOR-WHITE>Nooduitgang
+---------------
+<COLOR-WHITE>Einde - Verlossing
+---------------
+<COLOR-WHITE>Einde - Maria
+---------------
+<COLOR-WHITE>Einde - Van Koele Meren
+---------------
+<COLOR-WHITE>Einde - Herboren
+---------------
+<COLOR-WHITE>Einde - Hond
+---------------
+<COLOR-WHITE>Maria: Een Hemelse Nacht
+---------------
+<COLOR-WHITE>Maria: Stad
+---------------
+<COLOR-WHITE>Maria: Villa, 1E
+---------------
+<COLOR-WHITE>Maria: Villa, 2E
+---------------
+<COLOR-WHITE>Maria: Villa, Kelder
+---------------
+<COLOR-WHITE>Maria: Appartment West
+---------------
+Quick Save

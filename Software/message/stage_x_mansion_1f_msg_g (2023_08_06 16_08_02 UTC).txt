@@ -1,0 +1,372 @@
+﻿--------------- strings=109 language=german
+---------------
+Kennen Sie ein Mädchen namens
+	Amy? 
+---------------
+Warum fragen Sie? 
+---------------
+Dieser Brief, "AN MEINEN
+	LIEBSTEN PAPA" ... Er ist
+	von einem Mädchen namens
+	Amy Baldwin.   
+---------------
+Sind Sie "PAPA"? 
+---------------
+Ja. 
+---------------
+Wo haben Sie ihn gefunden? 
+---------------
+Auf dem Dachboden. 
+---------------
+Oh ... 
+---------------
+Was für ein Idiot ...
+	Jetzt ... Wo es zu spät ist, 
+	verstehe ich endlich warum. 
+---------------
+Warum sie dort war ... 
+---------------
+Warum sie den leeren Umschlag
+	in der Hand hatte, als sie ... als sie
+	fiel ...
+---------------
+Ernest, Amy ... Ist sie ...?  
+---------------
+Entschuldigung. 
+	Es tut mir Leid, dass ich Sie
+	daran erinnert habe.  
+---------------
+Das braucht Ihnen nicht Leid zu tun. 
+	Sie haben mich nicht daran erinnert.  
+---------------
+Ich hab's nie vergessen...  
+---------------
+Maria. 
+---------------
+Manche Dinge vergessen wir und
+	manche Dinge können wir nie
+	vergessen ...   
+---------------
+Schon merkwürdig ... Ich weiß nicht,
+	was trauriger ist. 
+---------------
+Es ist 10 Jahre her, aber
+	ich bin immer noch ... 
+---------------
+Ernest ... es tut mir Leid.
+	Ich wusste nicht... 
+---------------
+Nein, schon in Ordnung. 
+---------------
+Maria, der Brief ... 
+---------------
+Ich lasse ihn hier. 
+---------------
+Danke. 
+---------------
+Maria ... ? 
+	Dann sind Sie also ...  
+---------------
+Genau. 
+	Deshalb konnten Sie mich sehen.  
+---------------
+Hm?
+---------------
+Dann kann ich also vielleicht
+	auch auf ein Wunder hoffen? 
+---------------
+Wovon reden Sie?  
+---------------
+Im Apartment nebenan ist eine
+	Flasche mit einer weißen Flüssigkeit.  
+---------------
+Ich weiß nicht genau wo, aber ich
+	weiß, dass sie dort irgendwo ist.   
+---------------
+Ich muss sie haben. 
+---------------
+Ich ... soll sie für Sie holen?  
+---------------
+Bitte ... 
+---------------
+Warum holen Sie sie nicht selbst?  
+---------------
+Glauben Sie mir, ich würde,
+	wenn ich könnte. Aber ich ...   
+---------------
+... Weiß? 
+---------------
+Ich mache Ihnen die Tür zur
+	Treppe auf.   
+---------------
+Ernest, glauben Sie wirklich,
+	dass es funktionieren wird?  
+---------------
+Ich weiß nicht ... 
+---------------
+Naja, ok. Es macht mir nichts aus,
+	für eine unmögliche Sache zu
+	kämpfen. 
+---------------
+Ist jedenfalls besser, als
+	aufzugeben und nichts zu tun. 
+---------------
+Maria ... vielen Dank. 
+---------------
+Sie glauben wirklich an Wunder?  
+---------------
+Dies ist Silent Hill. 
+---------------
+Tja, das ist vielleicht das Problem. 
+---------------
+Oh, Maria, sie denken zu viel. 
+	Ich stamme von hier.
+	Das ist meine Stadt.   
+---------------
+Vielen Dank, Maria. 
+---------------
+Das ist der einzige Gegenstand,
+	den ich nicht selbst holen konnte. 
+---------------
+Ich habe erst davon erfahren,
+	als ich das Haus nicht mehr
+	verlassen konnte. 
+---------------
+Bis dann ... 
+---------------
+Ja, aber werden ... 
+---------------
+Maria, die Götter sind hier. 
+---------------
+Sie wissen es auch. 
+	Sie wurden in dieser Stadt geboren. 
+---------------
+Ich bin nicht sicher, ob "Gott"
+	das richtige Wort ist.  
+---------------
+Glauben Sie an das Schicksal? 
+---------------
+Nicht wirklich. 
+---------------
+Dann ist es gut. 
+---------------
+Ernest, kann ich die öffnen? 
+---------------
+Das ist eine Sackgasse. 
+	Dahinter geht's nicht weiter. 
+---------------
+Ich weiß. 
+---------------
+Und ... wenn ich jetzt gesagt hätte,
+	dass ich an das Schicksal glaube? 
+---------------
+Dieser James ist ein
+	schlechter Mann. 
+---------------
+James ... ? 
+---------------
+J-ja ... ich weiß. 
+---------------
+Er sucht nach einer Maria in Ihnen,
+	die Sie nicht sind. 
+---------------
+Weil er nett ist. 
+---------------
+Wissen Sie ... etwas? 
+---------------
+Ja ... Maria, 
+	Sie sind ... 
+---------------
+Naja, das glauben Sie. Aber Sie
+	wissen nichts mit Sicherheit. 
+---------------
+Das ist in Ordnung. 
+---------------
+Okay. 
+---------------
+Ich habe die <COLOR-GREEN>Karte vom
+	Baldwin-Haus<COLOR-WHITE>.<SEPARATORB>
+---------------
+Der Kamin ist abgeriegelt. 
+	"Nicht benutzen" steht darauf. <SEPARATORB>
+---------------
+Aus irgendeinem Grund steht
+	eine nach oben führende Leiter
+	im Kamin.  
+
+Es scheint ein Loch dort oben
+	zu geben.
+
+Die Leiter hinaufsteigen? <SELECT-YES-OR-NO>
+---------------
+Die Leiter hinuntersteigen? <SELECT-YES-OR-NO>
+---------------
+In der Mitte des Grabsteins gibt
+	es eine quadratische Vertiefung. 
+
+Und darüber wurde eine
+	Grabinschrift vorsichtig
+	eingemeißelt. 
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Mit dir starb die Freude. 
+	Was bleibt ist Verzweiflung und 
+	eine Zukunft ohne Bedeutung. 
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Aber ich werde nie aufgeben. 
+	Um dein wunderschönes
+	Lächeln wieder zu sehen, 
+	Um den Segen der
+	Götter zu erbitten. 
+	Ich warte auf diesen Tag.    
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Wenn die Tafeln alles bedecken 
+	Ist auch alle Traurigkeit bedeckt 
+	Aber bis meine Träume zur
+	Wirklichkeit zurückkehren Werde 
+	ich all den Schmerzen schlucken
+	müssen. 
+
+Unterhalb der Vertiefung ist ein
+	Schlüssel fest im Stein eingebettet. 
+
+Egal was ich versuche, ich
+	bekomme ihn nicht heraus. <SEPARATORB>
+---------------
+Die Tafel wurde eingesetzt. 
+
+Die Tafel entfernen?  <SELECT-YES-OR-NO>
+---------------
+Die Tafel wurde eingesetzt. 
+
+Die Löcher in den Tafeln
+	überschneiden sich. Ich kann immer
+	noch die andere Seite sehen. 
+
+Die Tafel entfernen?  <SELECT-YES-OR-NO>
+---------------
+Drei Tafeln wurden eingesetzt.  <SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>"Verlorene Erinnerungen" 
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Ich habe großes Vertrauen - man
+	könnte sogar sagen Glauben - in das
+	Wunder der "Wiederauferstehung
+	von den Toten". 
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Auf dem Berg, 
+	auf den das Licht herabstieg, 
+	intonierte das Tier sein Lied. 
+	Mit Worten aus Blut, 
+	Tropfen aus Nebel und dem Gefäß 
+	der Nacht wurde 
+	das Grab zu einem offenen Feld. 
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Die Menschen weinten vor
+	Angst und Freude über die
+	Wiedervereinigung, aber ich
+	wankte nicht in meinem
+	Glaube an die Erlösung von
+	Xuchilpaba.
+
+<CENTER-PARAGRAPH><COLOR-BLUE> Auch die alten Legenden berichten
+	davon. 
+	 Für die ursprünglichen Anbeter war
+	der Tod nicht das Ende, sondern nur
+	der Weg, auf dem der Verstorbene
+	zur Natur zurückkehrte. 
+	 Sie glaubten auch, dass dieser
+	Vorgang umkehrbar sei.    
+
+Jemand hat etwas unten auf die
+	Seite geschrieben. 
+
+Hat Ernest das geschrieben? 
+	Was bedeutet das? 
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Blut = Rot, 
+	Nebel = Weiß, 
+	Nacht = Schwarz  <SEPARATORB>
+---------------
+Ich habe eine <COLOR-GREEN>schwarze Tafel<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ich habe eine <COLOR-GREEN>rote Tafel<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ich habe den <COLOR-GREEN>Akazien-Schlüssel<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ich kann es nicht öffnen. <SEPARATORB>
+---------------
+Die Läden sind zu. 
+	Hier komm ich nicht durch.<SEPARATORB>
+---------------
+Tot ... <SEPARATORB>
+---------------
+Bei der Überschneidung der drei
+	Tafeln wurde der Schlüssel
+	freigegeben. <SEPARATORB>
+---------------
+Ich habe die <COLOR-GREEN>weiße Tafel<COLOR-WHITE> entfernt. <SEPARATORB>
+---------------
+Ich habe die <COLOR-GREEN>schwarze Tafel<COLOR-WHITE>
+	entfernt.<SEPARATORB>
+---------------
+Ich habe die <COLOR-GREEN>rote Tafel<COLOR-WHITE> entfernt.  <SEPARATORB>
+---------------
+<GLOBALYOFFSET-BOARDPUZZLE><SELECTABLE-TEXT>Unverändert einsetzen.<SELECTABLE-TEXT>Um 90 Grad nach rechts drehen und einsetzen.<SELECTABLE-TEXT>Um 180 Grad drehen und einsetzen.<SELECTABLE-TEXT>Um 90 Grad nach links drehen und einsetzen.<SEPARATORB>
+---------------
+Ich setze die <COLOR-GREEN>weiße Tafel<COLOR-WHITE> in
+	das Loch ein.   <SEPARATORB>
+---------------
+Ich setze die <COLOR-GREEN>schwarze Tafel<COLOR-WHITE> in
+	das Loch ein.<SEPARATORB>
+---------------
+Ich setze die <COLOR-GREEN>rote Tafel<COLOR-WHITE> in das
+	Loch ein.    <SEPARATORB>
+---------------
+Alles bloß Geschirr. 
+	Interessiert mich nicht. <SEPARATORB>
+---------------
+Da ist nichts drin. 
+	Schade ... <SEPARATORB>
+---------------
+Es ist ein Gemälde mit Blumen. <SEPARATORB>
+---------------
+Es ist ein Stillleben. <SEPARATORB>
+---------------
+Es ist ein Globus. 
+	Der nützt mir nichts.  <SEPARATORB>
+---------------
+Ich hab keinen Grund das Telefon
+	zu benutzen. <SEPARATORB>
+---------------
+Ein paar dekorative Teller. 
+	Nicht besonders interessant. <SEPARATORB>
+---------------
+Hier ist ein Mop und ein Eimer. 
+	Ich hab' aber keine Lust sauber
+	zu machen. <SEPARATORB>
+---------------
+Hier gibt's nichts, was ich gerade
+	brauchen könnte. <SEPARATORB>
+---------------
+Hier komme ich nicht durch. 
+	Eine Wand versperrt den Weg. <SEPARATORB>
+---------------
+Das Bücherregal ist voll mit
+	mehrbändigen Ausgaben
+	kompliziert aussehender Bücher.
+
+Interessiert mich überhaupt nicht.  <SEPARATORB>
+---------------
+Hier ist eine Uhr, aber sie scheint
+	nicht mehr zu gehen.  
+
+Das nützt mir gar nichts. <SEPARATORB>
+---------------
+Auf dem Schreibtisch sind Bücher,
+	aber keines sieht interessant aus. <SEPARATORB>
+---------------
+Amys Geschenk für ihren Vater
+	Ernest. Mit der Geburtstagskarte
+	gefunden. 
+
+Ich glaube, dass lass ich hier. <SEPARATORB>

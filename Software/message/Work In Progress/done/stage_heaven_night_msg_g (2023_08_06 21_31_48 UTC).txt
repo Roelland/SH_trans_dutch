@@ -1,0 +1,37 @@
+﻿--------------- strings=9 language=german
+---------------
+<COLOR-BLUE>Heaven's Night<SEPARATORB>
+---------------
+Gewoon een normale tafel.
+	Er is niets vreemds aan.<SEPARATORB>
+---------------
+Gewoon een normaal podium.
+	Er is niets vreemds aan.<SEPARATORB>
+---------------
+Leeg blikje, gootsteen, kartonnen doos...
+	Niet is nuttig.<SEPARATORB>
+---------------
+Er zit niks in de doos.<SEPARATORB>
+---------------
+Opgestapelde kartonnen dozen.
+	Het lijkt er niet op dat er iets nuttigs
+	hier is.<SEPARATORB>
+---------------
+Flessen drank.
+	Ik heb dat nu niet nodig.
+
+Het is niet dat ik niet drink.
+	Eigenlijk, ik drink aardig wat.
+
+Om weg te komen van de pijn,
+	de eenzaamheid... Maar door te
+	drinken	verandert er nooit iets.
+
+Hoe dan ook, ik heb het nu niet nodig.
+	Er is iets dat ik moet doen.<SEPARATORB>
+---------------
+Flessen drank.
+	Er is niets anders van belang.<SEPARATORB>
+---------------
+Een bloemenvaas.
+	Er is niets anders van belang.<SEPARATORB>

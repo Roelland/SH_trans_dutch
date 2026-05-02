@@ -1,0 +1,59 @@
+﻿--------------- strings=29 language=german
+---------------
+ＳＰ<XOFFSET-03>Ｉ<XOFFSET-03>ＥＬ－ＥＲＧＥＢＮ<XOFFSET-03>Ｉ<XOFFSET-03>Ｓ
+---------------
+Actie-niveau
+---------------
+Raadsel-niveau
+---------------
+Makkelijk
+---------------
+Normaal
+---------------
+Moeilijk
+---------------
+Einde
+---------------
+Verlossing
+---------------
+Maria
+---------------
+Van Koele Meren
+---------------
+Herboren
+---------------
+Hond
+---------------
+Einde bereikt
+---------------
+Spelvoortgang
+---------------
+Totale tijd
+---------------
+Loopafstand
+---------------
+Renafstand
+---------------
+Objecten
+---------------
+Vijand Verslagen Door te Schieten
+---------------
+Vijand Verslagen Door te Vechten
+---------------
+Tijdsduur Roeiboot
+---------------
+Roeiboot Max. Snelheid
+---------------
+Totale Schade
+---------------
+Beoordeling
+---------------
+EXTRA
+---------------
+BEGINNER
+---------------
+Eindgegevens worden opgeslagen.
+---------------
+UFO 
+---------------
+Druk op Return om verder te gaan.

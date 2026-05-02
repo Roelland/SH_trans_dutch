@@ -1,0 +1,75 @@
+﻿--------------- strings=7 language=german
+---------------
+Da liegt etwas auf dem Boden.
+	...Ist das ein Tagebuch?<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>9. Mai
+	 Regen.
+	 Den ganzen Tag aus dem
+	Fenster gestarrt.
+	 Friedlich hier - nichts zu tun.
+	 Darf immer noch nicht nach
+	draußen.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>10. Mai
+	 Regnet immer noch.
+	 Sprach kurz mit dem Arzt.
+	 Hätten sie mich gerettet, wenn ich
+	keine Familie zu ernähren hätte?
+	 Ich weiß, dass ich erbärmlich bin,
+	schwach.
+	 Nicht jeder kann stark sein.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>11. Mai
+	 Wieder Regen.
+	 Die Meds haben mich heute krank
+	gemacht.
+	 Wenn's mir nur unter Drogen besser
+	geht, wer bin ich dann überhaupt?
+
+<CENTER-PARAGRAPH><COLOR-BLUE>12. Mai
+	 Wie immer Regen.
+	 Ich will niemandem mehr Ärger
+	bereiten, aber ich bin so oder so
+	eine Last.
+	 Kann es wirklich solch eine
+	Sünde sein, zu rennen statt zu
+	kämpfen?
+
+<CENTER-PARAGRAPH><COLOR-BLUE> Einige werden das sagen, aber sie
+	müssen nicht mein Leben leben.
+	 Das ist vielleicht egoistisch, aber
+	so will ich es.
+	 So ist es zu schwer.
+	 Es ist einfach zu schwer....
+
+<CENTER-PARAGRAPH><COLOR-BLUE>13. Mai
+	 Es ist schön draußen.
+	 Die Ärzte haben mir gesagt, dass
+	ich entlassen bin - dass ich nach
+	Hause gehen muss.
+	 Ich<LONG-LINE-PATIENTS-DIARY><SEPARATORB>
+---------------
+Hier hört das Tagebuch auf.
+	Es gibt keine weiteren Einträge.
+
+Wie kommt das Tagebuch hier
+	oben hin?<SEPARATORB>
+---------------
+Die Tür lässt sich nicht öffnen.
+	Sie wird irgendwie von der
+	anderen Seite zugehalten.
+
+Sie lässt sich nicht öffnen,
+	egal wie sehr ich's versuche.<SEPARATORB>
+---------------
+Der Maschendrahtzaun ist rostig
+	und brüchig. Ich könnt ihn wohl
+	zur Seite schieben, wenn ich
+	kräftig drücke.<SEPARATORB>
+---------------
+Es sieht so aus, als käme ich
+	hier nicht durch.<SEPARATORB>
+---------------
+Ich habe den <COLOR-GREEN>Schlüssel zum Dach<COLOR-WHITE>
+	benutzt.<SEPARATORB>

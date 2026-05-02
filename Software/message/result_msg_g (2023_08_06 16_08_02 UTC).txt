@@ -1,0 +1,59 @@
+﻿--------------- strings=29 language=german
+---------------
+ＳＰ<XOFFSET-03>Ｉ<XOFFSET-03>ＥＬ－ＥＲＧＥＢＮ<XOFFSET-03>Ｉ<XOFFSET-03>Ｓ
+---------------
+Action-Level
+---------------
+Rätsel-Level
+---------------
+EINFACH
+---------------
+NORMAL
+---------------
+SCHWIERIG
+---------------
+Ende
+---------------
+Verlassen
+---------------
+Maria
+---------------
+Im Wasser
+---------------
+Wiedergeburt
+---------------
+HUND
+---------------
+Ende erreicht
+---------------
+Speichervorgänge
+---------------
+Gesamtzeit
+---------------
+Entfernung im Gehen
+---------------
+Entfernung im Rennen
+---------------
+Objekte
+---------------
+Feind durch Schießen geschlagen
+---------------
+Feind durch Kampf geschlagen
+---------------
+Schiff-Abschnitt-Zeit
+---------------
+Schiffshöchstgeschwindigkeit
+---------------
+Gesamtschaden
+---------------
+Ihr Rang
+---------------
+EXTRA
+---------------
+ANFÄNGER
+---------------
+Abschlussdaten werden gespeichert.
+---------------
+UFO 
+---------------
+Zum Fortfahren "Enter" drücken

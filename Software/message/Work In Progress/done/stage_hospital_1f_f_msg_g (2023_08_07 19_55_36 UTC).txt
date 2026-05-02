@@ -1,0 +1,197 @@
+﻿--------------- strings=49 language=german
+---------------
+Maria en Laura zijn nog steeds
+	hier binnen. Ik kan ze niet
+	zomaar achterlaten.<SEPARATORB>
+---------------
+Er ligt hier iets als een kaart.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>[Jack Davis]
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Hij heeft in het verleden drie keer
+	zelfmoord geprobeerd te plegen om
+	onbekende redenen. Hoewel hij normaal
+	gesproken een voorbeeldpatiënt is die
+	de bevelen van de dokter en de verpleegkundigen
+	opvolgt, moet hij nauwlettend in de gaten
+	worden gehouden vanwege zijn vroegere patroon
+	van plotselinge en gewelddadige zelfmoordpogingen.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>[Joseph Barkin]
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Zijn ziekte lijkt geworteld te zijn in
+	het feit dat hij gelooft dat hij schuldig
+	is aan de dood van zijn dochter. Zijn
+	symptomen duiden op een psychotische
+	breuk en paranoïde wanen. Normaal kalm,
+	maar heeft de neiging tot geweld wanneer
+	opgewonden.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>[Joshua Lewis]
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Geschiedenis van ziekenhuisopname en
+	ook talrijke aanvallen, mishandelingen en
+	andere gewelddadige overtredingen. Hij heeft
+	een sterk vervolgingscomplex en de neiging
+	om dingen op te lossen door geweld. Extreme
+	voorzichtigheid noodzakelijk.<SEPARATORB>
+---------------
+Het lijkt te gaan over de patiënten
+	die hier zijn opgenomen. <SEPARATORB>
+---------------
+Er staat iets op geschreven.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>De potentie voor deze ziekte
+	zit in alle mensen, en onder
+	de juiste omstandigheden zou
+	elke man of vrouw, net zoals hij,
+	naar "de andere kant" worden gedreven.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>"De andere kant" is misschien
+	niet de beste term. Er is tenslotte 
+	geen muur tussen hier en daar. 
+	Het ligt op grens waar 
+	realiteit en onwerkelijkheid
+	elkaar kruisen. Het is een plaats 
+	die zowel dichtbij als ver weg is.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Sommigen zeggen dat het niet eens
+	een ziekte is. Ik kan het niet
+	met hen eens zijn. Ik ben een
+	arts, geen filosoof of
+	psychiater.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Maar soms moet ik mezelf deze
+	vraag stellen. Het is waar dat,
+	voor ons, zijn inbeeldingen
+	niets anders zijn dan de uitvindingen
+	van een drukke geest. Maar voor hem
+	is er geen andere realiteit.
+	Bovendien is hij daar gelukkig.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik vraag me af...
+	Waarom, in de naam der genezing,
+	moeten we hem hardhandig terughalen in
+	onze wereld - in onze realiteit?
+
+Er staat nog iets met de hand geschreven.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Joseph heeft mij de sleutel gegeven. 
+	Het is waarschijnlijk de sleutel voor die kist. <SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE> De pincode van deze maand is
+	"T." Vorige maand was het "X,"
+	en daarvoor was het "Z."
+	Maar wat gaan ze volgende maand
+	verzinnen? Dat is zo'n beetje alles wat 
+	ze kunnen uitdrukken met 4 cijfers.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Hoe dan ook, moet de deurcode naar 
+	de Patiëntenafdeling echt zo vaak
+	worden veranderd?<SEPARATORB>
+---------------
+Ik druk op de knoppen, maar de
+	lift beweegt niet.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>"Paarse Stier" sleutel<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik gebruikte de <COLOR-GREEN>sleutel van de onderzoekskamer<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>plattegrond van het ziekenhuis<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ben je van plan te gaan?
+---------------
+Maar we hebben Laura nog niet gevonden.
+---------------
+Laura.
+---------------
+Huh?
+---------------
+Ken je mijn naam?
+---------------
+Eddie heeft het me verteld.
+---------------
+Die grote, dikke kletskous.
+---------------
+Hoe ken je Mary?
+---------------
+Wat is het probleem?
+---------------
+Waarom kun je het me gewoon niet zeggen?
+---------------
+Ga je schreeuwen als ik het niet zeg?
+---------------
+Nee... dat doe ik niet.
+---------------
+Ik was bevriend met Mary.
+---------------
+We hebben elkaar ontmoet in het ziekenhuis.
+---------------
+Het was vorig jaar.
+---------------
+Leugenaar!!
+---------------
+Laura, ik...
+---------------
+Prima! Geloof me maar niet!
+---------------
+Maar vorig jaar... Mary was al...
+---------------
+Het spijt me, Laura.
+---------------
+Hoe dan ook, laten we gaan.
+---------------
+We kunnen later verder praten.
+---------------
+Dit is geen plek voor een kind.
+---------------
+Er zijn allerlei vreemde
+	dingen hier.
+---------------
+Ik kan niet geloven dat je
+	niet dat een ongedeert bent!
+---------------
+Waarom zou dat?
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>3e verdieping patiëntenvleugel hal - 7335<SEPARATORB>
+---------------
+Er is iets op het
+	prikbord geplakt. Maar het is eigenlijk
+	niets interessants.<SEPARATORB>
+---------------
+Verschillende soorten papieren en
+	documenten. Maar er is niets
+	interessants voor mij.<SEPARATORB>
+---------------
+Er is niets interessants.<SEPARATORB>
+---------------
+Er hangen allerlei memo's
+	op. Maar er is niets
+	bijzonders interessant.<SEPARATORB>
+---------------
+Er zit niets in.<SEPARATORB>
+---------------
+Er hangt een memo
+	aan de koelkast.
+
+<COLOR-BLUE>Alleen voedsel! Geen medicijnen bewaren!<SEPARATORB>
+---------------
+Het slot van de kluis is kapot.<SEPARATORB>
+---------------
+Documenten liggen verspreid
+	over de tafel. Niets bijzonder.<SEPARATORB>
+---------------
+Er liggen medische dossiers op
+	het bureau. Niets bijzonders.<SEPARATORB>
+---------------
+De glazen kastdeur is open
+
+Wat is dit dossier?
+
+<COLOR-BLUE>Laboratoriumresultaten van een persoonlijkheids-
+	stoornistest.
+
+Laboratoriumresultaten?
+	Ik wil dat niet lezen.<SEPARATORB>
+---------------
+Er is niets nuttigs.<SEPARATORB>

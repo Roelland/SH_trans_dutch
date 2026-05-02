@@ -1,0 +1,70 @@
+﻿--------------- strings=18 language=german
+---------------
+Er is iets dat lijkt op
+	een koelkast.
+
+Wil je het openen?<SELECTEER-JA-OF-NEE>
+---------------
+Er zit niets in de koelkast.
+	Er komt een afschuwelijke geur
+	van binnen.<SEPARATORB>
+---------------
+Het lukt niet. De deur is te
+	zwaar om zelf te openen.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>droge cel batterij<COLOR-WHITE> gekregen.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>sleutel van de kelder<COLOR-WHITE> gekregen.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>looden ring<COLOR-WHITE> gekregen.<SEPARATORB>
+---------------
+Kun je het niet eens openen?
+---------------
+Maria, help me eens.
+---------------
+Kom op...
+---------------
+Jij bent toch de grote
+	sterke vent?
+---------------
+Hoe klein meisje 
+	zoals ik helpen?
+---------------
+Wat is dit?
+	Niet echt schattig, hè?
+---------------
+Hier James, neem jij het maar.
+---------------
+Mmm, bedankt.
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Ik zat opgesloten in
+	de kelder van de kelder.
+	Het was zo klein en donker
+	en ik was zo bang.
+	Ik liet mijn kostbare ring vallen.
+	Maar ik zal nooit,
+	ooit meer terug gaan.<SEPARATORB>
+---------------
+Een deel van het behang is gescheurd.
+	Ik kan iets zien dat
+	op de muur eronder is getekend.
+
+Zijn dat handen die zoeken
+	naar iets?
+
+Of zijn ze gewoon een teken van pijn?<SEPARATORB>
+---------------
+Er ligt een stuk papier op het bed.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Ik zat opgesloten in
+	de kelder van de kelder.
+	Het was zo klein en donker
+	en ik was zo bang.
+	Ik liet mijn kostbare ring vallen.
+	Maar ik zal daar nimmer
+	meer terug gaan.<SEPARATORB>
+---------------
+Er ligt een stuk papier op het bed.
+
+Er staat iets op geschreven,
+	maar het is te donker om te lezen.<SEPARATORB>

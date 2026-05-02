@@ -1,0 +1,23 @@
+﻿--------------- strings=8 language=english
+---------------
+Verdomme!
+---------------
+Ik heb een <COLOR-GREEN>sleutel van de binnenplaats<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>vluchtroute sleutel<COLOR-WHITE>.<SEPARATORB>
+---------------
+Gewoon een normale wasmachine.
+	Er is niets interessants aan.<SEPARATORB>
+---------------
+De telefoon lijkt niet te werken.<SEPARATORB>
+---------------
+Er is niets interessants in
+	de krant of het tijdschrift.<SEPARATORB>
+---------------
+Er hangt een schilderij
+	aan de muur. Het lijkt op een
+	landschap van dit gebied.<SEPARATORB>
+---------------
+Er hangt een schilderij
+	aan de muur. Het is een soort
+	vreemd landschap.<SEPARATORB>

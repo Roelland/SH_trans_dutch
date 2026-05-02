@@ -1,0 +1,46 @@
+﻿--------------- strings=10 language=english
+---------------
+I'd better not poke around in
+	there. I don't think I wanna
+	see what's inside.<SEPARATORB>
+---------------
+There's a hole in the floor.
+	I can't see the bottom.
+
+How far does this thing go?
+
+Will you go down?<SELECT-YES-OR-NO>
+---------------
+Another hole... Do I really have to
+	drop through it?
+
+Will you go down?<SELECT-YES-OR-NO>
+---------------
+It looks like the lock is broken.
+	I can't open it.
+
+As I approach the door, I get
+	a whiff of some rotten smell
+	coming from inside.<SEPARATORB>
+---------------
+The corpse smells nauseatingly
+	of rotten flesh.<SEPARATORB>
+---------------
+This corpse... into this hole?<SEPARATORB>
+---------------
+Did that just move or was it 
+	only my imagination?<SEPARATORB>
+---------------
+My God...
+	In the hole...
+
+... I didn't see that.<SEPARATORB>
+---------------
+A horrible smell is coming
+	from the hole.<SEPARATORB>
+---------------
+There's something in the hole.
+	It looks like...
+
+It's all dismembered...
+	No, I can't look anymore...<SEPARATORB>

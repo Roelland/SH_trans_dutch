@@ -1,0 +1,36 @@
+﻿--------------- strings=8 language=german
+---------------
+Het is gewoon een muur.
+
+Het zou onmogelijk zijn om omhoog
+	te klimmen.<<SEPARATORB>
+---------------
+Het is gewoon een muur.
+
+Huh, dit is anders...
+
+Deze plek hier voelt anders aan 
+	dan de rest van de muur.
+
+Ik vraag me af of het breekt?<SEPARATORB>
+---------------
+Ik kan de deur niet openen vanaf hier.<SEPARATORB>
+---------------
+Er is een deur onderaan.
+	De deur is op slot.<SEPARATORB>
+---------------
+Het is pikzwart achter deze deur.
+
+Ik kan niet zeggen hoe ver 
+	de duisternis zich uitstrekt.
+
+Wil je gaan?<SELECT-YES-OR-NO>
+---------------
+Ik heb de <COLOR-GREEN>Sleutel met 
+	Spiraaltekst<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>Sleutel met 
+	Spiraaltekst<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>batterij<COLOR-WHITE> van 
+	de zaklamp vervangen<SEPARATORB>

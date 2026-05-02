@@ -1,0 +1,106 @@
+﻿--------------- strings=32 language=german
+---------------
+Ich brauche nichts von diesem Regal.<SEPARATORB>
+---------------
+Ich drücke auf den Knopf, 
+	aber es tut sich nichts.<SEPARATORB>
+---------------
+Die Aktentasche ist verschlossen.<SEPARATORB>
+---------------
+Die Aktentasche ist leer.<SEPARATORB>
+---------------
+Fotos sind über das ganze
+	Bett verstreut.
+
+...Was ist das?<SEPARATORB>
+---------------
+Ein Teil des Fotos wurde mit
+	einem Markierstift übermalt.<SEPARATORB>
+---------------
+Über dem Knopf steht etwas
+	geschrieben. ...Was ist das?
+
+<COLOR-BLUE>Max. Traglast: eine Person<SEPARATORB>
+---------------
+Das Regal ist leer.<SEPARATORB>
+---------------
+Das Regal ist leer.
+
+Sieht so aus, als könnte ich
+	hier meine Sachen ablegen.
+
+Ein Objekt auf das Regal legen?<SELECT-YES-OR-NO>
+---------------
+Ich lege <VARIABLE-01> auf das Regal.<SEPARATORB>
+---------------
+Alles vom Regal nehmen?<SELECT-YES-OR-NO>
+---------------
+Ich habe eine <COLOR-GREEN>Spieldose
+	"Aschenputtel"<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ich habe den <COLOR-GREEN>Schlüssel zu
+	Zimmer 204<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ich habe den <COLOR-GREEN>Schlüssel zum
+	Mitarbeiteraufzug<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ich habe den <COLOR-GREEN>Schlüssel zu Zimmer
+	204 benutzt<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ich habe den <COLOR-GREEN>Schlüssel zum
+	Mitarbeiteraufzug<COLOR-WHITE> benutzt.<SEPARATORB>
+---------------
+Ich habe den <COLOR-GREEN>Schlüssel "Fisch"<COLOR-WHITE>
+	benutzt.<SEPARATORB>
+---------------
+Ich habe den <COLOR-GREEN>Verdünner<COLOR-WHITE> benutzt.<SEPARATORB>
+---------------
+In diesem Notizbuch steht
+	nichts Interessantes.<SEPARATORB>
+---------------
+Ich kann im Hörer nichts hören.
+	Ob die Telefonleitung vielleicht
+	durchschnitten ist?<SEPARATORB>
+---------------
+Da ist nichts in der Schublade.<SEPARATORB>
+---------------
+Hier gibt es Touristenbroschüren.
+	Ich bin daran jetzt nicht interessiert.<SEPARATORB>
+---------------
+Da ist ein Buch. Es sieht nicht so
+	aus, als könnte es von irgendeinem
+	Nutzen sein.<SEPARATORB>
+---------------
+Auf dem Schreibtisch liegt ein
+	aufgeschlagenes Buch. Sieht aus
+	wie ein medizinisches Buch.
+
+Ich hab' schon genug medizinische
+	Bücher gelesen. Keines von ihnen
+	hat mir je etwas genützt.<SEPARATORB>
+---------------
+Hier gibt es nichts, was besonders
+	Nützlich aussieht.<SEPARATORB>
+---------------
+Da ist nichts Interessantes.<SEPARATORB>
+---------------
+Ein Bild dieses Hotels.<SEPARATORB>
+---------------
+Da ist eine Klingel. 
+	Ich glaube, auch wenn ich läute,
+	wird niemand kommen.<SEPARATORB>
+---------------
+Hier hängen Richtlinien für
+	Mitarbeiter. Die gehen
+	mich nichts an.<SEPARATORB>
+---------------
+Hier hängen einige Notizen.
+	Aber es steht nichts
+	Interessantes darauf.<SEPARATORB>
+---------------
+Die Kiste ist leer.<SEPARATORB>
+---------------
+Sieht so aus, als könnte ich
+	hier meine Sachen ablegen.
+
+Ein Objekt auf das Regal legen?<SELECT-YES-OR-NO>

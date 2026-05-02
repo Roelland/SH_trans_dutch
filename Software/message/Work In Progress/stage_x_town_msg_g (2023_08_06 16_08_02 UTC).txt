@@ -1,0 +1,13 @@
+﻿--------------- strings=6 language=german
+---------------
+James ... 
+---------------
+Mary? 
+---------------
+Nein... Sie sind es nicht.
+---------------
+Sehe ich wie deine Freundin aus?
+---------------
+Ich ... heiße Maria.
+---------------
+Ich kann hier nichts machen. <SEPARATORB>

@@ -1,0 +1,83 @@
+﻿--------------- strings=13 language=german
+---------------
+Hier hing wahrscheinlich mal
+	ein Bild.
+
+Nur die Erläuterung bleibt.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>"Uferlandschaft"
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Allen Smith (Geburts- und
+	Todesdaten unbekannt)
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Eine Szene aus dieser Gegend
+	vor langer Zeit. Der Stil lässt
+	darauf schließen, dass es um
+	ca. 1820 enstand.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Offensichtlich lebten damals viel
+	weniger Menschen hier, wie die
+	paar Gebäude erkennen lassen.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>"Uferlandschaft"
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Allen Smith (Geburts- und
+	Todesdaten unbekannt)
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Eine Szene aus dieser Gegend
+	vor langer Zeit. Der Stil lässt
+	darauf schließen, dass es um
+	ca. 1820 enstand.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Offensichtlich lebten damals viel
+	weniger Menschen hier, wie die
+	paar Gebäude erkennen lassen.<SEPARATORB>
+---------------
+<COLOR-BLUE>"Nebliger Tag,
+	 Nachlass des Urteils"
+
+Das ist er....<SEPARATORB>
+---------------
+An diesem Foto ist nichts
+	Besonderes.<SEPARATORB>
+---------------
+In dem Koffer ist nichts
+	Interessantes.<SEPARATORB>
+---------------
+Hier sind viele alt aussehende
+	Fotografien. Sie sehen wie
+	alte Fotos dieser Stadt aus.<SEPARATORB>
+---------------
+Es steht nichts darauf, was
+	weiterhelfen würde.<SEPARATORB>
+---------------
+Ich habe einen <COLOR-GREEN>Kelch aus Obsidian<COLOR-WHITE>. <SEPARATORB>
+---------------
+Hier hängt ein Foto.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Kohlengrube Wiltse<SEPARATORB>
+---------------
+Hier ist ein Foto von einem sehr,
+	sehr tiefen Loch. Was könnte das
+	sein...?<SEPARATORB>
+---------------
+Hier hängt ein Foto.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Brookhaven Hospital (1880)
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Das Krankenhaus wurde als
+	Antwort auf eine große Seuche
+	gebaut, die auf eine Welle der 
+	Immigration in diese Gegend folgte.
+	Usprünglich war es wenig mehr als 
+	eine Hütte, aber mit der Zeit wuchs
+	es immer weiter.<SEPARATORB>
+---------------
+Hier ist ein Foto von einem sehr,
+	sehr tiefen Loch. Was könnte das
+	sein...?<SEPARATORB>
+---------------
+Dieses Foto zeigt den Direktor des
+	alten Brookhaven Hospitals.
+	Er scheint eine sehr bekannte
+	Person in der Stadt gewesen zu sein.<SEPARATORB>

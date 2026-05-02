@@ -1,0 +1,1 @@
+FOR %%F IN (message\*.mes) DO sh2msg.exe "%%F"

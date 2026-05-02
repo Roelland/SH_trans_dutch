@@ -1,0 +1,206 @@
+﻿--------------- strings=59 language=english
+---------------
+Ah...
+---------------
+Is somebody... there?
+---------------
+Open up.
+---------------
+Hello?
+---------------
+Stop it.
+	You're disturbing me.
+---------------
+Whew, thank god.
+	I finally found somebody.
+---------------
+Can you open the door?
+---------------
+No.
+---------------
+But why?
+---------------
+Is it really necessary for me to
+	answer all your tedious questions?
+---------------
+Yes.
+---------------
+Oh, I didn't know that.
+---------------
+I want to be alone.
+	Other people just irritate me.
+---------------
+I just want to see another
+	human face.
+---------------
+Do you know what's happening
+	in this town?
+---------------
+There's no one here... just monsters.
+---------------
+Yes, I know.
+---------------
+But, so what?
+---------------
+It has nothing to do with me.
+	No one here means there's no 
+	one to disturb me.
+---------------
+You want to be alone in this 
+	insane asylum?
+---------------
+Yes, exactly.
+---------------
+But how can you say that it's
+	this town that's insane?
+---------------
+Perhaps it's we 
+	who are insane?
+---------------
+Both of us, hopelessly insane...
+---------------
+Are you satisfied?
+	Would you leave me alone?
+---------------
+My name is... Maria.
+	What's your name?
+---------------
+Ernest.
+---------------
+Hemingway?
+---------------
+Baldwin.
+---------------
+Ernest...
+	I'll be back.
+---------------
+Ernest, are you there?
+---------------
+No, I guess not...
+---------------
+I got a <COLOR-GREEN>white board<COLOR-WHITE>.<SEPARATORB>
+---------------
+I used the <COLOR-GREEN>Acacia key<COLOR-WHITE>.<SEPARATORB>
+---------------
+I got <COLOR-GREEN>matches<COLOR-WHITE>.<SEPARATORB>
+---------------
+This calendar is from ten years ago.
+	Ten years ago... November.<SEPARATORB>
+---------------
+There's something below the chair.
+
+Is this a birthday card?
+
+<CENTER-PARAGRAPH><COLOR-BLUE>TO MY DEAREST DADDY
+	HAPPY BIRTHDAY!
+	FROM AMY BALDWIN<SEPARATORB>
+---------------
+I got a <COLOR-GREEN>birthday card and present<COLOR-WHITE>.<SEPARATORB>
+---------------
+There's a book here.
+	It looks like a plant encyclopedia.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Acacia
+
+<CENTER-PARAGRAPH><COLOR-BLUE>A genus of evergreen trees of the
+	mimosa tribe of the pea family.
+	Its tiny flowers are yellow or white
+	and grow in clusters. Common
+	varieties include the "gum tree."
+
+<CENTER-PARAGRAPH><COLOR-BLUE>The Acacia Tree is a potent symbol
+	in many religions across the world.
+	In Christianity it represents eternal
+	life and morality. 
+
+<CENTER-PARAGRAPH><COLOR-BLUE>In ancient Egypt it represented
+	purity and rebirth, while in ancient
+	Babylonia it was thought of as the
+	tree of the Goddess Ishtar and was
+	a symbol of Life.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>It was also a holy tree to the
+	ancient Jews, who built the sacred
+	Ark of the Covenant from it and
+	for whom it signified a peaceful
+	death and a release from grief.<SEPARATORB>
+---------------
+There's a clock here.
+
+I guess it's broken.
+	The needles aren't moving.<SEPARATORB>
+---------------
+There are no particularly interesting
+	books on the shelf.<SEPARATORB>
+---------------
+There's nothing interesting inside
+	or above the fireplace.<SEPARATORB>
+---------------
+The shelf is filled with fairy tales
+	and other children's literature.
+
+I'm sure I've never read this, but
+	somehow it seems familiar.<SEPARATORB>
+---------------
+Small bed for a child.<SEPARATORB>
+---------------
+A doll is sitting on the chair.
+
+Now that I look closer, it's filthy.
+
+Whoever lived here must have really
+	loved this thing.<SEPARATORB>
+---------------
+Stuffed animals line the top of the
+	shelf. Nothing very interesting.
+
+Oh, is this a teddy bear?
+
+It's not very well-made, but it's
+	sort of cute anyway.
+
+I bet Laura would love it.
+	She loves bears.
+
+"Laura?"
+
+Who am I talking about?<SEPARATORB>
+---------------
+Stuffed animals are lined up.<SEPARATORB>
+---------------
+There's a candle here.<SEPARATORB>
+---------------
+I can't see anything.
+	If only I had some light...<SEPARATORB>
+---------------
+A lit candle provides some light
+	in the area.<SEPARATORB>
+---------------
+There's a wooden box here.
+	There's nothing particularly
+	unusual about it.<SEPARATORB>
+---------------
+Books are stacked on the floor.
+	There's nothing very interesting.
+
+I was never too interested in
+	literature and philosophy anyway.<SEPARATORB>
+---------------
+It's a pile of junk.
+	It doesn't look like there's
+	anything useful.<SEPARATORB>
+---------------
+It's a vase and a lion statue.
+	I've got no use for those right now.<SEPARATORB>
+---------------
+There are paintings on the wall.
+	There's nothing unusual here.<SEPARATORB>
+---------------
+I can't pass through here.
+	It's blocked by a wall.<SEPARATORB>
+---------------
+Give it...
+---------------
+to my daddy...
+---------------
+I used a <COLOR-GREEN>match<COLOR-WHITE> to light the candle.<SEPARATORB>

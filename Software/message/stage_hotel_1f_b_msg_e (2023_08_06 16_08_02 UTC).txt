@@ -1,0 +1,107 @@
+﻿--------------- strings=44 language=english
+---------------
+I can't hear anything anymore.<SEPARATORB>
+---------------
+There's a round indentation
+	in the door.<SEPARATORB>
+---------------
+I can't run away now.<SEPARATORB>
+---------------
+I don't need this anymore.
+	It's just a corpse now.<SEPARATORB>
+---------------
+I got a <COLOR-GREEN>rust-colored egg<COLOR-WHITE>.<SEPARATORB>
+---------------
+I got a <COLOR-GREEN>scarlet egg<COLOR-WHITE>.<SEPARATORB>
+---------------
+I put the <COLOR-GREEN>rust-colored egg<COLOR-WHITE> into the door.<SEPARATORB>
+---------------
+I put the <COLOR-GREEN>scarlet egg<COLOR-WHITE> into the door.<SEPARATORB>
+---------------
+Pyramid Head isn't moving.
+	I don't have to worry about
+	him anymore.<SEPARATORB>
+---------------
+James!
+---------------
+Stop!
+	Leave her alone!!
+---------------
+Leave us both the hell alone!
+---------------
+I was weak.
+---------------
+That's why I needed you.
+---------------
+Needed someone to punish me
+	for my sins.
+---------------
+But that's all over now...
+---------------
+I know the truth.
+	Now it's time to end this.
+---------------
+What do you want, James?
+---------------
+I, uh, I brought you some flowers.
+---------------
+Flowers?
+	I don't want any damn flowers.
+---------------
+Just go home already.
+---------------
+Mary, what are you saying?
+---------------
+Look! I'm disgusting!
+	I don't deserve flowers.
+---------------
+Between the disease and the
+	drugs, I look like a monster.
+---------------
+Well, what are you looking at?
+---------------
+Get the hell out of here!
+---------------
+Leave me alone already!
+---------------
+I'm no use to anyone.
+	I'll be dead soon anyway.
+---------------
+Maybe today, maybe tomorrow...
+---------------
+It'd be easier if they'd just kill me.
+---------------
+But I guess the hospital is making
+	a nice profit off me.
+---------------
+They want to keep me alive...
+---------------
+Are you still here?
+---------------
+I told you to go!
+	Are you deaf?!
+---------------
+Don't come back!
+---------------
+James...
+	Wait...
+---------------
+Please, don't go...
+---------------
+Stay with me.
+	Don't leave me alone.
+---------------
+I didn't mean what I said.
+---------------
+Please, James...
+---------------
+Tell me I'll be okay.
+---------------
+Tell me I'm not going to die.
+---------------
+Help me...
+---------------
+Pyramid Head won't move anymore.
+
+It looks like he's holding
+	something.<SEPARATORB>

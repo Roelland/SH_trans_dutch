@@ -1,0 +1,194 @@
+﻿--------------- strings=81 language=german
+---------------
+Op elke plaats opslaan
+---------------
+Naam ongedefinieerd
+---------------
+Bos
+---------------
+Parkeerplaats
+---------------
+Camper
+---------------
+SW trap, woning
+---------------
+Kamer, 2E, woning
+---------------
+Kamer, 1E, app.-huis West
+---------------
+Kamer, 2E, Apt.-Haus West
+---------------
+Motel
+---------------
+Kantoor ziekenhuis 
+---------------
+Ziekenhuiskamer, 3E, ziekenhuis
+---------------
+Gang, 1E, ziekenhuis
+---------------
+Zuidelijke trap, ziekenhuis
+---------------
+Entreehal, ziekenhuis
+---------------
+Vereniging voor historisch onderzoek
+---------------
+Cafetaria gevangenis
+---------------
+Gevangenis toilet
+---------------
+Lift
+---------------
+Gang, labyrint
+---------------
+Catacombe
+---------------
+Pier
+---------------
+Inkomhal, hotel
+---------------
+Hal met lift, hotel
+---------------
+Gang, 3E, hotel
+---------------
+Gang, 1E, Hotel
+---------------
+Selecteer gegevens die moeten worden opgeslagen.
+---------------
+Geheugenkaart (PS2) wordt gecontroleerd.
+---------------
+De geheugenkaart(PS2) is niet geplaatst.
+---------------
+GEHEUGENKAART(PS2) is niet geformatteerd.
+---------------
+Wilt u formatteren?
+---------------
+Dit is geen
+	GEHEUGENKAART (PS2)
+---------------
+Ruil a.u.b. voor een GEHEUGENKAART (PS2)
+	met 94 KB of meer vrij
+	vrij geheugen.
+---------------
+Het bestand is leeg.
+---------------
+De gegevens in het bestand zijn beschadigd.
+---------------
+Opslaan mogelijk.
+---------------
+Opslaan in een nieuw bestand.
+---------------
+Opmaak bezig.
+---------------
+Er is een fout opgetreden tijdens het formatteren.
+---------------
+Opslaan bezig.
+---------------
+Het opslaan is voltooid.
+---------------
+Opslaan mislukt.
+---------------
+Laadproces wordt uitgevoerd.
+---------------
+Laadproces voltooid.
+---------------
+Laadproces mislukt.
+---------------
+Opgeslagen gegevens zijn defect.
+---------------
+Wilt u overschrijven?
+---------------
+Poging tot opslaan stoppen?
+---------------
+Geheugenkaart slot 1
+---------------
+GEHEUGENKAART slot 2
+---------------
+Aantal geheugenbewerkingen
+---------------
+Onvoldoende vrije geheugenruimte
+	op de GEHEUGENKAART (PS2).
+
+Om de voortgang van het spel op te slaan, moet er
+	moet er 94 KB of meer vrije ruimte zijn op de GEHEUGENKAART(PS2).
+	of meer vrije ruimte op de geheugenkaart (PS2).
+
+Het is mogelijk dat je niet
+	kunt opslaan tijdens het spel.
+	tijdens het spel.
+	Wil je nog steeds beginnen?
+---------------
+De geheugenkaart (PS2) is niet geplaatst.
+
+Om de voortgang van het spel op te slaan, moet er
+	Er moet 94 KB of meer vrije ruimte op de geheugenkaart (PS2) zijn.
+	of meer vrije ruimte op de geheugenkaart (PS2).
+
+Het is mogelijk dat je niet
+	kunt opslaan tijdens het spel.
+	tijdens het spel.
+	Wil je nog steeds beginnen?
+---------------
+Vervang een geheugenkaart (PS2)
+	met 94 KB of meer vrij
+	geheugenruimte.
+---------------
+Te weinig vrij geheugen
+---------------
+Actie
+---------------
+Puzzel
+---------------
+Gemakkelijk
+---------------
+Normaal 
+---------------
+Moeilijk
+---------------
+Datum
+---------------
+Tijd
+---------------
+Opslaan
+---------------
+GEHEUGENKAART (PS2) niet
+	plaatsen of verwijderen.
+	Reset of schakel de console uit.
+---------------
+SILENT HILL 2 Bestand <VARIABLE-01>.
+---------------
+Kan geen extra bestanden maken.
+---------------
+Wilt u de
+	de opgeslagen gegevens echt verwijderen?
+---------------
+Verwijderingsproces wordt uitgevoerd.
+---------------
+Verwijderingsproces voltooid.
+---------------
+Er is een fout opgetreden tijdens het verwijderingsproces.
+---------------
+<VARIABLE-01> KB vereist voor verdere
+	Opslag
+---------------
+<VARIABLE-01> KB nodig voor nieuwe
+	Spel opslag
+---------------
+Vrije ruimte: <VARIABEL-01> KB
+---------------
+Verwijderen met terugknop.
+---------------
+Gegevens worden geladen van MEMORY CARD (PS2)
+	in geheugenkaart slot 1
+---------------
+Gegevens worden geladen van geheugenkaart(PS2)
+	in sleuf 2 van de geheugenkaart
+---------------
+Automatisch laadproces voltooid
+---------------
+？？？？？？？２　Ｆ<XOFFSET-04>ｉ<XOFFSET-08>ｌ<XOFFSET-06>ｅ<XOFFSET-02><VARIABLE-01>
+---------------
+Extra
+---------------
+Beginner
+---------------
+Resultaat Spel

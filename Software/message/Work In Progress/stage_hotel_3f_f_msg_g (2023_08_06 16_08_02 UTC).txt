@@ -1,0 +1,154 @@
+﻿--------------- strings=61 language=german
+---------------
+Ich drücke auf den Knopf, 
+	aber es tut sich nichts.<SEPARATORB>
+---------------
+Da ist ein Videogerät. Ich glaube,
+	ich kann es benutzen.<SEPARATORB>
+---------------
+Ich nahm ein Videoband aus dem
+	Videogerät.<SEPARATORB>
+---------------
+Ich habe den <COLOR-GREEN>Schlüssel zur
+	Hoteltreppe<COLOR-WHITE> benutzt.<SEPARATORB>
+---------------
+Ich habe den <COLOR-GREEN>Schlüssel zu
+	Zimmer 312<COLOR-WHITE> benutzt.<SEPARATORB>
+---------------
+Nimmst du wieder auf?
+	Ach komm ...
+---------------
+Ich weiß nicht warum, aber ich
+	finde es hier einfach toll.
+---------------
+Es ist so friedlich.
+---------------
+Weißt du, was ich gehört habe?
+---------------
+Dieses ganze Gebiet war mal ein
+	heiliger Ort.
+---------------
+Ich glaube, ich verstehe warum.
+---------------
+Wirklich schade, dass wir gehen
+	müssen...
+---------------
+Versprich mir, dass du noch mal
+	mit mir hierherkommst, James.
+---------------
+Mary....
+---------------
+Da bist du ja, James.
+---------------
+Hast du den Brief bekommen?
+	Hast du Mary gefunden?
+---------------
+Wenn nicht, dann lass uns jetzt
+	endlich gehen.
+---------------
+In Ordnung?
+---------------
+Mary ist gegangen.
+---------------
+Sie ist tot.
+---------------
+Lügner!
+---------------
+Das ist eine Lüge!
+---------------
+Nein, es ist wahr...
+---------------
+Sie..sie starb, weil sie krank war?
+---------------
+Nein.
+---------------
+Ich habe sie umgebracht.
+---------------
+Du Mörder!
+---------------
+Warum hast du das getan?!
+	Ich hasse dich!!
+---------------
+Ich will sie zurück! 
+	Gib sie mir zurück!
+---------------
+Ich wusste es!
+	Dir lag überhaupt nichts an ihr!
+---------------
+Ich hasse dich, James!
+	Ich hasse dich! Ich hasse dich!
+---------------
+Sie hat immer auf dich gewartet...
+	Warum...warum....
+---------------
+Es tut mir leid...
+---------------
+Die Mary, die du kennst,
+	ist nicht hier.
+---------------
+Laura, es tut mir leid.
+---------------
+James.
+	Wo bist du?
+---------------
+Ich warte.
+	Ich warte auf dich.
+---------------
+Bitte komm zu mir.
+---------------
+Hasst du mich?
+---------------
+Kommst du deshalb nicht?
+---------------
+Diese Stimme...
+---------------
+Bitte beeil dich.
+---------------
+Hast du dich verlaufen?
+---------------
+Ich bin ganz in der Nähe.
+	Ich warte ganz in der Nähe, James.
+---------------
+Bitte.
+	Ich möchte dich sehen, James.
+---------------
+Kannst du mich nicht hören?
+---------------
+James...
+	Bitte, James...
+---------------
+James...
+---------------
+Da ist ein Fernsehgerät.
+	Auch wenn es angeschlossen ist,
+	seh' ich nur Schneegestöber.<SEPARATORB>
+---------------
+Es gibt nichts zu sehen.<SEPARATORB>
+---------------
+Ich brauche das Videogerät
+	nicht mehr.<SEPARATORB>
+---------------
+In diesem Notizbuch steht
+	nichts Interessantes.<SEPARATORB>
+---------------
+An der Wand hängt ein Gemälde.
+	Es sieht aus wie ein Bild dieser
+	Gegend.<SEPARATORB>
+---------------
+Tschuldigung ... Ah ... 
+---------------
+Wer ... wer bist du? 
+---------------
+Hast du hier ein kleines Mädchen
+	gesehen? 
+---------------
+Kurze, schwarze Haare ... 
+---------------
+Wovon redest du? 
+---------------
+Egal, hör zu... 
+---------------
+Hast du meine Frau gesehen ...
+	sie heißt Mary? 
+---------------
+Aaahhh!!!

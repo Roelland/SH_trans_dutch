@@ -1,0 +1,65 @@
+﻿--------------- strings=16 language=english
+---------------
+There's a note stuck on the door.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Dear Tim,
+	I have to run an errand so
+	I'm going out.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>I left the house key with Uncle
+	David. (You know where he lives,
+	don't you? The key is in the room
+	near the first floor staircase.)
+	I'll be back as soon as I can, so
+	please watch the place while I'm
+	gone.<SEPARATORB>
+---------------
+It looks like there's something
+	stuck inside the toilet.
+
+Will you take it out?<SELECT-YES-OR-NO>
+---------------
+It looks like a wallet.
+	There's some kind of memo in it.
+
+<CENTER-PARAGRAPH><COLOR-BLUE><VARIABLE-01> >> <VARIABLE-02> << <VARIABLE-03> >> <VARIABLE-04><SEPARATORB>
+---------------
+There's some kind of memo inside the wallet.
+
+<CENTER-PARAGRAPH><COLOR-BLUE><VARIABLE-01> >> <VARIABLE-02> << <VARIABLE-03> >> <VARIABLE-04><SEPARATORB>
+---------------
+There's nothing else interesting.
+
+There's no point in looking anymore.<SEPARATORB>
+---------------
+It's a small safe.
+	It's closed tightly.<SEPARATORB>
+---------------
+There's nothing inside the vault.<SEPARATORB>
+---------------
+I got the <COLOR-GREEN>apartment stairway key<COLOR-WHITE>.<SEPARATORB>
+---------------
+I used the <COLOR-GREEN>Lyne house key<COLOR-WHITE>.<SEPARATORB>
+---------------
+I used the <COLOR-GREEN>apartment
+	stairway key<COLOR-WHITE>.<SEPARATORB>
+---------------
+There's a newspaper page
+	on the ground.
+	It looks like it's from long ago.
+
+There's nothing particularly
+	interesting written in it.<SEPARATORB>
+---------------
+There's an old,
+	broken-down bed here.<SEPARATORB>
+---------------
+There's nothing that looks
+	to be of use.<SEPARATORB>
+---------------
+There's nothing that looks to
+	be of any use.<SEPARATORB>
+---------------
+A painting is displayed here.
+	There's nothing of particular
+	interest.<SEPARATORB>

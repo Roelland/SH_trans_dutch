@@ -1,0 +1,93 @@
+﻿--------------- strings=46 language=german
+---------------
+Links Bewegen
+---------------
+Rechts Bewegen
+---------------
+Links Draaien
+---------------
+Rechts Draaien
+---------------
+Voorwaarts 
+---------------
+Achteruit
+---------------
+Zijstap Links
+---------------
+Zijstap Rechts
+---------------
+Links Richten
+---------------
+Rechts Richten
+---------------
+Actie
+---------------
+Annuleren
+---------------
+Overslaan / Pauze
+---------------
+Uitvoeren / Bewaken
+---------------
+Zoekmodus
+---------------
+Inventaris
+---------------
+Licht aan / uit
+---------------
+Richt-vergrendeling
+---------------
+Kaart
+---------------
+Afsluiten
+---------------
+Terug
+---------------
+Backspace
+---------------
+Spatie
+---------------
+Links-Schift
+---------------
+Rechts-Schift
+---------------
+Links-Ctrl
+---------------
+Rechts-Ctrl
+---------------
+Links-Alt
+---------------
+Tab
+---------------
+Insert
+---------------
+Home
+---------------
+Delete
+---------------
+End
+---------------
+Page-up
+---------------
+Page-down
+---------------
+Cursor links
+---------------
+Cursor rechts
+---------------
+Cursor omlaag
+---------------
+Cursor omhoog
+---------------
+(Toetsenbord)
+---------------
+Enter
+---------------
+Pad links
+---------------
+Pad rechts
+---------------
+Pad omhoog
+---------------
+Pad omlaag
+---------------
+Knop

@@ -1,0 +1,83 @@
+﻿--------------- strings=30 language=english
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE> The police announced today that
+	Walter Sullivan, who was arrested
+	on the 18th of this month for the
+	brutal murder of Billy Locane and
+	his sister Miriam, committed
+	suicide in his jail cell early on the
+	morning of the 22nd.
+
+<CENTER-PARAGRAPH><COLOR-BLUE> According to the police
+	statement, Sullivan used a soup
+	spoon to stab himself in the neck,
+	severing his carotid artery.
+	 By the time the guard discovered
+	him, Sullivan was dead from blood
+	loss, the spoon buried two inches
+	in his neck.
+
+The door won't open.
+
+It feels as if something is pushing
+	on it from the other side.<SEPARATORB>
+---------------
+Will you take it out?<SELECT-YES-OR-NO>
+---------------
+A photo...<SEPARATORB>
+---------------
+Oh...
+---------------
+Ow!!
+---------------
+Ha-ha!
+---------------
+Hey wait!
+---------------
+Damn it!
+---------------
+Laura.
+---------------
+Huh?
+---------------
+You know my name?
+---------------
+Eddie told me.
+---------------
+That big, fat blabbermouth.
+---------------
+How do you know about Mary?
+---------------
+What's the big deal?
+---------------
+Why can't you just tell me?
+---------------
+You gonna yell at me if I don't?
+---------------
+No... I won't.
+---------------
+I was friends with Mary...
+---------------
+We met at the hospital.
+---------------
+It was last year...
+---------------
+You liar!!
+---------------
+Laura, I...
+---------------
+Fine! Don't believe me!
+---------------
+But last year, Mary was already...
+---------------
+I'm sorry, Laura.
+---------------
+This is no place for a kid.
+---------------
+There are all sorts of strange
+	things around here...
+---------------
+I can't believe you haven't
+	even gotten a scratch on you.
+---------------
+Why should I?

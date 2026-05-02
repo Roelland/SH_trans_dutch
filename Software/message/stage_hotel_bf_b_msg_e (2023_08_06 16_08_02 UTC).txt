@@ -1,0 +1,13 @@
+﻿--------------- strings=5 language=english
+---------------
+It's a wall.
+	I can't get through here.<SEPARATORB>
+---------------
+A jukebox.
+	I've got no use for that right now.<SEPARATORB>
+---------------
+The refrigerator won't open.<SEPARATORB>
+---------------
+The locker won't open.<SEPARATORB>
+---------------
+There's nothing useful here.<SEPARATORB>

@@ -1,0 +1,1042 @@
+﻿--------------- strings=115 language=english
+---------------
+<CENTER-PER-LINE>Swamp Monument
+---------------
+<CENTER-PER-LINE>"The Road to Tomorrow"
+---------------
+<CENTER-PER-LINE>"How to be a Happy Couple"
+---------------
+<CENTER-PER-LINE>"Choosing Death"
+---------------
+<CENTER-PER-LINE>Wall scratches
+---------------
+<CENTER-PER-LINE>Three needles stand of three different heights.
+---------------
+<CENTER-PER-LINE>"Three different sizes, time on the run."
+---------------
+<CENTER-PER-LINE>Article about murder incident
+---------------
+<CENTER-PER-LINE>Sightseeing brochure
+---------------
+<CENTER-PER-LINE>Wallet in toilet bowl
+---------------
+<CENTER-PER-LINE>Torn photograph
+---------------
+<CENTER-PER-LINE>"Dear Tim"
+---------------
+<CENTER-PER-LINE>"Three bright coins in five holes be"
+---------------
+<CENTER-PER-LINE>"First lies the seat of He"
+---------------
+<CENTER-PER-LINE>"Like coins in the hazy aether tossed"
+---------------
+<CENTER-PER-LINE>"To the right is the lady."
+---------------
+<CENTER-PER-LINE>Patient record
+---------------
+<CENTER-PER-LINE>Doctor's journal
+---------------
+<CENTER-PER-LINE>Whiteboard graffiti
+---------------
+<CENTER-PER-LINE>Imprint on carbon paper
+---------------
+<CENTER-PER-LINE>Diary from roof
+---------------
+<CENTER-PER-LINE>"Tern tern tern the numbers"
+---------------
+<CENTER-PER-LINE>"Louise"
+---------------
+<CENTER-PER-LINE>"She is an angel"
+---------------
+<CENTER-PER-LINE>"I took the direckters's key"
+---------------
+<CENTER-PER-LINE>"Trick or Treat"
+---------------
+<CENTER-PER-LINE>"Waterfront landscape"
+---------------
+<CENTER-PER-LINE>Pyramid Head painting
+---------------
+<CENTER-PER-LINE>Inscription on gallows
+---------------
+<CENTER-PER-LINE>Legend of the Lake
+---------------
+<CENTER-PER-LINE>Blood-soaked newspaper
+---------------
+<CENTER-PER-LINE>"Please someone save me"
+---------------
+<CENTER-PER-LINE>"Dead men, dead men"
+---------------
+<CENTER-PER-LINE>Condemned man's diary
+---------------
+<CENTER-PER-LINE>"Death upon the head of the sinner"
+---------------
+<CENTER-PER-LINE>Receptionist memo
+---------------
+<CENTER-PER-LINE>Photos of trunk
+---------------
+<CENTER-PER-LINE>"i know it i know the number of the box"
+---------------
+<CENTER-PER-LINE>Memo next to corpse #1
+---------------
+<CENTER-PER-LINE>Memo next to corpse #2
+---------------
+<CENTER-PER-LINE>Memo next to corpse #3
+---------------
+<CENTER-PER-LINE>Memo next to corpse #4
+---------------
+<CENTER-PER-LINE>Memo next to corpse #5
+---------------
+<CENTER-PER-LINE>Memo next to corpse #6
+---------------
+<CENTER-PER-LINE>Newspaper from shop window
+---------------
+<CENTER-PER-LINE>"The missing child was nowhere"
+---------------
+<CENTER-PER-LINE>"Death upon the head of the sinner"
+---------------
+<CENTER-PER-LINE>Words written on the wall.
+---------------
+<CENTER-PER-LINE>Number written on the whiteboard
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Remains of <HIDDEN-TEXT>XXXX<HIDDEN-TEXT> Swamp
+
+<CENTER-PARAGRAPH><COLOR-BLUE>The <HIDDEN-TEXT>x met<HIDDEN-TEXT>ers of land surroun<HIDDEN-TEXT>ding<HIDDEN-TEXT>
+	<HIDDEN-TEXT>th<HIDDEN-TEXT>is monument was originally
+	swamp, but was later fil<HIDDEN-TEXT>led in.<HIDDEN-TEXT>
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Fr<HIDDEN-TEXT>om lo<HIDDEN-TEXT>ng ago, t<HIDDEN-TEXT>he swamp wa<HIDDEN-TEXT>s
+	nicknamed Blood Swamp because
+	the <HIDDEN-TEXT>execution<HIDDEN-TEXT>ers poured the wat<HIDDEN-TEXT>er<HIDDEN-TEXT>
+	<HIDDEN-TEXT>u<HIDDEN-TEXT>sed to wash the ex<HIDDEN-TEXT>ecution to<HIDDEN-TEXT>ols
+	in here.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Perhaps it's fo<HIDDEN-TEXT>r that reason t<HIDDEN-TEXT>hat
+	many pe<HIDDEN-TEXT>ople clai<HIDDEN-TEXT>m to have s<HIDDEN-TEXT>een<HIDDEN-TEXT>
+	<HIDDEN-TEXT>ghosts i<HIDDEN-TEXT>n the area.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>"The Road to Tomorrow"
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  The first step to a healthy
+	life is to avoid illness. That
+	may sound obvious, but it's
+	also very important.
+	  Instead of working to heal
+	yourself after you're sick, 
+	it's better to avoid getting
+	sick in the first place.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  Also, you have to maintain a
+	positive, optimistic outlook on
+	life. It's no use worrying over
+	things that have happened in
+	the past.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  You've got to get outside and
+	play in the fresh air once in a
+	while, instead of just sitting
+	inside reading difficult books.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>"How to be a Happy Couple"
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  Do you really love her?
+	In sickness and in health?
+	  If you truly love her, then you
+	must act. It all depends on how
+	hard you fight for her.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  Whatever happens, don't give
+	up. Always try just one more
+	time. Even though there may be
+	hard times, never turn to
+	another woman.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  And if it comes to it, you must
+	be willing to protect her with your
+	very life. After all, true love
+	means a willingness to sacrifice.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  Be true to your heart and, with
+	luck, things will work out in the
+	end.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>"Choosing Death"
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  When life is filled with nothing
+	but despair, some people choose
+	to end it all.
+	  I once chose that path for
+	myself, as well. At the time, I
+	felt that I had no other choices.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  After I made my decision, it
+	became the only thing binding
+	me into this world.
+	  Sometimes I would cry to myself
+	while thinking of the past, but
+	mostly all I did was plan over and
+	over again how and when I was
+	going to kill myself.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  I did stupid, dangerous things.
+	I figured it didn't matter since I
+	was going to die anyway, so I went
+	out of my way to invite disaster.
+	  I stopped talking to people and
+	it didn't bother me even when
+	friendships grew distant.<SEPARATORB>
+---------------
+<CENTER-PER-LINE><COLOR-BLUE>Henry
+	Mildred
+	Scott<SEPARATORB>
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Three needles stand of
+	three different heights.
+	The fat, the tall and the thin.
+	From slow to fast they
+	move to the right.
+	Scott rests not on three,
+	but fifteen.<SEPARATORB>
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Three different sizes,
+	time on the run.
+	Three young men circlin'
+	round the sun.
+	Henry is short and
+	very, very slow,
+	Scott can't stop,
+	he's always on the go.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>  The police announced today that
+	Walter Sullivan, who was arrested
+	on the 18th of this month for the
+	brutal murder of Billy Locane and
+	his sister Miriam, committed
+	suicide in his jail cell early on the
+	morning of the 22nd.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  According to the police
+	statement, Sullivan used a soup
+	spoon to stab himself in the neck,
+	severing his carotid artery.
+	  By the time the guard discovered
+	him, Sullivan was dead from blood
+	loss, the spoon buried two inches
+	in his neck.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  An old schoolmate of Walter
+	Sullivan's from his hometown of
+	Pleasant River said, "He didn't
+	look like the type of guy who
+	would kill kids.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  "But I do remember that just
+	before they arrested him he
+	was blurting out all sorts of
+	strange stuff like, 'He's trying
+	to kill me. He's trying to
+	punish me. The monster... the
+	red devil. Forgive me. I did it,
+	but it wasn't me!'"
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  The schoolmate then added,
+	"I guess now that I think of it,
+	he was kinda crazy."<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Welcome to Silent Hill!
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill, a quiet little lakeside
+	resort town. We're happy to have
+	you. Take some time out of your
+	busy schedules and enjoy a nice,
+	restful vacation here.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Row after row of quaint old houses,
+	a gorgeous mountain landscape,
+	and a lake which shows different
+	sides of its beauty with the
+	passing of the day from sunrise,
+	to late afternoons, to sunset.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill will move you and fill
+	you with a feeling of deep peace.
+	I hope your time here will be
+	pleasant and your memories will
+	last forever.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Editor: Roger Widmark<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE><VARIABLE-01> >> <VARIABLE-02> << <VARIABLE-03> >> <VARIABLE-04><SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Dear Tim,
+	I have to run an errand so
+	I'm going out.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>I left the house key with Uncle
+	David. (You know where he lives,
+	don't you? The key is in the room
+	near the first floor staircase.)
+	I'll be back as soon as I can, so
+	please watch the place while I'm
+	gone.<SEPARATORB>
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Three bright coins in five holes be
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>At one end sits
+	the Seducer of she
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>The wind from behind
+	the woman doth play
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>The Formless One,
+	Null, lies furthest from they
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>The Old One beside
+	the Serpent sits not.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Tis to the Prisoner's left
+	that he doth rot<SEPARATORB>
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>First lies the seat of
+	He who is Peerless
+	Silent and empty,
+	heartless and fearless
+	Beside him sits one who knows
+	The place of the servant is
+	next to the throne
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Dozens of feet,
+	yet not a single toe
+	The One that is Hidden
+	beside him doth go
+	Seducer of dreams,
+	creature of Hades
+	Lying further from
+	Man and closer to Lady
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Man and Woman seeing all
+	Heedless to the Raven's call
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Silent and Hidden the two may be
+	They be not there for you to see
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Return them to whence
+	they would be
+	And blessing shall
+	descend on thee
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>I speak thus with
+	the North Star behind me
+	The birth of the sun is
+	the start of the story<SEPARATORB>
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Like coins in the hazy
+	aether tossed
+	Our souls must by
+	their sinful weight
+	Descend to earth
+	with lightness lost
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>To "right" the sins
+	that they hath laid
+	When thrice in falling they intone
+	Then Happiness shall be thy own
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>The first note be not by
+	the Horned One rung
+	Though it be there that
+	all sins be sprung
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>The Bringer of Life and
+	the Bringer of Shame 
+	The sins of the latter be
+	ever more tame
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Though coming
+	in the Aged One's wake
+	The Formless One's soul
+	in fear doth quake
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>The Needless One, silent,
+	with hungers all sated 
+	Is least then in sin
+	with his lusts all abated
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>For the gravest of sinners
+	His place be appointed
+	And if he be lucky
+	May his soul be anointed<SEPARATORB>
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>To the right is the lady.
+	To the left is the old one.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>In the center crawls the other.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Now just two spaces remain,
+	But fear not for now,
+	The puzzle is done.
+	The puzzle is done.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>[Jack Davis]
+
+<CENTER-PARAGRAPH><COLOR-BLUE>He has attempted suicide three
+	times in the past for reasons
+	unknown. Although he is normally
+	a model patient who follows
+	doctor's and nurse's orders, he
+	must be watched closely due to
+	his past pattern of sudden and
+	violent suicide attempts.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>[Joseph Barkin]
+
+<CENTER-PARAGRAPH><COLOR-BLUE>His illness seems to be rooted in
+	the fact that he believes he is
+	guilty of causing his daughter's
+	death. His symptoms suggest a
+	psychotic break and paranoid
+	delusions. Normally calm, but has
+	a tendency towards violence when
+	excited.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>[Joshua Lewis]
+
+<CENTER-PARAGRAPH><COLOR-BLUE>History of hospitalization as well
+	as numerous assault, battery, and
+	other violent offenses. He has a
+	strong persecution complex and
+	a tendency to solve things
+	through violence. Extreme caution
+	necessary.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>The potential for this illness
+	exists in all people and, under
+	the right circumstances, any
+	man or woman would be driven,
+	like him, to "the other side."
+
+<CENTER-PARAGRAPH><COLOR-BLUE>The "other side" perhaps may
+	not be the best way to phrase it.
+	After all, there is no wall between
+	here and there. It lies on the
+	borders where reality and unreality
+	intersect. It is a place both close
+	and distant.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Some say it isn't even an illness.
+	I cannot agree with them. I'm a
+	doctor, not a philosopher or even
+	a psychiatrist.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>But sometimes I have to ask
+	myself this question. It's true
+	that, to us, his imaginings are
+	nothing but the inventions of
+	a busy mind. But to him, there
+	simply is no other reality.
+	Furthermore, he is happy there.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>So why, I ask myself, why in the
+	name of healing him must we drag
+	him painfully into the world of our
+	own reality?
+
+Something else is written by hand.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>I got the key from Joseph.
+	It's probably the key to that box.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>The pin number this month is
+	"T." Last month it was "X,"
+	and before that it was "Z."
+	But what are they going to
+	do next month? That's all they
+	can express with 4 numbers.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Anyway, does the door to the
+	Patient Wing really need to have
+	its combination changed this
+	often?<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>i know it the secret i'll give them
+	something to deal with this demon
+	shelter is of no use any more he is
+	my instrument he must follow my
+	orders yes, the box will be useless
+
+<CENTER-PARAGRAPH><COLOR-BLUE>now i must not forget it <VARIABLE-01>
+	that's good he is the lowest now
+	i too will be free and he will serve
+	me i am a genius no one can stop
+	me one can stop me no one can
+	stop me can stop can stop no no<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>i know it i know the number of
+	the box <VARIABLE-01> it cant help
+	him anymore the button key
+	doesnt scare me so nobody
+	can stop who i am i dont know
+	who i am is who i am is who
+	i am is<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>May 9
+	  Rain.
+	  Stared out the window all day.
+	  Peaceful here - nothing to do.
+	  Still not allowed to go outside.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>May 10
+	  Still raining.
+	  Talked with the doctor a little.
+	  Would they have saved me if
+	  I didn't have a family to feed?
+	  I know I'm pathetic, weak.
+	  Not everyone can be strong.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>May 11
+	  Rain again.
+	  The meds made me feel sick today.
+	  If I'm only better when I'm
+	  drugged, then who am I anyway?
+
+<CENTER-PARAGRAPH><COLOR-BLUE>May 12
+	  Rain as usual.
+	  I don't want to cause any more
+	  trouble for anyone, but I'm a
+	  bother either way.
+	  Can it really be a such a sin to
+	  run instead of fight?
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  Some people may say so, but they
+	  don't have to live in my shoes.
+	  It may be selfish, but it's what
+	  I want.
+	  It's too hard like this.
+	  It's just too hard....
+
+<CENTER-PARAGRAPH><COLOR-BLUE>May 13
+	  It's clear outside.
+	  The doctors told me I've been
+	  released - that I've got to go
+	  home.
+	  I<LONG-LINE-PATIENTS-DIARY><SEPARATORB>
+---------------
+<CENTER-PER-LINE><COLOR-BLUE><GLOBALYOFFSET-TERNNUMBERS>Tern tern tern the numbers
+	better not forget them
+	So I'll right them down here
+	The other one, my secret name<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Louise
+	I'll take care of you four ever.
+	It's my destiny!<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>She is an angel no one knows only
+	I can see the Lady of the Door
+	they cannot walk along her Bridge
+	of Thread they fall from the weight
+	of their crimes.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Like bloated and ugly corpses
+	their sins she devours them
+	sin and sinner alike she saves
+	me she is an angel.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>I took the direckters's key - the
+	one to the mooseum. I hid it
+	behind the preying woman when
+	I went out for the day trip. I
+	picked it up but I did not steal
+	it. I'm not a krimminal.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>"Waterfront landscape"
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Allen Smith
+	(Date of birth and death unknown)
+
+<CENTER-PARAGRAPH><COLOR-BLUE>A scene of this area from long ago. 
+	From the style, it looks like it was 
+	done sometime around 1820.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>There were a lot fewer people then,
+	and only a handful of buildings.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>I give you blood to atone 
+	for the Three Sins.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Toluca Lake, the town's main
+	tourist attraction.
+	This clear, beautiful lake has
+	another side as well.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>It may seem like just a typical
+	ghost story that you might find
+	in any number of old towns across
+	the country.
+	But in this case, the legend
+	is true.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>On a fog-bound November day in
+	1918, the Little Baroness, a ship
+	filled with tourists, failed to
+	return to port.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>A newspaper article from back
+	then simply says "it most likely
+	sunk for some reason." Despite
+	an extensive police search, not
+	a single fragment of the ship, nor
+	any of the 14 bodies of passengers
+	or crew, has ever been recovered
+	to this day.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>In 1939, an even stranger incident
+	occurred.
+
+There are many pages torn out.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Many corpses rest at the bottom
+	of this lake. Their bony hands
+	reach up towards the boats that
+	pass overhead. Perhaps they reach
+	for their comrades.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>The bo<HIDDEN-TEXT>dy o<HIDDEN-TEXT>f a man later identified
+	as Thomas Oro<HIDDEN-TEXT>sco (<HIDDEN-TEXT>Lumberjack,
+	ag<HIDDEN-TEXT>e <HIDDEN-TEXT>39) was discovered in the
+	<HIDDEN-TEXT>middle of his ro<HIDDEN-TEXT>om lying fa<HIDDEN-TEXT>ce up.<HIDDEN-TEXT>
+
+<CENTER-PARAGRAPH><COLOR-BLUE>The probable cause of dea<HIDDEN-TEXT>th w<HIDDEN-TEXT>as
+	multiple stab wounds to the front
+	of the neck and the left side of
+	the torso by a sharp edged
+	weapon. The estimated<HIDDEN-TEXT> tim<HIDDEN-TEXT>e of
+	death was somewhere between
+	11:00 p.<HIDDEN-TEXT>m. a<HIDDEN-TEXT>nd 12:30 midnight.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Due to signs of struggle in the
+	room and the lack of a murder
+	weapon, police are cons<HIDDEN-TEXT>id<HIDDEN-TEXT>ering
+	this a homicide and have
+	opened a murder investigation.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Furthermore, given the fact that
+	the cash in the room was
+	untouched and Mr. Oro<HIDDEN-TEXT>sco h<HIDDEN-TEXT>ad
+	a history of drunkenness and
+	violence, the polic<HIDDEN-TEXT>e susp<HIDDEN-TEXT>ect that
+	t<HIDDEN-TEXT>he mo<HIDDEN-TEXT>tive was not robbery<HIDDEN-TEXT> but<HIDDEN-TEXT>
+	<HIDDEN-TEXT>some sort<HIDDEN-TEXT> of crime o<HIDDEN-TEXT>f pass<HIDDEN-TEXT>ion. <SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>He committed an evil crime.
+	He turned a happy home
+	into a pile of ash.
+	For that, he should die.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>They also committed crimes.
+	They tried to fraud
+	and trick others.
+	So their reward, too, is natural.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Even he cannot be forgiven,
+	my friend without his left hand.
+	And so his death bothers me not.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>And what of him?
+	He also is not sinless.
+	There is only one here
+	who is innocent.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>The missing child was
+	nowhere to be found,
+	and so there was
+	no proof of his guilt.
+	His death was a tragedy.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>That is all I wish to say.
+	It was neither justice
+	nor retribution.<SEPARATORB>
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Dead men, dead men
+	swinging in a tree
+	How many dead men
+	do you see?
+	Tongue turned blue and
+	face gone grey
+	Watch them as they
+	twist and sway
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>The first one killed
+	the butcher man
+	Then cooked him in
+	the frying pan
+	Served him to his hungry guests
+	And gave them seconds on request
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>The next one with his smile
+	and sweets
+	Stole poor children off the streets
+	To men who dressed unsavory
+	He sold them into slavery
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Breaking into a home at night
+	The thief he had a nasty fright
+	Filled his foolish head with ale
+	Woke in the morn
+	in the county jail
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>The artist with his daunting skill
+	Tried his hand at painting bills
+	But caught in rain he was undone
+	When the ink he'd use did
+	start to run
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>With promises of great return
+	Taking gold he did not earn
+	Bundled it up out of sight
+	Quietly slipped off into night
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Three houses into ashes burned
+	The sheriff with no place to turn
+	Did spy a stranger to his town
+	Locked him up and beat him down
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Dead men, dead men
+	swinging in a tree
+	How many dead men
+	do you see?
+	Six feet long and
+	six men wide
+	Round their necks
+	the noose be tied<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>I do not wish to die.
+	But tomorrow I will climb
+	the thirteen steps.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Please, someone, answer me:
+	Why must I die come the morning?
+
+<CENTER-PARAGRAPH><COLOR-BLUE>The man imprisoned beside me
+	believed me. "Because they're
+	all insane, that's why," he said.
+	Of course, I know his opinion
+	will change nothing. "Now you
+	know why I struck out at them,"
+	he muttered.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>The man who was executed
+	yesterday, the one who had
+	said his job was to sell dreams,
+	said that was not true.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>But the man who is to be executed
+	the day after tomorrow for stealing
+	children shouted back that it was
+	true.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>The man who was hanged today
+	did not answer. "They'll kill me
+	either way," he said. He was
+	caught embezzling public money,
+	so he hasn't any hope for mercy. 
+
+<CENTER-PARAGRAPH><COLOR-BLUE>The man who is always quietly
+	smiling to himself said, "I am
+	happy for I will soon be with her."
+
+<CENTER-PARAGRAPH><COLOR-BLUE>I do not wish to die.
+	I long only to return home.
+	But I know it is not to be.
+	Though I have done nothing, this
+	crime has been thrust upon me.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Someone save me. This is not
+	judgment. They are bloodthirsty
+	and I am their sacrificial lamb!<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>We may visit death upon the head 
+	of the sinner but to what avail?
+
+<CENTER-PARAGRAPH><COLOR-BLUE>In the name of retribution,
+	we took part in a bitter
+	comedy this day.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>You, hanging as you do,
+	by your neck,
+	Unforgiven and cursed by all.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Five of them committed crimes,
+	six went out for a drink and 
+	were captured there.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Only one of them was innocent,
+	but they knew not that.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>The bloodstains remaining
+	are proof of their guilt.
+	Trodden upon and thus created,
+	they are the paths to
+	Hell or the Void.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>The white bandages stained
+	with crimson,
+	The remains upon the scorched
+	black earth,
+	The whispered cries of
+	the maiden.
+	They are but a meaningless
+	contract.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>They are also signs of guilt.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>But one of them was
+	done without reason.
+	It was done out of fear
+	and a ripe imagination.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Spinning alone at the
+	end of a rope,
+	it is nothing less than
+	a disgrace to us all.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Mr. James Sunderland,
+	The videotape you forgot here
+	is being kept in the office on
+	the 1st floor.<SEPARATORB>
+---------------
+<COLOR-BLUE>"Misty day,
+	 remains of the Judgment"<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>3rd floor patient wing hall - 7335<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>I'm going to write everything that
+	I've learned so far. Maybe that will
+	help you out somehow.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>If you're reading this, 
+	it probably means I'm
+	already dead.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>I saw those demons. They were
+	there, I'm certain. But my friend
+	says he didn't see anything.
+	If that's true, does that mean
+	that what I saw was an illusion?
+
+<CENTER-PARAGRAPH><COLOR-BLUE>But whether that demon that
+	ate human beings was real, or
+	whether it was just some kind
+	of hallucination that my mind
+	dreamed up, one thing I know
+	for sure is that I'm beyond all
+	hope.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>It seems that they're attracted to
+	light. That's why people who need
+	light to see are their natural prey.
+	They also react strongly to sound.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>If you want to go on living,
+	you'd be better off just sitting
+	in the dark and staying quiet.
+	But even that probably won't
+	save you.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>If you're going to try to fight them,
+	the most important thing is to relax.
+	It's dangerous to fire a gun while
+	you're all crazy with fear.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Take good aim, and then squeeze
+	the trigger. And don't forget to
+	finish them off. I think most of
+	those creatures can be killed,
+	even if they are tougher than
+	people.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Run away.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Run away! Run away! Run away!
+	Run away! Run away! Run away!
+	Run away! Run away! Run away!<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>If you really want to see Mary, 
+	you should just die.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>But you might be heading to
+	a different place than Mary, James.<SEPARATORB>
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>There was a HOLE here.
+	It's gone now.<SEPARATORB>
+---------------
+<CENTER-PER-LINE>"There's a letter and a wrench."
+---------------
+<CENTER-PER-LINE>"The key is in the park."
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>He who is not bold enough
+	to be stared at from across
+	the abyss is not bold enough
+	to stare into it himself. 
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>The truth can only be learned
+	by marching forward.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Follow the map.
+	There's a letter and a wrench.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Or perhaps you are a fool.
+	The truth usually betrays people.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>A part of that abyss is
+	in the old society.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>The key to the society
+	is in the park.
+	At the foot of the praying
+	woman, inside of the ground,
+	inside of a box.
+	To open it, I need a wrench.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>My patient buried it there.
+	I knew, but did nothing.
+	It made me uneasy to have
+	such a thing near.
+	I wasn't looking for the truth,
+	I was looking for tranquility.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>I also saw that thing.
+	I fled, but the museum
+	was sealed as well.
+	Now, no one dares to
+	approach that place.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>If you still do not wish to stop,
+	James,
+	I pray to the Lord to have
+	mercy on your eternal soul.<SEPARATORB>
+---------------
+<CENTER-PER-LINE>"The basement's basement."
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>I was locked up inside
+	the basement's basement.
+	It was so small and dark
+	and I was so afraid.
+	I dropped my precious ring.
+	But I will never,
+	ever go back there.<SEPARATORB>
+---------------
+<CENTER-PER-LINE>Painting 1, from cell.
+---------------
+<CENTER-PER-LINE>Painting 2, from cell.
+---------------
+<CENTER-PER-LINE>Painting 3, from cell.
+---------------
+<COLOR-BLUE>Burning Man<SEPARATORB>
+---------------
+<COLOR-BLUE>Woman in Flight<SEPARATORB>
+---------------
+<COLOR-BLUE>436 People at a Recital<SEPARATORB>
+---------------
+<CENTER-PER-LINE>Map found on bar
+---------------
+<CENTER-PER-LINE>Map found near bridge
+---------------
+<CENTER-PER-LINE>Prison guard's diary
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Prisoners do not feel remorse.
+	In fact, they do not feel themselves
+	to be villains at all. Even the most
+	uneducated brute will use what
+	little words he knows to justify
+	himself.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>And such trifling dreams they
+	have, flourishing even in the
+	darkness. Prisoners, too, are
+	no exception.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>No matter how foul nor loathsome
+	one's own life and existence may
+	be, human nature is abiding. <SEPARATORB>
+---------------
+<CENTER-PER-LINE>Inner Garden Tombstone
+---------------
+<CENTER-PER-LINE>Plant Encyclopedia: Acacia
+---------------
+<CENTER-PER-LINE>"Lost Memories"
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Along with you died joy.
+	All that remains is despair and a
+	future of meaningless tomorrows.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>But I will never give up.
+	One, to see your
+	beautiful smile again.
+	One, to beg the
+	blessings of the Gods.
+	I wait for that day. 
+
+<CENTER-PARAGRAPH><COLOR-BLUE>When the boards cover all
+	All sadness too will be covered
+	But until my dreams
+	return to reality
+	I will have to swallow
+	all the pain.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Acacia
+
+<CENTER-PARAGRAPH><COLOR-BLUE>A genus of evergreen trees of the
+	mimosa tribe of the pea family.
+	Its tiny flowers are yellow or white
+	and grow in clusters. Common
+	varieties include the "gum tree."
+
+<CENTER-PARAGRAPH><COLOR-BLUE>The Acacia Tree is a potent symbol
+	in many religions across the world.
+	In Christianity it represents eternal
+	life and morality. 
+
+<CENTER-PARAGRAPH><COLOR-BLUE>In ancient Egypt it represented
+	purity and rebirth, while in ancient
+	Babylonia it was thought of as the
+	tree of the Goddess Ishtar and was
+	a symbol of Life.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>It was also a holy tree to the
+	ancient Jews, who built the sacred
+	Ark of the Covenant from it and
+	for whom it signified a peaceful
+	death and a release from grief.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>"Lost Memories"
+
+<CENTER-PARAGRAPH><COLOR-BLUE>I have the strongest trust—you may
+	even call it faith—in the miracle
+	called "Resurrection of the Dead."
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Upon the hill where
+	the light descended,
+	the Beast intoned his song.
+	With words of blood,
+	drops of mist and
+	the vessel of night,
+	the grave become an open field. 
+
+<CENTER-PARAGRAPH><COLOR-BLUE>The people wept in fear and joy
+	at the reunion, but my faith in the
+	salvation of Xuchilpaba did not
+	waver.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>It is also spoken of in the ancient
+	legends. The original worshippers
+	did not believe that death was the
+	end but that it was simply the path
+	by which the deceased returned to
+	nature. They also believed the
+	process was reversible.
+
+There's something imprinted
+	towards the bottom of the page.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Blood = Red,
+	Mist = White,
+	Night = Black<SEPARATORB>

@@ -1,0 +1,510 @@
+﻿--------------- strings=254 language=german
+---------------
+Beenden
+---------------
+Optionen verlassen
+---------------
+Helligkeitseinstellung
+---------------
+Bildhelligkeit anpassen
+---------------
+Anpassen bis horizontale
+	Linien schwach erscheinen.
+---------------
+Ｅ<XOFFSET-02>ｂ<XOFFSET-04>ｅ<XOFFSET-03>ｎ<XOFFSET-04>ｅ<XOFFSET-02>　<VARIABLE-01>
+---------------
+Tastenbelegung
+---------------
+Tastenbelegung ändern
+---------------
+BEENDEN
+---------------
+Typ <VARIABLE-01>
+---------------
+Eingabe
+---------------
+Abbrechen
+---------------
+Überspringen
+---------------
+Action
+---------------
+Ziel
+---------------
+Licht
+---------------
+Rennen/Sichern
+---------------
+Such-Ansicht
+---------------
+Schritt nach links
+---------------
+Schritt nach rechts
+---------------
+Pause
+---------------
+Objekt
+---------------
+Karte
+---------------
+Optionen
+---------------
+ZURÜCKSETZEN
+---------------
+Bildschirmposition
+---------------
+Bildschirmposition anpassen
+---------------
+X: <VARIABLE-01>  Y: <VARIABLE-02>
+---------------
+Vibration
+---------------
+Controller-Vibrations-Einstellungen
+---------------
+Weich
+---------------
+Hart
+---------------
+Autom. Laden
+---------------
+Autom. Laden bei Spielstart einstellen
+---------------
+Lautsprecher-Konfig.
+---------------
+Lautsprechereinstellung wählen
+---------------
+Stereo
+---------------
+Stereo/Lautsprecher
+---------------
+Stereo/Kopfhörer
+---------------
+Mono
+---------------
+Musik
+---------------
+Musik-Lautstärke einstellen
+---------------
+Sound-Effekte
+---------------
+Sound-Effekte-Lautstärke einstellen
+---------------
+Waffensteuerung
+---------------
+Waffenhaltung einstellen
+---------------
+Drücken
+---------------
+Schalten
+---------------
+Blutfarbe
+---------------
+Blutfarbe einstellen
+---------------
+Grün
+---------------
+Violett
+---------------
+Schwarz
+---------------
+Ansicht
+---------------
+Ansicht einstellen
+---------------
+Rückzugdrehung
+---------------
+Richtung für Rückzugsdrehung einstellen
+---------------
+Steuerung Gehen/Rennen
+---------------
+Bewegung auf Gehen/Rennen einstellen
+---------------
+Autom. Zielen
+---------------
+Autom. Zielen aktivieren/deaktivieren
+---------------
+Sicht-Modus
+---------------
+"Such-Ansicht"-Taste einstellen
+---------------
+Suche
+---------------
+Ego-Sicht
+---------------
+Munition einstellen
+---------------
+Munitionsvorrat einstellen
+---------------
+x <VARIABLE-01>
+---------------
+Ein
+---------------
+Aus
+---------------
+Normal
+---------------
+Umgekehrt
+---------------
+ＯＰＴ<XOFFSET-03>Ｉ<XOFFSET-03>ＯＮＥＮ
+---------------
+ＳＰ<XOFFSET-03>Ｉ<XOFFSET-03>ＥＬ－ＯＰＴ<XOFFSET-03>Ｉ<XOFFSET-03>ＯＮＥＮ
+---------------
+Untertitel
+---------------
+Ton plus Untertitel an/aus
+---------------
+Sprache
+---------------
+Spielsprache wählen
+---------------
+Japanisch
+---------------
+Englisch
+---------------
+Deutsch
+---------------
+Französisch
+---------------
+Italienisch
+---------------
+Spanisch
+---------------
+Steuerungstyp
+---------------
+Rotation
+---------------
+Direkt
+---------------
+Steuerungstyp wählen
+---------------
+Wiederherstellen
+---------------
+Einstellungen ändern?
+---------------
+Ja.
+---------------
+Nein.
+---------------
+Durchsuchen
+---------------
+Bewegen/Drehen
+---------------
+Karte
+---------------
+Vergrößern
+---------------
+Verkleinern
+---------------
+Stör-Effekte
+---------------
+Bildschirm-Stör-Effekte einstellen
+---------------
+Legt Standardgröße d. Kartenanzeige fest
+---------------
+Ziel rechts
+---------------
+Ziel links
+---------------
+Gehen 
+---------------
+Rennen 
+---------------
+Analog  
+---------------
+Tonqualität einstellen. 
+---------------
+Tonqualität 
+---------------
+Gut 
+---------------
+Nach links wenden:
+---------------
+Nach rechts wenden:
+---------------
+Nach vorn gehen:
+---------------
+Zurückgehen:
+---------------
+Schritt nach links:
+---------------
+Schritt nach rechts:
+---------------
+Action:
+---------------
+Abbruch:
+---------------
+Überspringen / Pause:
+---------------
+Rennen / Sichern:
+---------------
+Such-Ansicht:
+---------------
+Inventar:
+---------------
+Licht an / aus:
+---------------
+Karte:
+---------------
+Heilmittel benutzen:
+---------------
+Ziel erfassen:
+---------------
+Nächste Waffe:
+---------------
+Vorherige Waffe:
+---------------
+Nachladen:
+---------------
+Waffe ablegen:
+---------------
+Schnellspeicherung:
+---------------
+Schnell-Laden:
+---------------
+Nach links gehen:
+---------------
+Nach rechts gehen:
+---------------
+Nach vorn gehen:
+---------------
+Zurückgehen:
+---------------
+Ziel-Auswahl links:
+---------------
+Ziel-Auswahl rechts:
+---------------
+Action:
+---------------
+Abbruch:
+---------------
+Überspringen / Pause:
+---------------
+Rennen / Sichern:
+---------------
+Such-Ansicht:
+---------------
+Inventar:
+---------------
+Licht an / aus:
+---------------
+Karte:
+---------------
+Heilmittel benutzen:
+---------------
+Ziel erfassen:
+---------------
+Nächste Waffe:
+---------------
+Vorherige Waffe:
+---------------
+Nachladen:
+---------------
+Waffe ablegen:
+---------------
+Schnellspeicherung:
+---------------
+Schnell-Laden:
+---------------
+Rücksetzen
+---------------
+???
+---------------
+Funktion
+---------------
+Tastatur
+---------------
+Joypad
+---------------
+X1-Achse
+---------------
+Y1-Achse
+---------------
+X2-Achse
+---------------
+Y2-Achse
+---------------
+X3-Achse
+---------------
+Y3-Achse
+---------------
+Taste
+---------------
+Zurück
+---------------
+Fertig
+---------------
+Besondere Optionen
+---------------
+ＢＥＳＯＮＤＥＲＥ　ＯＰＴ<XOFFSET-03>Ｉ<XOFFSET-03>ＯＮＥＮ
+---------------
+Auflösung
+---------------
+320 x 240
+---------------
+640 x 480
+---------------
+800 x 600
+---------------
+1024 x 768
+---------------
+1280 x 1024
+---------------
+1600 x 1200
+---------------
+Schatten
+---------------
+Aus
+---------------
+An
+---------------
+Nebel
+---------------
+Einfach
+---------------
+Komplex
+---------------
+Verbesserte Filter
+---------------
+Software-3D-Sound
+---------------
+Keine Virtualisierung
+---------------
+Leichte Virtualisier.
+---------------
+Volle Virtualisierung
+---------------
+Benutzt 3D-Hardware
+---------------
+Dolby Digital 5.1
+---------------
+Nicht verfügbar
+---------------
+Spiel-Optionen
+---------------
+Zusätzliche Spiel-Optionen ansehen
+---------------
+Grafik- und Sound-Optionen ansehen
+---------------
+Reflexlicht
+---------------
+Hochauflös. Texturen
+---------------
+Mono
+---------------
+Stereo
+---------------
+Quadrophonisch
+---------------
+Surround-Sound
+---------------
+5.1 Audio
+---------------
+7.1 Audio
+---------------
+Kopfhörer
+---------------
+Direkt
+---------------
+Bildschirmauflösung festlegen
+---------------
+Bewegliche Schatten einblenden
+---------------
+Nebeldichte festlegen
+---------------
+Hochentwickelte Filter-Effekte einsetzen
+---------------
+Die Software-3D-Qualität bestimmen
+---------------
+Dolby Digital 5.1-Sound einschalten
+---------------
+Reflexlicht-Effekte erzeugen
+---------------
+Hochauflösende Texturen zulassen
+---------------
+Film-Menü
+---------------
+F I L M - M E N Ü
+---------------
+In-Game-Filme anschauen
+---------------
+Wählen Sie einen Film
+---------------
+Einführung
+---------------
+Einführung - Vokalversion
+---------------
+James in der Toilette
+---------------
+James und Angela auf dem Friedhof
+---------------
+James und Eddie in den Appartements
+---------------
+Angela mit ihrem Messer
+---------------
+James findet Maria an der Wand
+---------------
+James trifft Mary am Ufer
+---------------
+Rückblende auf Hotel
+---------------
+Maria und James im Krankenhaus
+---------------
+Maria hinter Gittern
+---------------
+Eddie am Boden
+---------------
+Eddie steht James gegenüber
+---------------
+Marys Videoband
+---------------
+James-Ende - Maria
+---------------
+James-Ende - Wiedergeburt
+---------------
+James-Ende - Freitod
+---------------
+James-Ende - Verlassen
+---------------
+Maria-Ende
+---------------
+Hund-Ende
+---------------
+SH2 E3 2001-Trailer
+---------------
+SH3 E3 2002-Trailer
+---------------
+SH2-PC-Danksagung
+---------------
+SH3 TGS 2002-Trailer
+---------------
+LADEN
+---------------
+WEITER
+---------------
+NEUES SPIEL
+---------------
+OPTIONEN
+---------------
+FILME
+---------------
+BEENDEN
+---------------
+HAUPTSZENARIO: LETTER FROM SILENT HEAVEN
+---------------
+UNTERSZENARIO: BORN FROM A WISH
+---------------
+ACTION-LEVEL
+---------------
+RÄTSEL-LEVEL
+---------------
+SCHWER
+---------------
+NORMAL
+---------------
+LEICHT
+---------------
+ANFÄNGER
+---------------
+HAUPTSZENARIO: Brief aus Silent Heaven
+---------------
+UNTERSZENARIO: Aus dem Wunsch geboren

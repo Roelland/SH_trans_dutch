@@ -1,0 +1,30 @@
+﻿--------------- strings=7 language=english
+---------------
+Is it broken? I press the buttons,
+	but the elevator doesn't react.<SEPARATORB>
+---------------
+I used the <COLOR-GREEN>hospital lobby key<COLOR-WHITE>.<SEPARATORB>
+---------------
+I got the <COLOR-GREEN>hospital lobby key<COLOR-WHITE>.<SEPARATORB>
+---------------
+I copied them onto my map.<SEPARATORB>
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>He who is not bold enough
+	to be stared at from across
+	the abyss is not bold enough
+	to stare into it himself. 
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>The truth can only be learned
+	by marching forward.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Follow the map.
+	There's a letter and a wrench.<SEPARATORB>
+---------------
+There's an old book here about the
+	history of Silent Hill.<SEPARATORB>
+---------------
+Books about medicine, the town
+	and the region are lined up here.
+
+I don't have the time to stand
+	around reading all this.<SEPARATORB>

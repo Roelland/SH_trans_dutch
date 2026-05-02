@@ -1,0 +1,3 @@
+﻿--------------- strings=1 language=english
+---------------
+So it was all your work!

@@ -1,0 +1,34 @@
+﻿--------------- strings=13 language=german
+---------------
+James.
+---------------
+Maria.
+---------------
+Ik ben klaar met jou.
+---------------
+Wat?
+	Maar ik ben wat je wilde!
+---------------
+Mary is dood.
+	Snap je dat niet?
+	Ze komt niet terug!
+---------------
+Maar ik kan van jou zijn...
+	Ik zal er altijd voor je zijn.
+---------------
+Ik zal je nooit pijn doen, 
+	zoals zij deed!
+---------------
+Dus waarom wil je mij niet!
+---------------
+Omdat je niet Mary bent.
+---------------
+Zonder Mary kan ik gewoon niet verder.
+---------------
+James.
+---------------
+Kom op, James.
+	Je maakt zeker een grap.
+---------------
+Ik kan nu niet meer terug.
+	Dit is niet het moment om weg te lopen.<SEPARATORB>

@@ -1,0 +1,201 @@
+﻿--------------- strings=49 language=english
+---------------
+Maria and Laura are still in here.
+	I can't just throw them away.<SEPARATORB>
+---------------
+There's something like a card
+	here.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>[Jack Davis]
+
+<CENTER-PARAGRAPH><COLOR-BLUE>He has attempted suicide three
+	times in the past for reasons
+	unknown. Although he is normally
+	a model patient who follows
+	doctor's and nurse's orders, he
+	must be watched closely due to
+	his past pattern of sudden and
+	violent suicide attempts.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>[Joseph Barkin]
+
+<CENTER-PARAGRAPH><COLOR-BLUE>His illness seems to be rooted in
+	the fact that he believes he is
+	guilty of causing his daughter's
+	death. His symptoms suggest a
+	psychotic break and paranoid
+	delusions. Normally calm, but has
+	a tendency towards violence when
+	excited.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>[Joshua Lewis]
+
+<CENTER-PARAGRAPH><COLOR-BLUE>History of hospitalization as well
+	as numerous assault, battery, and
+	other violent offenses. He has a
+	strong persecution complex and
+	a tendency to solve things
+	through violence. Extreme caution
+	necessary.<SEPARATORB>
+---------------
+It seems to be about the patients
+	hospitalized here. <SEPARATORB>
+---------------
+Something is written on it.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>The potential for this illness
+	exists in all people and, under
+	the right circumstances, any
+	man or woman would be driven,
+	like him, to "the other side."
+
+<CENTER-PARAGRAPH><COLOR-BLUE>The "other side" perhaps may
+	not be the best way to phrase it.
+	After all, there is no wall between
+	here and there. It lies on the
+	borders where reality and unreality
+	intersect. It is a place both close
+	and distant.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Some say it isn't even an illness.
+	I cannot agree with them. I'm a
+	doctor, not a philosopher or even
+	a psychiatrist.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>But sometimes I have to ask
+	myself this question. It's true
+	that, to us, his imaginings are
+	nothing but the inventions of
+	a busy mind. But to him, there
+	simply is no other reality.
+	Furthermore, he is happy there.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>So why, I ask myself, why in the
+	name of healing him must we drag
+	him painfully into the world of our
+	own reality?
+
+Something else is written by hand.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>I got the key from Joseph.
+	It's probably the key to that box.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>The pin number this month is
+	"T." Last month it was "X,"
+	and before that it was "Z."
+	But what are they going to
+	do next month? That's all they
+	can express with 4 numbers.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Anyway, does the door to the
+	Patient Wing really need to have
+	its combination changed this
+	often?<SEPARATORB>
+---------------
+I'm pressing the buttons but the
+	elevator doesn't move.<SEPARATORB>
+---------------
+I got the <COLOR-GREEN>"Purple Bull" key<COLOR-WHITE>.<SEPARATORB>
+---------------
+I used the <COLOR-GREEN>examination room key<COLOR-WHITE>.<SEPARATORB>
+---------------
+I got a <COLOR-GREEN>map of the hospital<COLOR-WHITE>.<SEPARATORB>
+---------------
+Where are you planning to go?
+---------------
+But we haven't found Laura yet.
+---------------
+Laura.
+---------------
+Huh?
+---------------
+You know my name?
+---------------
+Eddie told me.
+---------------
+That big, fat blabbermouth.
+---------------
+How do you know about Mary?
+---------------
+What's the big deal?
+---------------
+Why can't you just tell me?
+---------------
+You gonna yell at me if I don't?
+---------------
+No... I won't.
+---------------
+I was friends with Mary.
+---------------
+We met at the hospital.
+---------------
+It was last year.
+---------------
+You liar!!
+---------------
+Laura, I...
+---------------
+Fine! Don't believe me!
+---------------
+But last year, Mary was already...
+---------------
+I'm sorry, Laura.
+---------------
+Anyway, let's go. 
+---------------
+We can talk about this later.
+---------------
+This is no place for a kid.
+---------------
+There are all sorts of strange
+	things around here...
+---------------
+I can't believe you haven't
+	even gotten a scratch on you!
+---------------
+Why should I?
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>3rd floor patient wing hall - 7335<SEPARATORB>
+---------------
+There's something posted on the
+	bulletin board. But it's not really
+	anything of interest.<SEPARATORB>
+---------------
+Different types of papers and
+	documents. But there's nothing
+	of interest for me.<SEPARATORB>
+---------------
+There's nothing of interest.<SEPARATORB>
+---------------
+Different kinds of memos are
+	hanging up. But there's nothing
+	of particular interest.<SEPARATORB>
+---------------
+There's nothing inside.<SEPARATORB>
+---------------
+There's a memo hanging
+	on the refrigerator.
+
+<COLOR-BLUE>Food only! Do not store drugs!<SEPARATORB>
+---------------
+The locker's lock is broken.<SEPARATORB>
+---------------
+Documents are scattered all
+	over the table. There's nothing
+	of particular interest.<SEPARATORB>
+---------------
+There are medical records on
+	the desk. Nothing particularly
+	interesting.<SEPARATORB>
+---------------
+The shelf's glass door is open. 
+
+What's this file?
+
+<COLOR-BLUE>Lab results from a personality
+	disorder test.
+
+Lab results?
+	I don't want to read this.<SEPARATORB>
+---------------
+There's nothing useful.<SEPARATORB>

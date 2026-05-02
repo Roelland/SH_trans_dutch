@@ -1,0 +1,37 @@
+﻿--------------- strings=5 language=german
+---------------
+Das Loch ist dunkel und ich
+	kann nichts sehen.
+
+Wirst du hinunterspringen?<SELECT-YES-OR-NO>
+---------------
+Hier liegt irgendein Dokument.
+
+<COLOR-BLUE>11. September 1820
+	Häftling Nummer: C-221
+
+Den Rest kann ich nicht lesen.
+	Was ist das...?<SEPARATORB>
+---------------
+Hier hängt ein Foto.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Gefangenenlager Toluca
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Während des Bürgerkriegs gebaut.
+	Wurde später zum Gefängnis
+	Toluca.<SEPARATORB>
+---------------
+Hier hängt ein Foto.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Tod durch Aufspießen
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Eine Hinrichtung im Gefänginis.
+	Tod durch Aufspießen oder
+	Erdrosseln. Die Todesart zu
+	wählen, ist der letzte Akt
+	der Freiheit eines Gefangenen.<SEPARATORB>
+---------------
+Hier hängt ein Gemälde.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Blutrotes und Weißes Bankett
+	für die Götter<SEPARATORB>

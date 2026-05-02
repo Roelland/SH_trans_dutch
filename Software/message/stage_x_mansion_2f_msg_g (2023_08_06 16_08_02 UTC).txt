@@ -1,0 +1,214 @@
+﻿--------------- strings=59 language=german
+---------------
+Ah ... 
+---------------
+Ist da ... jemand? 
+---------------
+Machen Sie auf. 
+---------------
+Hallo? 
+---------------
+Hören Sie auf. 
+	Sie stören mich.   
+---------------
+Oh, Gott sei dank. 
+	Ich habe endlich jemanden gefunden. 
+---------------
+Können Sie die Tür aufmachen?  
+---------------
+Nein. 
+---------------
+Warum nicht? 
+---------------
+Ist es wirklich notwendig ,solche
+	öden Fragen zu beantworten?   
+---------------
+Ja. 
+---------------
+Oh, das wusste ich nicht. 
+---------------
+Ich will alleine sein. 
+	Andere Menschen stören mich nur.  
+---------------
+Ich will bloß ein anderes
+	menschliches Gesicht sehen.   
+---------------
+Wissen Sie, was in dieser
+	Stadt passiert?  
+---------------
+Hier ist niemand ... nur Monster. 
+---------------
+Ja, ich weiß.  
+---------------
+Aber was soll's? 
+---------------
+Hat mit mir nichts zu tun. 
+	Wenn keiner da ist, kann
+	mich auch keiner stören.  
+---------------
+Sie wollen alleine sein in dieser
+	Irrenanstalt? 
+---------------
+Ja, genau. 
+---------------
+Aber wie können Sie sagen,
+	dass diese Stadt verrückt ist.   
+---------------
+Vielleicht sind wir die Verrückten.  
+---------------
+Wir beide ... hoffnungslos verrückt.  
+---------------
+Sind Sie jetzt zufrieden? 
+	Lassen Sie mich jetzt alleine?  
+---------------
+Ich heiße ... Maria. 
+	Wie heißen Sie?   
+---------------
+Ernest.
+---------------
+Hemingway? 
+---------------
+Baldwin. 
+---------------
+Ernest ...
+	Ich komme wieder. 
+---------------
+Ernest, sind Sie da?  
+---------------
+Nein, wohl nicht ... 
+---------------
+Ich habe eine <COLOR-GREEN>weiße Tafel<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ich habe den <COLOR-GREEN>Akazien-Schlüssel<COLOR-WHITE> benutzt.<SEPARATORB>
+---------------
+Ich habe <COLOR-GREEN>Streichhölzer<COLOR-WHITE>.<SEPARATORB>
+---------------
+Dieser Kalender ist 10 Jahre alt. 
+	10 Jahre ... November. <SEPARATORB>
+---------------
+Da liegt etwas unter dem Stuhl. 
+
+Ist das eine ... Geburtstagskarte?  
+
+<CENTER-PARAGRAPH><COLOR-BLUE>MEINEM LIEBSTEN PAPA 
+	HERZLICHEN GLÜCKWUNSCH
+	ZUM GEBURTSTAG! 
+	VON AMY BALDWIN<SEPARATORB>
+---------------
+Ich habe die <COLOR-GREEN>Geburtstagskarte<COLOR-WHITE>.<SEPARATORB>
+---------------
+Hier ist ein Buch. Sieht aus wie
+	eine Pflanzenenzyklopädie. 
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Akazie 
+
+<CENTER-PARAGRAPH><COLOR-BLUE> Eine Gattung immergrüner Bäume
+	der Unterfamilie Mimosoideae der
+	Familie Fabaceae. 
+	 Die winzigen gelben oder weißen
+	Blumen wachsen in Dolden.
+	 Zu den bekannten Sorten gehört
+	die "Gummi-Akazie".
+
+<CENTER-PARAGRAPH><COLOR-BLUE> In vielen Religionen auf der ganzen
+	Welt ist die Akazie ein starkes
+	Symbol. 
+	 Im Christentum repräsentiert
+	sie ewiges Leben und Sittlichkeit.  
+
+<CENTER-PARAGRAPH><COLOR-BLUE> Im alten Ägypten repräsentierte
+	sie Reinheit und Wiedergeburt, 
+	im alten Babylon war sie der
+	Baum der Göttin Ishtar und
+	ein Symbol des Lebens. 
+
+<CENTER-PARAGRAPH><COLOR-BLUE> Sie galt auch bei den alten Juden als
+	heiliger Baum: die Bundeslade wurde
+	aus Akazienholz gefertigt und sie
+	symbolisierte einen friedlichen Tod
+	und die Erlösung von Schmerzen.<SEPARATORB>
+---------------
+Hier ist eine Uhr. 
+
+Ich glaube, sie ist kaputt. 
+	Die Zeiger bewegen sich nicht. <SEPARATORB>
+---------------
+Auf dem Regal sind keine besonders
+	interessanten Bücher. <SEPARATORB>
+---------------
+Es gibt nichts Interessantes im
+	oder über dem Kamin. <SEPARATORB>
+---------------
+Das Regal ist voller Märchenbücher
+	und anderen Kinderbüchern. 
+
+Ich bin sicher, dass ich es nie
+	gelesen habe, aber es kommt
+	mir bekannt vor. <SEPARATORB>
+---------------
+Ein kleines Kinderbett. <SEPARATORB>
+---------------
+Auf dem Stuhl sitzt eine Puppe. 
+
+Bei genauerem Hinsehen sieht sie
+	ziemlich schmuddelig aus. 
+
+Wer immer hier gelebt hat, muss
+	dieses Ding sehr geliebt haben. <SEPARATORB>
+---------------
+Das oberste Regal ist voller
+	Stofftiere. Nicht weiter interessant. 
+
+Oh, ist das ein Teddybär? 
+
+Nicht besonders gut gemacht,
+	aber irgendwie süß.  
+
+Ich wette, er würde Laura gefallen. 
+	Sie ist ganz verrückt nach Teddies.  
+
+... "Laura"??  
+
+Über wen rede ich denn ... ? <SEPARATORB>
+---------------
+Die Stofftiere sind aufgestellt.<SEPARATORB>
+---------------
+Hier ist eine Kerze. <SEPARATORB>
+---------------
+Ich kann gar nichts sehen. 
+	Wenn ich doch nur etwas
+	Licht hätte.  <SEPARATORB>
+---------------
+Eine brennende Kerze schafft
+	etwas Licht.  <SEPARATORB>
+---------------
+Da ist eine Holzkiste. 
+	Nichts Ungewöhnliches. <SEPARATORB>
+---------------
+Auf dem Boden sind Bücherstapel. 
+	Nichts Interessantes dabei. 
+
+Ich hab mich sowieso nie
+	besonders für Literatur und
+	Philosophie interessiert.  <SEPARATORB>
+---------------
+Es ist ein Haufen Schrott mit
+	Spinnweben. Sieht nicht so aus,
+	als wär da was Nützliches dabei. <SEPARATORB>
+---------------
+Es ist eine Vase und eine
+	Löwenstatue. Die kann ich
+	jetzt nicht gebrauchen. <SEPARATORB>
+---------------
+An der Wand hängen Gemälde. 
+	Hier gibt's nichts Ungewöhnliches. <SEPARATORB>
+---------------
+Hier komme ich nicht durch. 
+	Eine Wand versperrt den Weg. <SEPARATORB>
+---------------
+Gib es ... 
+---------------
+meinem Papa ...  
+---------------
+Ich habe die Kerze mit einem
+	<COLOR-GREEN>Streichholz<COLOR-WHITE> angezündet. <SEPARATORB>

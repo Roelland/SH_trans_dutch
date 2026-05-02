@@ -1,0 +1,72 @@
+﻿--------------- strings=28 language=german
+---------------
+Ja.
+---------------
+Nein.
+---------------
+Es ist zu dunkel,
+	um die Karte zu lesen.<SEPARATORB>
+---------------
+Ich habe keine Karte von
+	diesem Gebiet.<SEPARATORB>
+---------------
+Sie ist abgeschlossen.<SEPARATORB>
+---------------
+Jetzt ist sie offen.<SEPARATORB>
+---------------
+Das Schloss ist wohl kaputt.
+	Ich kann sie nicht öffnen.<SEPARATORB>
+---------------
+Ich kann die Tür nicht öffnen.<SEPARATORB>
+---------------
+Was ist das...?
+
+Wenn ich mir das ansehe, ist es als
+	würde jemand in meinem Schädel
+	herumtasten....
+
+Das gibt mir ein sonderbares Gefühl.<SEPARATORB>
+---------------
+Ich habe <COLOR-GREEN>Patronen für die Pistole<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ich habe <COLOR-GREEN>Schrotpatronen<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ich habe <COLOR-GREEN>Gewehrpatronen<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ich habe einen <COLOR-GREEN>Gesundheitsdrink<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ich habe einen <COLOR-GREEN>Erste-Hilfe-Kasten<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ich habe eine <COLOR-GREEN>Ampulle<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ich habe den Schalter gedrückt,
+	aber nichts passiert.<SEPARATORB>
+---------------
+<COLOR-RED>---<SEPARATORB>
+---------------
+DUALSHOCK®2 nicht angeschlossen
+---------------
+Analog Controller(DUALSHOCK®2) in Controller-Anschluss 1 einstecken
+---------------
+DVD/CD-Lade ist offen
+---------------
+DVD ist nicht eingelegt
+---------------
+DVD wird überprüft
+---------------
+Falsche DVD
+---------------
+Ich habe <COLOR-GREEN>Revolverpatronen<COLOR-WHITE>.<SEPARATORB>
+---------------
+Bitte den Controller wieder an den
+	Controller Port <VARIABLE-01>
+	anschließen und START drücken.
+---------------
+Ladevorgang läuft ... 
+---------------
+Drücken Sie START. 
+---------------
+Bei der von Ihnen benutzten CD
+	ist ein Problem aufgetreten.
+	Möglicherweise ist sie
+	verschmutzt oder beschädigt. 

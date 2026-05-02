@@ -1,0 +1,29 @@
+﻿--------------- strings=7 language=german
+---------------
+Is het kapot? Ik druk op de knoppen,
+	maar de lift reageert niet.<SEPARATORB>
+---------------
+Ik gebruikte de <COLOR-GREEN>sleutel van de ziekenhuislobby<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>sleutel van de ziekenhuislobby<COLOR-WHITE> gekregen.<SEPARATORB>
+---------------
+Ik heb ze op mijn kaart gekopieerd.<SEPARATORB>
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Hij die niet moedig genoeg is 
+	om vanuit de afgrond aangestaard te worden, is niet moedig
+	genoeg om in zichzelf te staren.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De waarheid kan alleen worden 
+	geleerd	door verder te gaan.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Volg de kaart.
+	Er is een brief en een moersleutel.<SEPARATORB>
+---------------
+Er is hier een oud boek over de
+	geschiedenis van Silent Hill.<SEPARATORB>
+---------------
+Boeken over geneeskunde, de stad
+	en de regio staan hier opgesteld.
+
+Ik heb niet de tijd om
+	hier te staan lezen.<SEPARATORB>

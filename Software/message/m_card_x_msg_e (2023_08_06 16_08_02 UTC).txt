@@ -1,0 +1,486 @@
+﻿--------------- strings=217 language=english
+---------------
+Save anywhere
+---------------
+Name undecided
+---------------
+<COLOR-WHITE>Forest
+---------------
+<COLOR-WHITE>Parking Lot
+---------------
+<COLOR-WHITE>Motorhome
+---------------
+<COLOR-WHITE>Apartments SW Staircase
+---------------
+<COLOR-WHITE>Apartments 2F Room
+---------------
+<COLOR-WHITE>West Apartments 1F Room
+---------------
+<COLOR-WHITE>West Apartments 2F Room
+---------------
+<COLOR-WHITE>Motel
+---------------
+<COLOR-WHITE>Hospital Office
+---------------
+<COLOR-WHITE>Hospital 3F Patient's Room
+---------------
+<COLOR-WHITE>Hospital Alternate 1F Hallway
+---------------
+<COLOR-WHITE>Hospital Alternate Staircase
+---------------
+<COLOR-WHITE>Hospital Alternate Lobby
+---------------
+<COLOR-WHITE>Historical Society Building
+---------------
+<COLOR-WHITE>Prison Cafeteria
+---------------
+<COLOR-WHITE>Prison Toilet
+---------------
+<COLOR-WHITE>Elevator
+---------------
+<COLOR-WHITE>Labyrinth Hallway
+---------------
+<COLOR-WHITE>Catacomb
+---------------
+<COLOR-WHITE>Shipping Dock
+---------------
+<COLOR-WHITE>Hotel Lobby
+---------------
+<COLOR-WHITE>Hotel Employee Elevator Room
+---------------
+<COLOR-WHITE>Hotel Alternate 3F Hallway
+---------------
+<COLOR-WHITE>Hotel Alternate 1F Hallway
+---------------
+Select save data.
+---------------
+Checking MEMORY CARD(PS2).
+---------------
+MEMORY CARD(PS2) not inserted.
+---------------
+MEMORY CARD(PS2) is not formatted.
+---------------
+Do you wish to format?
+---------------
+Not a MEMORY CARD(PS2)
+---------------
+Please exchange for MEMORY CARD(PS2)
+	with 94 KB or more of free space.
+---------------
+No file data.
+---------------
+File data corrupted.
+---------------
+<COLOR-BLUE>Save Possible
+---------------
+Save to new file.
+---------------
+Formatting.
+---------------
+Formatting error occurred.
+---------------
+<COLOR-BLUE>Now saving...
+---------------
+Save completed.
+---------------
+Save error occurred.
+---------------
+Now loading.
+---------------
+Loading completed.
+---------------
+Load error occurred.
+---------------
+Save data is corrupted.
+---------------
+Do you wish to overwrite?
+---------------
+Stop save attempt?
+---------------
+MEMORY CARD slot 1
+---------------
+MEMORY CARD slot 2
+---------------
+Number of Saves
+---------------
+Insufficient space on the
+	MEMORY CARD(PS2).
+
+To save your game progress, your
+	MEMORY CARD(PS2) must have
+	94 KB or more of free space.
+
+You cannot save during the game.
+	Do you wish to begin anyway?
+---------------
+MEMORY CARD(PS2) not inserted.
+
+To save your game progress, your
+	MEMORY CARD(PS2) must have
+	94 KB or more of free space.
+
+You may lose the ability to save during the game.
+	 Do you wish to begin anyway?
+---------------
+Please exchange for MEMORY CARD(PS2)
+	with 94 KB or more of free space.
+---------------
+<COLOR-RED>Not enough empty space.
+---------------
+Action
+---------------
+Riddle
+---------------
+Easy
+---------------
+Normal 
+---------------
+Hard
+---------------
+Data
+---------------
+Time
+---------------
+Save
+---------------
+Do not insert or remove MEMORY
+	CARD(PS2), reset or switch off
+	the power to the console.
+---------------
+SILENT HILL 2 File <VARIABLE-01>
+---------------
+Cannot create any more new files.
+---------------
+Is it really okay to delete this saved data?
+---------------
+<COLOR-BLUE>Deleting...
+---------------
+Delete completed.
+---------------
+Delete error occurred.
+---------------
+<VARIABLE-01> KB needed for additional save
+---------------
+<VARIABLE-01> KB needed for new game save
+---------------
+Free space: <VARIABLE-01> KB
+---------------
+Delete file with Backspace
+---------------
+Loading data from MEMORY CARD(PS2)
+	in MEMORY CARD slot 1
+---------------
+Loading data from MEMORY CARD(PS2)
+	in MEMORY CARD slot 2
+---------------
+Auto-load finished
+---------------
+？？？？？？？２　Ｆ<XOFFSET-04>ｉ<XOFFSET-08>ｌ<XOFFSET-06>ｅ<XOFFSET-02><VARIABLE-01>
+---------------
+Extra
+---------------
+Beginner
+---------------
+Game Result
+---------------
+<COLOR-WHITE>Maria: Mansion Living Room
+---------------
+<COLOR-WHITE>Maria: Mansion 1F Hallway
+---------------
+<COLOR-WHITE>Maria: West Apartments 1F
+---------------
+MU
+---------------
+MU 1A
+---------------
+MU 1B
+---------------
+MU 2A
+---------------
+MU 2B
+---------------
+MU 3A
+---------------
+MU 3B
+---------------
+MU 4A
+---------------
+MU 4B
+---------------
+Memory Unit
+---------------
+Memory Unit 1A
+---------------
+Memory Unit 1B
+---------------
+Memory Unit 2A
+---------------
+Memory Unit 2B
+---------------
+Memory Unit 3A
+---------------
+Memory Unit 3B
+---------------
+Memory Unit 4A
+---------------
+Memory Unit 4B
+---------------
+HD
+---------------
+Save Folder
+---------------
+During save,
+---------------
+During load,
+---------------
+was removed.
+---------------
+Press Return to continue.
+---------------
+Do not turn off power to the PC
+---------------
+Please do not remove memory units
+	or disconnect any controllers.
+---------------
+Press the START Button.
+---------------
+Please reconnect the controller
+	and press START to continue.
+---------------
+<VARIABLE-01> KB needed for additional save
+---------------
+<VARIABLE-01> KB needed for new game save
+---------------
+Memory Unit not inserted
+---------------
+Free space:<VARIABLE-01> Block
+---------------
+Checking Memory Unit
+---------------
+Checking Hard Disk
+---------------
+Please delete data from the Xbox
+	Dashboard.
+---------------
+Insufficient space on the
+	Memory Unit.
+
+To save your game data, at least 6
+	blocks on the Hard Disk or 13 blocks
+	on the Memory Unit are needed.
+
+You cannot save during the game.
+	Do you wish to begin anyway?
+---------------
+Insufficient space on the Hard Disk. 
+	Reserve <VARIABLE-01> blocks from the
+	Xbox Dashboard.<SEPARATORB>
+---------------
+To maximize your "Silent Hill 2:
+	Restless Dream" playing experience,
+	we recommend that you first install
+	the data onto your Hard Disk.
+---------------
+Install the data onto your
+	Hard Disk?
+---------------
+<VARIABLE-01> blocks needed
+---------------
+Approximately <VARIABLE-01> blocks needed
+---------------
+Select "Install" from the Title
+	Screen to install the data onto
+	your Hard Disk.
+---------------
+Select "Install " from the "Option"
+	menu to install the data onto your
+	Hard Disk.
+---------------
+Press the A Button to continue.
+---------------
+Begin install
+---------------
+Installing data.
+	Do not switch off Xbox.
+---------------
+Data installation completed.
+---------------
+Data installation failed.
+---------------
+Installing effects
+---------------
+Checking Hard Disk...
+---------------
+End install
+---------------
+<COLOR-RED>Save game is damaged.
+---------------
+Folder is damaged.
+---------------
+Memory unit is unusable.
+---------------
+Saving to Memory Unit <VARIABLE-01>.
+---------------
+Unable to save game.
+---------------
+<COLOR-BLUE>Loading saved game...
+---------------
+Unable to load saved game.
+---------------
+Delete failed.
+---------------
+Press START to continue.
+---------------
+The Xbox memory unit <VARIABLE-01>
+	was removed during use.
+---------------
+<VARIABLE-01> KB needed for additional save
+---------------
+<VARIABLE-01> KB needed for new game save
+---------------
+Free space: <VARIABLE-01> KB
+---------------
+Insufficient space on the Hard Disk. 
+	Reserve <VARIABLE-01> block from the
+	Xbox Dashboard.<SEPARATORB>
+---------------
+To save your game data, at least 6
+	blocks on the Hard Disk or 13 blocks
+	on the Memory Unit are needed.
+
+You cannot save during the game.
+	Do you wish to begin anyway?
+---------------
+Is it really okay to delete this saved game?
+---------------
+Unable to delete saved game.
+---------------
+No folder.
+---------------
+<COLOR-BLUE>Save Possible
+---------------
+SILENT HILL 2 Save Files
+---------------
+？？？？？？？２　？？？？<VARIABLE-01>
+---------------
+Cannot create any more new folder.
+---------------
+Stage Null
+---------------
+<COLOR-WHITE>TGS Trial
+---------------
+<COLOR-WHITE>Restroom/Motorhome/Bar
+---------------
+<COLOR-WHITE>Observation Deck
+---------------
+<COLOR-WHITE>Forest
+---------------
+<COLOR-WHITE>Town East
+---------------
+<COLOR-WHITE>Apartments 1F
+---------------
+<COLOR-WHITE>Apartments 2F
+---------------
+<COLOR-WHITE>Apartments 3F W
+---------------
+<COLOR-WHITE>Apartments 3F E
+---------------
+<COLOR-WHITE>West Apartments 1F
+---------------
+<COLOR-WHITE>West Apartments 2F
+---------------
+<COLOR-WHITE>Apartments Staircase
+---------------
+<COLOR-WHITE>Apartments, Outside
+---------------
+<COLOR-WHITE>Town West
+---------------
+<COLOR-WHITE>Bowling Alley
+---------------
+<COLOR-WHITE>Heaven's Night, Back Alley
+---------------
+<COLOR-WHITE>Heaven's Night
+---------------
+<COLOR-WHITE>Hospital 1F
+---------------
+<COLOR-WHITE>Hospital 2F
+---------------
+<COLOR-WHITE>Hospital 3F
+---------------
+<COLOR-WHITE>Hospital Staircase/Elevator
+---------------
+<COLOR-WHITE>Hospital Alternate 1F W
+---------------
+<COLOR-WHITE>Hospital Alternate 1F E
+---------------
+<COLOR-WHITE>Hospital Alternate 2F
+---------------
+<COLOR-WHITE>Hospital Alternate 3F
+---------------
+<COLOR-WHITE>Hospital Alt. Stairs/Basement
+---------------
+<COLOR-WHITE>Hospital Alternate Corridor
+---------------
+<COLOR-WHITE>Historical Society Building
+---------------
+<COLOR-WHITE>Strange Area 1
+---------------
+<COLOR-WHITE>Strange Area 2
+---------------
+<COLOR-WHITE>Prison North
+---------------
+<COLOR-WHITE>Prison South
+---------------
+<COLOR-WHITE>Prison Underground
+---------------
+<COLOR-WHITE>Labyrinth West
+---------------
+<COLOR-WHITE>Labyrinth East
+---------------
+<COLOR-WHITE>Labyrinth North
+---------------
+<COLOR-WHITE>Eddie Boss
+---------------
+<COLOR-WHITE>Lake
+---------------
+<COLOR-WHITE>Hotel Basement
+---------------
+<COLOR-WHITE>Hotel 1F
+---------------
+<COLOR-WHITE>Hotel 2F
+---------------
+<COLOR-WHITE>Hotel 3F
+---------------
+<COLOR-WHITE>Hotel Alternate Basement
+---------------
+<COLOR-WHITE>Hotel Alternate 1F
+---------------
+<COLOR-WHITE>Hotel Alternate 2F
+---------------
+<COLOR-WHITE>Hotel Alternate 3F
+---------------
+<COLOR-WHITE>Hotel Alternate Staircase
+---------------
+<COLOR-WHITE>Ending - Leave
+---------------
+<COLOR-WHITE>Ending - Maria
+---------------
+<COLOR-WHITE>Ending - In Water
+---------------
+<COLOR-WHITE>Ending - Rebirth
+---------------
+<COLOR-WHITE>Ending - Dog
+---------------
+<COLOR-WHITE>Maria: Heaven's Night
+---------------
+<COLOR-WHITE>Maria: Town
+---------------
+<COLOR-WHITE>Maria: Mansion 1F
+---------------
+<COLOR-WHITE>Maria: Mansion 2F
+---------------
+<COLOR-WHITE>Maria: Mansion Basement
+---------------
+<COLOR-WHITE>Maria: West Apartments
+---------------
+Quick Save

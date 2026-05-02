@@ -1,0 +1,82 @@
+﻿--------------- strings=30 language=german
+---------------
+Das ist die Straße, auf der ich
+	hergekommen bin.
+	Es ist zwecklos zurückzugehen.<SEPARATORB>
+---------------
+Mit dem Auto komm' ich hier
+	nicht weiter. Ich werd' wohl
+	laufen müssen...<SEPARATORB>
+---------------
+Im Auto ist eine Karte. Wäre 'ne
+	gute Idee, sie mitzunehmen.<SEPARATORB>
+---------------
+Sonst gibt's nichts, was sich
+	lohnen würde, mitzunehmen.<SEPARATORB>
+---------------
+Es liegt nichts auf dem Beifahrersitz.<SEPARATORB>
+---------------
+Es liegt nichts auf dem Beifahrersitz.
+
+Die Karte liegt auf dem Fahrersitz.<SEPARATORB>
+---------------
+Mary...
+	Bist du wirklich in dieser Stadt?
+---------------
+In meinen rastlosen Träumen 
+	sehe ich diese Stadt.
+---------------
+Silent Hill.
+---------------
+Du hattest versprochen, noch
+	einmal mit mir dorthin zu gehen.
+---------------
+Aber du hast es nie getan.
+---------------
+Nun, ich bin jetzt alleine hier...
+---------------
+An unserem "speziellen Ort"...
+---------------
+Ich warte auf dich...
+---------------
+Ich bekam einen Brief.
+---------------
+Der Name auf dem Umschlag
+	lautete "Mary".
+---------------
+Der Name meiner Frau...
+---------------
+Das ist lächerlich. 
+	Das kann unmöglich wahr sein...
+---------------
+Das sage ich mir immer wieder...
+---------------
+Eine Tote kann keinen Brief
+	schreiben.
+---------------
+Mary starb vor drei Jahren an
+	dieser verdammten Krankheit.
+---------------
+Warum suche ich dann also nach ihr?
+---------------
+Unser "spezieller Ort"...
+	Was meint sie nur damit?
+---------------
+Diese ganze Stadt war unser
+	spezieller Ort.
+---------------
+Ob sie den Park am See meint?
+---------------
+Wir waren den ganzen Tag dort,
+	nur wir beide, und haben aufs
+	Wasser gestarrt.
+---------------
+Könnte Mary wirklich dort sein?
+---------------
+Lebt sie wirklich... und wartet
+	auf mich?
+---------------
+Ich habe eine <COLOR-GREEN>Karte von Silent Hill<COLOR-WHITE>.<SEPARATORB>
+---------------
+Du solltest etwas gegen diesen
+	Husten tun...

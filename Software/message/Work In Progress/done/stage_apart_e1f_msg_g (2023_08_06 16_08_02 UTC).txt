@@ -1,0 +1,129 @@
+﻿--------------- strings=38 language=german
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Willkommen in Silent Hill!
+
+<CENTER-PARAGRAPH><COLOR-BLUE> Silent Hill, ein an einem See
+	gelegener ruhiger kleiner
+	Erholungsort. Wir freuen uns
+	auf Ihren Besuch. Machen Sie
+	mal Pause von Ihrem hektischen
+	Alltag und genießen Sie einen
+	entspannenden Urlaub bei uns.
+
+<CENTER-PARAGRAPH><COLOR-BLUE> Straße an Straße mit malerischen
+	alten Häusern, eingebettet in eine
+	großartige Gebirgslandschaft.
+	 Und ein See, der im Verlauf des
+	Tages verschiedene Seiten seiner
+	Schönheit offenbart, vom
+	Sonnenaufgang über den Nachmittag
+	bis zum Sonnenuntergang.
+
+<CENTER-PARAGRAPH><COLOR-BLUE> Silent Hill wird Sie berühren und
+	mit einem Gefühl tiefen Friedens
+	erfüllen. Ich hoffe, Sie haben einen
+	angenehmen Aufenthalt, der für
+	immer in Ihren Erinnerungen
+	bleiben wird.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Redakteur: Roger Widmark<SEPARATORB>
+---------------
+Hier liegt eine Touristenbroschüre
+	über die Stadt.<SEPARATORB>
+---------------
+Ich war's nicht! 
+	Ich hab' das nicht getan!
+---------------
+Hast was nicht getan?
+---------------
+Ich hab' gar nichts getan. 
+	Ich, ich schwör's!
+---------------
+E-er war so, als ich hierher 
+	gekommen bin...
+---------------
+Ich, äh, ich heiße James.
+	James Sunderland.
+---------------
+Ähmmm ... Eddie.
+---------------
+Eddie, wer ist der Tote in der
+	Küche?
+---------------
+Ich hab's nicht getan. Ich schwör's,
+	ich hab' niemanden umgebracht.
+---------------
+Du bist nicht mit diesem roten
+	Pyramidending befreundet, oder?
+---------------
+Rotes Pyramidending? Ich hab'
+	keine Ahnung von was du redest.
+---------------
+Ehrlich.
+---------------
+Aber ich hab' ein paar furchtbare
+	Monster gesehen.
+---------------
+Die haben mir einen höllischen
+	Schreck eingejagt, also bin ich
+	hier rein gerannt...
+---------------
+Nun, ich schätze hier ist es auch
+	nicht besonders sicher.
+---------------
+Was ist hier überhaupt passiert?
+---------------
+Hm? Ich, ich sag' doch:
+	keine Ahnung.
+---------------
+Ich leb' ja nicht mal in dieser Stadt. 
+	Ich bin einfach ... einfach
+---------------
+Ah, du auch. Irgendwas hat dich
+	einfach hierher gebracht, stimmt's?
+---------------
+Ähmm... ja. So könnte man sagen...
+---------------
+Na ja, was es auch immer ist...
+---------------
+Ich glaube, du verschwindest hier
+	besser bald.
+---------------
+Ja, hast recht. Was ist mit dir?
+---------------
+Ich gehe, sobald ich hier alles
+	erledigt hab'.
+---------------
+Eddie .... sei vorsichtig.
+---------------
+James, ich...
+---------------
+Ich... äh... sei du auch vorsichtig.
+---------------
+Eddie, bist du okay?
+---------------
+Ja, ich glaub' schon...
+---------------
+Bist du noch hier?
+---------------
+Ja, mir is' irgendwie schlecht...
+	Ich bin gleich wieder in Ordnung.
+---------------
+Du solltest aus dieser Stadt
+	verschwinden, wenn du kannst...
+---------------
+Ja, ich weiß, aber...
+---------------
+Was zum...?
+	Wer hätte so was tun können...<SEPARATORB>
+---------------
+Die Wand ist bedeckt mit
+	Fußballpostern und sinnlosen
+	Graffiti.
+
+Die sind mir beide völlig egal.<SEPARATORB>
+---------------
+Er ist leer.<SEPARATORB>
+---------------
+Hier ist ein Gemälde zu sehen.
+	Es gibt nichts wirklich Interessantes.<SEPARATORB>

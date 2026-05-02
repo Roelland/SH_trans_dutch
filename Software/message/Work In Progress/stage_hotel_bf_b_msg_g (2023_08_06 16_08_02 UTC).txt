@@ -1,0 +1,14 @@
+﻿--------------- strings=5 language=german
+---------------
+Es ist eine Wand.
+	Hier komm' ich nicht durch.<SEPARATORB>
+---------------
+Eine Jukebox. Dafür hab ich
+	jetzt keine Verwendung.<SEPARATORB>
+---------------
+Der Kühlschrank lässt sich
+	nicht öffnen.<SEPARATORB>
+---------------
+Der Schrank lässt sich nicht öffnen.<SEPARATORB>
+---------------
+Hier gibt's nichts Nützliches.<SEPARATORB>

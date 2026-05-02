@@ -1,0 +1,29 @@
+﻿--------------- strings=10 language=english
+---------------
+Mary...
+	Could you really be in this town?
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>If you really want to see Mary, 
+	you should just die.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>But you might be heading to
+	a different place than Mary, James.<SEPARATORB>
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>There was a HOLE here.
+	It's gone now.<SEPARATORB>
+---------------
+I got a <COLOR-GREEN>hyper spray<COLOR-WHITE>.<SEPARATORB>
+---------------
+There's a map here.<SEPARATORB>
+---------------
+There's a memo lying on the sofa.
+
+<COLOR-BLUE>I'll wait at "BAR Neely's"<SEPARATORB>
+---------------
+There's a map here.<SEPARATORB>
+---------------
+What's that symbol at the end of Martin Street?<SEPARATORB>
+---------------
+I copied it onto my own map.<SEPARATORB>
+---------------
+I got a <COLOR-GREEN>blue gem<COLOR-WHITE>.<SEPARATORB>

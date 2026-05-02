@@ -1,0 +1,213 @@
+﻿--------------- strings=42 language=german
+---------------
+Wat was dat!?
+	Het geluid komt ten noorden van hier...<SEPARATORB>
+---------------
+Hij is dood.
+	Wie kan dit gedaan hebben!?<SEPARATORB>
+---------------
+Het is te donker om het zeker te weten, maar ik
+	denk dat er iets is aan de
+	andere kant van het gat zit.
+
+Wil je het onderzoeken?<SELECT-YES-OR-NO>
+---------------
+Er is niets meer in het gat.<SEPARATORB>
+---------------
+Dit briefje? Het moet zijn van
+	de persoon die hier woonde.<SEPARATORB>
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Drie wijzers staan van
+	drie verschillende hoogtes.
+	De dikke, de lange en de dunne.
+	Van langzaam naar snel
+	bewegen ze naar rechts.
+	Scott rust niet op drie,
+	maar op vijftien.<SEPARATORB>
+---------------
+Er staat iets geschreven 
+	op de klok.
+
+<COLOR-BLUE>De littekens uit het verleden zullen
+	de spijker verwijderen die de Tijd stopt<SEPARATORB>
+---------------
+Wat is dit...?<SEPARATORB>
+---------------
+<CENTER-PER-LINE><COLOR-BLUE>Ulysses
+	Mildred
+	Scott<SEPARATORB>
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Drie verschillende maten,
+	de tijd is op de vlucht.
+	Drie jonge mannen cirkelen
+	rondom de zon.
+	Ulysses is klein en
+	heel, heel langzaam,
+	Scott kan niet stoppen,
+	hij is altijd onderweg. <SEPARATORB>
+---------------
+De klok is gestopt om <VARIABLE-01>:<VARIABLE-02>
+	en 15 seconden.<SEPARATORB>
+---------------
+De klok is gestopt om <VARIABLE-01>:<VARIABLE-02>
+	en 15 seconden.
+
+De afdekplaat is gesloten.
+	Het is op slot.
+
+Ik kan de wijzers van de
+	klok zo niet aanraken.<SEPARATORB>
+---------------
+Er zijn krassen op de vloer
+	en muren. Het lijkt erop dat hier
+	iets zwaars is gesleept.<SEPARATORB>
+---------------
+Wil je de klok duwen?<SELECT-YES-OR-NO>
+---------------
+Hoe hard ik ook duw,
+	het beweegt niet.
+	Het is alsof het aan de grond vastzit.<SEPARATORB>
+---------------
+Dit is een vuilnis stortkoker.
+
+Er zit een soort vreemd
+	afval vast in het gat<SEPARATORB>
+---------------
+Misschien als ik iets zwaars
+	van boven laat vallen...<SEPARATORB>
+---------------
+Het lijkt erop dat het afval dat vastzat
+	in de vuilnis stortkoker is gevallen.<SEPARATORB>
+---------------
+AuEr liggen armen en benen verspreid
+	over de bank.
+
+Gelukkig komen ze van
+	een etalagepop...<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>kloksleutel<COLOR-WHITE> gekregen.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>zaklamp<COLOR-WHITE> gekregen.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>sleutel voor kamer 202<COLOR-WHITE> gekregen.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>kloksleutel<COLOR-WHITE> gebruikt.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>sleutel voor kamer 202<COLOR-WHITE> gebruikt.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>sleutel voor de brandtrap<COLOR-WHITE> gebruikt.<SEPARATORB>
+---------------
+Oh mijn God...
+	Wie zou...!?<SEPARATORB>
+---------------
+Er zit een notitie vast aan een
+	uitgeknipt tijdschriftartikel.
+
+Er staat een titel op de voorkant
+	geschreven.
+
+<COLOR-BLUE>"Op zoek naar een andere
+	conclusie"<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>"De Weg Naar Morgen"
+
+<CENTER-PARAGRAPH><COLOR-BLUE> De eerste stap naar een gezond
+	leven is ziekte vermijden. Dat
+	klinkt misschien vanzelfsprekend, maar het is
+	ook erg belangrijk.
+	  In plaats van jezelf te genezen
+	nadat je ziek bent geworden, 
+	is het beter om niet ziek te worden
+	in de eerste plaats.
+
+<CENTER-PARAGRAPH><COLOR-BLUE> Ook moet je een
+	positieve, optimistische kijk op
+	het leven hebben. Het heeft geen zin om je zorgen te maken over
+	dingen die in het
+	verleden zijn gebeurd.
+
+<CENTER-PARAGRAPH><COLOR-BLUE> Je moet af en toe naar buiten
+	en spelen in de frisse lucht, in plaats van alleen maar
+	binnen zitten en moeilijke boeken lezen.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>"Hoe een Gelukkig Paar te zijn"
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  Hou je echt van haar?
+	In ziekte en gezondheid?
+	  Als je echt van haar houdt, dan moet je
+	handelen. Alles hangt af van hoe
+	sterk je voor haar vecht.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  Geef nooit op. Probeer altijd nog
+	een keer. Hoewel er misschien
+	moeilijke tijden zijn, wend je nooit tot
+	een andere vrouw.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  En als het erop aankomt, moet je
+	bereid zijn haar te beschermen met je
+	eigen leven. Per slot van rekening betekent echte liefde een bereidheid om op te offeren.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  Wees trouw aan je hart en, met
+	geluk, zal alles op het
+	einde goed komen.<SEPARATORB>
+---------------
+CENTER-PARAGRAPH><COLOR-BLUE>"De Gekozen Dood"
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  Wanneer het leven gevuld is met niets
+	dan wanhoop, kiezen sommige mensen
+	ervoor om er een einde aan te maken.
+	  Ook ik heb ooit dat pad voor
+	mezelf gekozen. Op dat moment voelde
+	ik dat ik geen andere keuzes had.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  Nadat ik mijn beslissing had gemaakt,
+	werd het het enige dat me aan deze
+	wereld bond.
+	  Soms huilde ik in mezelf
+	terwijl ik aan het verleden dacht, maar
+	meestal was ik gewoon aan het plannen
+	over en over opnieuw hoe en wanneer ik
+	mezelf ging doden.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  Ik deed domme, gevaarlijke dingen.
+	Ik dacht dat het niet uitmaakte aangezien ik
+	toch ging sterven, dus ik zocht het onheil
+	op.
+	  Ik stopte met praten met mensen en
+	het deerde me niet eens wanneer
+	vriendschappen verwaterden.<SEPARATORB>
+---------------
+Hier is niets te doen.<SEPARATORB>
+---------------
+Er is niets dat nuttig lijkt.<SEPARATORB>
+---------------
+Er ligt een krant op de grond.
+	Maar er staat niets interessants
+	in geschreven.<SEPARATORB>
+---------------
+Een grote klok.
+	Het is te donker om het goed te zien.<SEPARATORB>
+---------------
+Er is hier een krant.
+	Het lijkt erg oud te zijn.<SEPARATORB>
+---------------
+Een televisie.
+	Er is niets ongewoons aan.<SEPARATORB>
+---------------
+Een etalagepop.
+	Maar die kleding...<SEPARATORB>
+---------------
+Een naaimachine.
+	Er is niets speciaals aan.<SEPARATORB>
+---------------
+Er is niets dat
+	nuttig lijkt te zijn.<SEPARATORB>
+---------------
+Er liggen dode vlinders op het
+	bed en de grond. Er is hier niets
+	anders interessants.<SEPARATORB>
+---------------
+Er is niets binnen in de kooi.<SEPARATORB>
+---------------
+Een normale wasmachine.
+	Er is niets interessants.<SEPARATORB>

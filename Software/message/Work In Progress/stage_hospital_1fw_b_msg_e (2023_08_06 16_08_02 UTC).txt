@@ -1,0 +1,57 @@
+﻿--------------- strings=26 language=english
+---------------
+Wait! Wait!
+	There's something I gotta get!
+---------------
+Later, okay?
+---------------
+But it's really important!
+---------------
+What is it?
+---------------
+A letter from Mary.
+---------------
+Huh?
+---------------
+I wanna go get it. Is that okay?
+---------------
+Yes, yes!
+---------------
+C'mon, hurry up!
+---------------
+Is it in there?
+---------------
+Yeah. In the back.
+---------------
+What're you doing, Laura?
+---------------
+It's further back. In the desk.
+---------------
+Laura! What are you doing!?
+---------------
+Ha-ha! I tricked you!
+---------------
+Open the door, Laura.
+---------------
+Why should I? 
+	I'm a liar, right?
+---------------
+Want me to open it? 
+	Huh? Huh? Do ya?
+---------------
+What's the magic word?
+---------------
+Laura!
+---------------
+Okay. I guess I won't open it...
+---------------
+I think I'll just leave you
+	like this.
+---------------
+You snotty little brat! Open up!
+---------------
+Why you, you...
+---------------
+Laura?
+---------------
+You fart-face!

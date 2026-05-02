@@ -1,0 +1,74 @@
+﻿--------------- strings=22 language=german
+---------------
+Ich drücke auf den Knopf, 
+	aber es tut sich nichts.<SEPARATORB>
+---------------
+Hier gibt es verschiedene
+	Lebensmittel in Dosen.<SEPARATORB>
+---------------
+Hier ist eine Dose ohne Etikett.<SEPARATORB>
+---------------
+In der Dose waren Glühbirnen.<SEPARATORB>
+---------------
+Eine Glühbirnendose.
+	Brauche ich nicht mehr.<SEPARATORB>
+---------------
+Auf der Theke ist eine Lampe.
+
+Aber die Glühbirne fehlt, also
+	kann ich sie nicht einschalten.<SEPARATORB>
+---------------
+Ich hab' versucht, den <COLOR-GREEN>Schlüssel
+	zur Bar<COLOR-WHITE> zu verwenden, aber es ist
+	so dunkel, dass ich das Schlüsselloch
+	nicht finden kann.<SEPARATORB>
+---------------
+Ich habe eine <COLOR-GREEN>Dose mit Verdünner<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ich habe den <COLOR-GREEN>Schlüssel zur Bar<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ich habe eine <COLOR-GREEN>Glühbirne<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ich habe den <COLOR-GREEN>Verdünner<COLOR-WHITE> benutzt.<SEPARATORB>
+---------------
+Ich habe den <COLOR-GREEN>Schlüssel zur Bar<COLOR-WHITE>
+	benutzt.<SEPARATORB>
+---------------
+Ich habe die <COLOR-GREEN>Glühbirne<COLOR-WHITE>
+	eingeschraubt.<SEPARATORB>
+---------------
+Die Kühlschranktür ist wohl kaputt.
+	Ich kann sie nicht öffnen.<SEPARATORB>
+---------------
+Das Schloss ist kaputt und ich
+	kann sie nicht öffnen.<SEPARATORB>
+---------------
+Ein Schaukasten mit Ködern.
+
+Das Fischen im See scheint bei
+	den Touristen sehr beliebt zu sein.
+
+Ich bin darin nicht gut, deshalb hab'
+	ich's nie versucht, als ich hier war...<SEPARATORB>
+---------------
+Da ist eine Jukebox. Sie spielt nicht,
+	also muss sie kaputt sein.<SEPARATORB>
+---------------
+Die Theke
+
+Mary und ich hatten ein paar
+	deliziöse Drinks an dieser Bar.
+
+Manchmal scheint alles so lange
+	her zu sein und manchmal ist es,
+	als wäre es gestern gewesen.<SEPARATORB>
+---------------
+Da sind leere Weinflaschen.<SEPARATORB>
+---------------
+Da ist eine Vase. Die ist für mich
+	jetzt nicht von Nutzen.<SEPARATORB>
+---------------
+Hier hängt ein Gemälde.
+	Es ist nichts Ungewöhnliches daran.<SEPARATORB>
+---------------
+<COLOR-BLUE>Tränen der Venus<SEPARATORB>

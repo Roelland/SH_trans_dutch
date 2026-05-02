@@ -1,0 +1,96 @@
+﻿--------------- strings=39 language=german
+---------------
+Ik druk op de knoppen maar de
+	lift komt niet.<SEPARATORB>
+---------------
+Waar zou dit voor gebruikt worden?
+	Ik wil er niet eens 
+	aan denken.	<SEPARATORB>
+---------------
+Ik kan hier niet door vanwege
+	de draad die over het 
+	pad gespannen is.<SEPARATORB>
+---------------
+Je leeft!
+---------------
+Maria! Ik dacht dat 
+	dat ding je vermoord had!
+---------------
+Ben je erg gewond?
+---------------
+Helemaal niet, gekkie.
+---------------
+...Maria?
+---------------
+Dat ding... heeft je gestoken! 
+	Er was overal bloed!
+---------------
+Mij gestoken? 
+	Wat bedoel je?
+---------------
+Het achtervolgde ons tot aan de lift!
+	En toen...
+---------------
+James, waar heb je het over?
+---------------
+Net daarvoor! 
+	Weet je het niet meer?
+---------------
+James, lieverd...
+	Is er iets met je gebeurd? 
+---------------
+Nadat we gescheiden werden in die
+	lange gang?
+---------------
+Verwar je me met
+	iemand anders?
+---------------
+Je was altijd zo vergeetachtig...
+---------------
+Weet je nog die keer in het hotel?
+---------------
+Maria....?
+---------------
+Je zei dat je alles had 
+	ingepakt.
+---------------
+Maar je vergat die videoband
+	die we gemaakt hebben.
+---------------
+Ik vraag me af of die er nog is...
+---------------
+Hoe weet je dat!?
+---------------
+Ben jij niet Maria?
+---------------
+Ik ben niet jouw Maria...
+---------------
+Dus jij bent Maria?
+---------------
+Dat ben ik... als je wilt.
+---------------
+Alles wat ik van je 
+	wil is een antwoord!
+---------------
+Het maakt niet uit wie ik ben.
+---------------
+Ik ben hier voor jou, James.
+---------------
+Zie je? Ik ben echt. 
+---------------
+Wil je me niet aanraken?
+---------------
+Ik... weet het niet...
+---------------
+Kom me maar halen.
+---------------
+Door deze tralies kan ik 
+	niets doen.
+---------------
+Oké, blijf daar.
+---------------
+Ik kom er zo aan.
+---------------
+Ik heb een <COLOR-GREEN>kabelknipper<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>groot mes<COLOR-WHITE>.<SEPARATORB>

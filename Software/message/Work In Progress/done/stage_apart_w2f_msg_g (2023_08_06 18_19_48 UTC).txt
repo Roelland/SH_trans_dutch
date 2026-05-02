@@ -1,0 +1,61 @@
+﻿--------------- strings=16 language=german
+---------------
+Er zit een briefje op de deur geplakt.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Lieve Tim,
+	Ik moet een boodschap doen, dus
+	ik ga even weg.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb de huissleutel bij Oom
+	David achtergelaten. (Je weet waar hij woont,
+	toch? De sleutel ligt in de kamer
+	bij de trap op de eerste verdieping.)
+	Ik ben zo snel mogelijk terug, dus
+	pas alsjeblieft op het huis terwijl ik
+	weg ben.<SEPARATORB>
+---------------
+Het lijkt erop dat er iets
+	vastzit in het toilet.
+
+Haal je het eruit?<SELECT-YES-OR-NO>
+---------------
+Het lijkt op een portemonnee.
+	Er zit een of ander briefje in.
+
+<CENTER-PARAGRAPH><VARIABLE-01> >><VARIABLE-02> <<<VARIABLE-03> >><VARIABLE-04><SEPARATORB>
+---------------
+Er zit een soort memo in de portemonnee.
+
+<CENTER-PARAGRAPH><COLOR-BLUE><VARIABLE-01> >> <VARIABLE-02> << <VARIABLE-03> >> <VARIABLE-04><SEPARATORB>
+---------------
+Er is verder niets interessants.
+
+Er is geen reden om verder te zoeken.<SEPARATORB>
+---------------
+Het is een kleine kluis.
+	Het zit goed dicht.<SEPARATORB>
+---------------
+Er ziet niets in de kluis.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>sleutel van de appartementstrap<COLOR-WHITE> gekregen.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>sleutel van het Lyne huis<COLOR-WHITE> gebruikt.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>sleutel van de appartementtrap<COLOR-WHITE> gebruikt.<SEPARATORB>
+---------------
+Er ligt een krantenpagina
+	op de grond.
+	Het lijkt van een tijd geleden te zijn.
+
+Er staat niets bijzonders
+	in geschreven.<SEPARATORB>
+---------------
+Er staat een oud,
+	versleten bed.<SEPARATORB>
+---------------
+Er lijkt niets nuttigs te zijn.<SEPARATORB>
+---------------
+Er lijkt niets nuttigs te zijn.<SEPARATORB>
+---------------
+Er hangt hier een schilderij.
+	Er is niets bijzonders aan.<SEPARATORB>

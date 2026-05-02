@@ -1,0 +1,218 @@
+﻿--------------- strings=75 language=english
+---------------
+There are lots of different things
+	stuffed into the shelf.
+
+But there's nothing that looks
+	useful.<SEPARATORB>
+---------------
+There's a shelf here.
+
+It doesn't look like there's anything on it.<SEPARATORB>
+---------------
+There's a shelf here.
+
+There are red handprints
+	on the shelf.
+
+Move the shelf?<SELECT-YES-OR-NO>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>I took the direckters's key - the
+	one to the mooseum. I hid it
+	behind the preying woman when
+	I went out for the day trip. I
+	picked it up but I did not steal
+	it. I'm not a krimminal.<SEPARATORB>
+---------------
+There's a note on the ground.
+	The handwriting is hard to read.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>I took the direckters's key - the
+	one to the mooseum. I hid it
+	behind the preying woman when
+	I went out for the day trip. I
+	picked it up but I did not steal
+	it. I'm not a krimminal.<SEPARATORB>
+---------------
+I got the <COLOR-GREEN>copper ring<COLOR-WHITE>.<SEPARATORB>
+---------------
+I used the <COLOR-GREEN>basement storeroom key<COLOR-WHITE>.<SEPARATORB>
+---------------
+James!
+---------------
+Mary!
+---------------
+Oh, Maria, it's you.
+	I thought you were...
+---------------
+Sorry...
+---------------
+Anyway, I'm glad you're alive.
+---------------
+"Anyway"!?
+---------------
+What do you mean, "anyway"!?
+---------------
+You don't sound very happy
+	to see me.
+---------------
+I was almost killed back there!
+---------------
+Why didn't you try to save me?
+---------------
+All you care about is that dead
+	wife of yours!
+---------------
+I've never been so scared in my
+	whole life!
+---------------
+You couldn't care less about me,
+	could you?
+---------------
+No, I just...
+---------------
+Then stay with me!
+---------------
+Don't ever leave me alone!
+---------------
+You're supposed to take care
+	of me!
+---------------
+So, what about Laura?
+	Did you find her?
+---------------
+Yeah, but she ran away.
+---------------
+We've got to find her!
+---------------
+You really seem to care about her. 
+	Do you know her?
+---------------
+I never met her before.
+---------------
+I just feel sorry for her. 
+	She's all alone...
+---------------
+And for some reason...
+---------------
+I feel like it's up to me to
+	protect her.
+---------------
+Hi there, everybody! Thanks for
+	tuning in!
+---------------
+Welcome to another exciting
+	edition of "Trick or Treat"!
+---------------
+Here, you either answer the
+	questions correctly and win
+	a great prize,
+---------------
+or fail to answer correctly and
+	receive the punishment.
+---------------
+It all depends on you.
+---------------
+And our lucky—or should I say
+	unlucky—challenger today is
+	James!
+---------------
+James Sunderland!
+---------------
+Are you ready to play
+	"Trick or Treat"?
+---------------
+Okay, here's your first question.
+---------------
+Merry-go-round, 
+	haunted house,
+---------------
+roller coaster, ferris wheel,
+	and tea cups.
+---------------
+Silent Hill is home to a thrilling
+	amusement park
+---------------
+that both children and adults love.
+---------------
+The question is:
+	What is the name of this
+	amusement park? 
+---------------
+One: Fantasy Land
+---------------
+Two: Silent Hill Amusement Park
+---------------
+Three: Lakeside Amusement Park
+---------------
+Okay, quickly on to question
+	number two.
+---------------
+Silent Hill witnessed a gruesome
+	murder a few years back.
+---------------
+A brother and sister were playing
+	in the road when they were
+	attacked and chopped into pieces
+	with an axe!!
+---------------
+Torn flesh, smashed bones, 
+	splattered blood, and finally...
+	Shed your tears...
+---------------
+What a terrible tragedy.
+---------------
+What a gruesome end to such
+	innocent lives... Now the question:
+---------------
+What was the name of the murderer 
+	who committed this vile act?
+---------------
+One: Walter Sullivan
+---------------
+Two: Scott Fairbanks
+---------------
+Three: Eric Gein
+---------------
+Now for our third and final
+	question.
+---------------
+South of the lake is a deserted, old
+	neighborhood called South Vale.
+---------------
+From there to Paleville, the
+	central resort area northwest
+	of the lake, 
+---------------
+there's only one road you can
+	take.
+---------------
+Just one road, no more.
+---------------
+The third and final question is:
+	What is the name of that road?
+---------------
+One: Bachman Road
+---------------
+Two: Rendell Street
+---------------
+Three: Nathan Avenue
+---------------
+Well, that's the last of our
+	questions.
+---------------
+Have you got it all figured out?
+---------------
+When you know the answers, head
+	to the storeroom on the third floor
+	to collect your prizes!
+---------------
+But be careful.
+	If you're wrong...
+---------------
+Well then everybody, thanks for
+	tuning in. See you again sometime. 
+---------------
+Bye-bye!
+---------------
+What was that?

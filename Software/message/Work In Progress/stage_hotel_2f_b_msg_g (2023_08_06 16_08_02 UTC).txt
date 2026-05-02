@@ -1,0 +1,86 @@
+﻿--------------- strings=16 language=german
+---------------
+Ich kann überhaupt nichts mehr
+	hören.<SEPARATORB>
+---------------
+Der Titel lautet
+	"Blutrote Zeremonie"
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Sprich.
+	Ich bin der Blutrote.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Die Lügen und Nebel sind
+	nicht sie sondern ich.
+	Ihr alle wisst, dass ich der Eine bin.
+	Ja, und der Eine ist ich.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Gläubige höret mich!
+	Zwanzig mal zwanzig Mann
+	und siebentausend Tiere.
+	Beachtet meine Worte und
+	sprechet sie zu allen, auf
+	dass sie ewiglich befolgt
+	werden sollen, selbst unter
+	dem Licht der stolzen und
+	gnadenlosen Sonne.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Bittere Rache werde ich auf
+	dich herniederbringen und
+	meinen ewigen Zorn sollst
+	du erleiden.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Der verwelkenden Blume Schönheit
+	und des sterbenden Mannes letztes
+	Zucken, dies sind meine Segnungen.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Auf ewig sollst du mich und alles
+	was ich bin anrufen an dem Ort,
+	der stille ist.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Oh, stolzer Duft des Lebens,
+	der zum Herzen fliegt. Oh,
+	Kelch, der gefüllt ist mit dem
+	weißesten der Weine, es ist
+	in dir, dass alles beginnt.<SEPARATORB>
+---------------
+Ich habe das <COLOR-GREEN>Buch "Blutrote
+	Zeremonie"<COLOR-WHITE>. <SEPARATORB>
+---------------
+Mary wird sterben ... ?
+	Sie ... sie machen wohl Witze...
+---------------
+Es tut mir wirklich sehr leid.
+---------------
+Aber sie sind ein Arzt. Sie sind
+	doch dazu da, um Leute zu heilen!
+---------------
+Wie können sie sie einfach
+	sterben lassen!
+---------------
+Bitte beruhigen sie sich.
+---------------
+Als ihr Arzt verspreche ich ihnen,
+	dass ich alles in meiner Macht
+	stehende tun werde.
+---------------
+Aber... es gibt immer noch keine
+	wirksame Behandlung für ihren
+	Zustand.
+---------------
+Wieviel Zeit bleibt ihr noch?
+---------------
+Ich fürchte, dass kann ich nicht
+	mit Sicherheit sagen.
+---------------
+3 Jahre höchstens....
+	vielleicht 6 Monate...
+---------------
+Ich kann unmöglich etwas mit
+	Bestimmtheit sagen.
+---------------
+Da ist ein Buch. Es sieht nicht so
+	aus, als könnte es von irgendeinem
+	Nutzen sein.<SEPARATORB>
+---------------
+Hier gibt es Touristenbroschüren.
+	Ich bin daran jetzt nicht interessiert.<SEPARATORB>

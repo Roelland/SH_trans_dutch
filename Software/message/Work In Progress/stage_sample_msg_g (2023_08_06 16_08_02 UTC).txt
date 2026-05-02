@@ -1,0 +1,90 @@
+﻿--------------- strings=30 language=german
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE> Die Polizei gab heute bekannt,
+	dass Walter Sullivan, der am 18.
+	dieses Monats für den brutalen
+	Mord an Billy Locane und seiner
+	Schwester Miriam verhaftet
+	worden war, am Morgen des 22.
+	in seiner Gefängniszelle
+	Selbstmord beging.
+
+<CENTER-PARAGRAPH><COLOR-BLUE> Laut Polizeibericht stach sich
+	Sullivan mit einem Suppenlöffel in
+	den Hals und durchtrennte dabei
+	die Halsschlagader.
+	 Als der Wärter ihn fand, war
+	Sullivan bereits an Blutverlust
+	gestorben. Der Löffel steckte
+	5 cm tief in seinem Hals.
+
+Die Tür lässt sich nicht öffnen.
+
+Es kommt mir vor, als würde
+	etwas von der anderen Seite
+	dagegen drücken.<SEPARATORB>
+---------------
+Holst du es raus?<SELECT-YES-OR-NO>
+---------------
+Ein Foto...<SEPARATORB>
+---------------
+Oh...
+---------------
+Au!!
+---------------
+Ha-ha!!
+---------------
+He, warte!
+---------------
+Verdammt!
+---------------
+Laura.
+---------------
+Häh?
+---------------
+Du weißt wie ich heiße?
+---------------
+Eddie hat's mir gesagt.
+---------------
+Diese große, fette Klatschbase.
+---------------
+Woher kennst du Mary?
+---------------
+Warum ist das so wichtig?
+---------------
+Kannst du's mir nicht einfach
+	erzählen?
+---------------
+Schreist du mich an, wenn ich's dir
+	nicht sage?
+---------------
+Nein...werd' ich nicht.
+---------------
+Ich war mit Mary befreundet...
+---------------
+Wir haben uns im Krankenhaus
+	kennengelernt.
+---------------
+Das war vergangenes Jahr ...
+---------------
+Du Lügnerin!!
+---------------
+Laura, ich...
+---------------
+Schön! Glaub' mir eben nicht!
+---------------
+Aber im vergangenen Jahr war
+	Mary schon ...
+---------------
+Entschuldigung, Laura.
+---------------
+Dies ist kein Ort für ein Kind.
+---------------
+Hier gibt es alle möglichen seltsame
+	Dinge...
+---------------
+Ich kann's nicht fassen, dass
+	du nicht mal einen Kratzer
+	abbekommen hast.
+---------------
+Warum sollte ich?

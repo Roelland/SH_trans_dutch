@@ -1,0 +1,55 @@
+﻿--------------- strings=17 language=german
+---------------
+Ja.
+---------------
+Nein.
+---------------
+Als ich aufwachte, war ich
+	ganz alleine. 
+---------------
+Alle sind weg ...
+	Ist es wegen der Monster? 
+---------------
+Was mach' ich jetzt? 
+---------------
+Soll ich kämpfen und leben?  
+---------------
+Oder werden mich diese Monster
+	erwischen? 
+---------------
+Ich hab zwar keinen Grund,
+	weiter zu leben, aber ...
+---------------
+Aber ich habe Angst vor dem
+	Sterben und vor Schmerzen.  
+---------------
+Ob ich ... wegrennen soll? 
+---------------
+Ich würde gerne jemanden finden. 
+	Ich bin nicht gerne allein.  
+---------------
+Aber ... aber lebt außer mir
+	noch jemand?   
+---------------
+Ich habe ein <COLOR-GREEN>chinesisches
+	Hackmesser<COLOR-WHITE>.<SEPARATORB>
+---------------
+Gibt's außer dieser Pistole keine
+	andere Waffe? Macht mich nervös,
+	wenn das alles ist.  <SEPARATORB>
+---------------
+Abgeschlossen. 
+
+Jemand hat Kaugummi in das
+	Schloss geklebt. Von dieser Seite
+	kann ich es nicht öffnen. <SEPARATORB>
+---------------
+<COLOR-BLUE>Nacht des Himmels
+
+Der Name dieser Platzes.   <SEPARATORB>
+---------------
+ Diese zusätzliche Szene ergänzt das
+	Hauptspiel und sollte erst nach
+	Abschluss des Hauptspiels gespielt
+	werden.
+	 Wollen Sie spielen? 

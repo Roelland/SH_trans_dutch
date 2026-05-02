@@ -1,0 +1,76 @@
+﻿--------------- strings=30 language=german
+---------------
+Mary!
+---------------
+Wanneer houd je nou eens op
+	die fout te maken?
+---------------
+Mary is dood.
+	Jij hebt haar gedood.
+---------------
+Maria?
+---------------
+Jij bent het...
+	Maar ik heb jou niet meer nodig.
+---------------
+Wat?
+	Je maakt zeker een grap!
+---------------
+Maar ik kan van jou zijn...
+	Ik zal er altijd voor je zijn.
+---------------
+En ik zal nooit tegen je schreeuwen
+	of je slecht laten voelen.
+---------------
+Dat is wat je wilde.
+---------------
+Ik ben anders dan Mary...
+	Hoe kun je me zo weggooien?
+---------------
+Ik begrijp het nu.
+---------------
+Het is tijd om deze nachtmerrie te stoppen.
+---------------
+Nee! Dat laat ik je niet doen!
+---------------
+Je verdient het ook om te sterven, James.
+---------------
+Mary?
+---------------
+James...
+---------------
+Vergeef me...
+---------------
+Ik zei je dat ik wilde sterven,
+	James.
+---------------
+Ik wilde dat de pijn ophield.
+---------------
+Daarom deed ik het, lieverd.
+	Ik kon gewoon niet toezien hoe je leed.
+---------------
+Nee.
+	Dat is niet waar...
+---------------
+Je zei ook dat je 
+	niet wilde sterven.
+---------------
+De waarheid is, ik haatte je.
+	Ik wilde dat je verdween.
+---------------
+Ik wilde mijn leven terug...
+---------------
+James... Als dat waar was, waarom
+	kijk je dan zo verdrietig?
+---------------
+Mary...
+---------------
+James...
+---------------
+Alsjeblieft...
+	Doe iets voor me.
+---------------
+Ga verder met je leven.
+---------------
+Ik kan nu niet meer terug.
+	Dit is niet het moment om weg te lopen.<SEPARATORB>

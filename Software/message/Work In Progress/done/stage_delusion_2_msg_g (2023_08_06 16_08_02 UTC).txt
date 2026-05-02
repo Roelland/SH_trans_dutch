@@ -1,0 +1,37 @@
+﻿--------------- strings=5 language=german
+---------------
+Een zwart gat en 
+	ik zie niks.
+
+Wil je naar beneden springen?<SELECT-YES-OR-NO>
+---------------
+Er ligt een of 
+	ander document hier.
+
+<COLOR-BLUE>11 September, 1820
+	Gevangene nummer: C-221
+
+Ik kan de rest niet lezen.
+	Wat is dit...?<SEPARATORB>
+---------------
+Hier hangt een foto.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Gevangenkamp Toluca
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Gebouwd tijdens de Burgeroorlog.
+	Dit werd later Toluca Gevangenis. 
+	<SEPARATORB>
+---------------
+Hier hangt een foto.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Spiesendood
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Een executie in de gevangenis.
+	Dood door spiesen of wurging.
+	Het kiezen van zijn dood is het
+	laatste stukje vrijheid voor de gevangene.<SEPARATORB>
+---------------
+Hier hangt een schilderij.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Bloedrood en Wit banket
+	voor de Goden<SEPARATORB>

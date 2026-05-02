@@ -1,0 +1,98 @@
+﻿--------------- strings=32 language=english
+---------------
+I don't need anything from this shelf.<SEPARATORB>
+---------------
+I push the button but nothing
+	happens.<SEPARATORB>
+---------------
+The suitcase is locked.<SEPARATORB>
+---------------
+There's nothing in the suitcase.<SEPARATORB>
+---------------
+Photos are scattered all over the bed.
+
+What's this?<SEPARATORB>
+---------------
+Part of the photo has been colored
+	over with a marker.<SEPARATORB>
+---------------
+What's this?
+	There's a notice above the buttons.
+
+<COLOR-BLUE>Weight allowance: One person<SEPARATORB>
+---------------
+The shelf is empty.<SEPARATORB>
+---------------
+The shelf is empty.
+
+It looks like I could store my
+	stuff here.
+
+Put an item on the shelf?<SELECT-YES-OR-NO>
+---------------
+I put <VARIABLE-01> in the shelf.<SEPARATORB>
+---------------
+Retrieve everything from the shelf?<SELECT-YES-OR-NO>
+---------------
+I got a <COLOR-GREEN>"Cinderella" music box<COLOR-WHITE>.<SEPARATORB>
+---------------
+I got the <COLOR-GREEN>key to hotel room 204<COLOR-WHITE>.<SEPARATORB>
+---------------
+I got the <COLOR-GREEN>employee elevator key<COLOR-WHITE>.<SEPARATORB>
+---------------
+I used the <COLOR-GREEN>key to room 204<COLOR-WHITE>.<SEPARATORB>
+---------------
+I used the <COLOR-GREEN>employee elevator key<COLOR-WHITE>.<SEPARATORB>
+---------------
+I used the <COLOR-GREEN>"Fish" key<COLOR-WHITE>.<SEPARATORB>
+---------------
+I used the <COLOR-GREEN>thinner<COLOR-WHITE>.<SEPARATORB>
+---------------
+There's nothing interesting written
+	in the memo book.<SEPARATORB>
+---------------
+I can't hear anything from the
+	receiver. Could the phone line
+	possibly be cut?<SEPARATORB>
+---------------
+There's nothing inside the drawer.<SEPARATORB>
+---------------
+Tourist brochures are lined up here.
+	I'm not interested in them right now.<SEPARATORB>
+---------------
+There's a book here.
+	It doesn't look like it will be
+	of any particular use.<SEPARATORB>
+---------------
+There's a book open on
+	top of the desk.
+	It looks like a medical book.
+
+I've already read enough
+	medical books. None of
+	them ever did any good.<SEPARATORB>
+---------------
+There's nothing here that looks
+	particularly useful.<SEPARATORB>
+---------------
+There's nothing interesting.<SEPARATORB>
+---------------
+A picture of this hotel.<SEPARATORB>
+---------------
+There's a bell here.
+	Even if I ring it, I don't think
+	anyone will come.<SEPARATORB>
+---------------
+Employee regulations are
+	posted here. They've got
+	nothing to do with me.<SEPARATORB>
+---------------
+There are memos hanging here.
+	But nothing interesting is written.<SEPARATORB>
+---------------
+The box is empty.<SEPARATORB>
+---------------
+It looks like I could store my
+	stuff here.
+
+Put an item on the shelf?<SELECT-YES-OR-NO>

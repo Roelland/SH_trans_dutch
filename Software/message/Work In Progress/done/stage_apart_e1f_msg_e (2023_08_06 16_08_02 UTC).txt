@@ -1,0 +1,119 @@
+﻿--------------- strings=38 language=english
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Welkom in Silent Hill!
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill, een rustig klein stadje aan het meer.
+	resortstadje. We zijn blij dat je er bent.
+	Neem wat tijd uit je drukke schema en geniet van een fijne,
+	rustige vakantie hier.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Rij na rij van schilderachtige oude huizen,
+	een prachtig berglandschap,
+	en een meer dat verschillende kanten van zijn schoonheid laat zien met de
+	verloop van de dag van zonsopgang,
+	tot de late middag, tot zonsondergang.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill zal je raken en vullen
+	met een gevoel van diepe vrede.
+	Ik hoop dat je tijd hier aangenaam zal zijn en je herinneringen zullen
+	voor altijd blijven.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Redacteur: Roger Widmark<SEPARATORB>
+---------------
+Een toeristische brochure voor de
+	stad ligt hier.<SEPARATORB>
+---------------
+Ik was het niet! 
+	Ik heb het niet gedaan!
+---------------
+Wat gedaan?
+---------------
+Ik heb niets gedaan. 
+	Ik, ik zweer het!
+---------------
+Zo was hij al  
+	toen ik hier kwam...
+---------------
+Mijn, uh, mijn naam is James.
+	James Sunderland.
+---------------
+Umm... Eddie.
+---------------
+Eddie, wie is die dode vent
+	in de keuken?
+---------------
+Ik heb het niet gedaan.
+	Ik zweer dat ik niemand heb vermoord.
+---------------
+Je bent toch niet bevriend met dat rode,
+	piramide-ding, of wel?
+---------------
+Rood piramideding? Ik weet niet
+	waar je het over hebt.
+---------------
+Echt waar.
+---------------
+Ik zag wel wat vreemd uitziende
+	monsters.
+---------------
+Ze joegen me de stuipen op het lijf,
+	dus rende ik hierheen...
+---------------
+Nou, ik denk dat deze plek 
+	ook niet veilig is.
+---------------
+Wat is hier in vredesnaam gebeurd?
+---------------
+Uh... Ik, ik zei toch dat ik het niet weet.
+---------------
+Ik kom niet eens uit deze stad.
+	Ik, ik ben...
+---------------
+Jij ook, hè? Iets heeft je gewoon...
+	hierheen gebracht, toch?
+---------------
+Umm... ja. Dat kun je wel zeggen.
+---------------
+Wat het ook is,
+---------------
+Ik denk dat beter
+	weg kunt gaan.
+---------------
+Ja, je hebt gelijk. En jij dan?
+---------------
+Ik vertrek zodra ik hier klaar ben.
+---------------
+Eddie... wees voorzichtig.
+---------------
+James, ik...
+---------------
+Ik, uh... Wees ook voorzichtig.
+---------------
+Eddie, gaat het goed met je?
+---------------
+Ja, ik denk het...
+---------------
+Ben je hier nog steeds?
+---------------
+Ja, ik voel me een beetje ziek...
+	Ik ben zo wel in orde.
+---------------
+Je zou deze stad moeten verlaten
+	als je kunt...
+---------------
+Ja, ik weet het, maar...
+---------------
+Wat is dat...
+	Wie heeft dit gedaan?<SEPARATORB>
+---------------
+De muur is bedekt met voetbalposters
+	en betekenisloze graffiti.
+
+Het kan me niets schelen
+	voor geen van beiden.<SEPARATORB>
+---------------
+Er zit niets in.<SEPARATORB>
+---------------
+Er hangt hier een schilderij.
+	Er is niets van bijzonder
+	interest.<SEPARATORB>

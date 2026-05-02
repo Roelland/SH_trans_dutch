@@ -1,0 +1,57 @@
+﻿--------------- strings=24 language=german
+---------------
+Mama!
+---------------
+Mama, ik heb overal naar je gezocht.
+---------------
+Nu ben je de enige over.
+---------------
+Misschien... Misschien kan 
+	ik nu rusten.
+---------------
+Mama, waarom ren je weg?
+---------------
+Jij bent niet mijn Mama!
+---------------
+Jij bent het...
+	Het, het spijt me...
+---------------
+Angela, nee....
+---------------
+Bedankt dat je me hebt gered. 
+---------------
+Maak ik wenste dat je het niet 
+	had gedaan. 
+---------------
+Zelfs Mama zei het....
+---------------
+Ik verdien wat er is gebeurd.
+---------------
+Nee, Angela, dat is niet waar!
+---------------
+Nee. Heb geen medelijden met mij.
+	Ik ben het niet waard...
+---------------
+Of misschien, denk je dat je me 
+	kan redden... Zal je van me houden?
+---------------
+Voor mij zorgen?
+	Al mijn pijn genezen?
+---------------
+Dat dacht ik al.
+---------------
+James.
+	Geef mijn mes weer terug.
+---------------
+Nee... Dat doe ik niet.
+---------------
+Bewaar je het voor jezelf?
+---------------
+ik? Nee... ik zal mezelf
+	nooit vermoorden...
+---------------
+Het is bloedheet hier.
+---------------
+Jij ziet het ook?
+---------------
+Voor mij, is het altijd zo...

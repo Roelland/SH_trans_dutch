@@ -1,0 +1,75 @@
+﻿--------------- strings=13 language=english
+---------------
+There probably used to be a
+	painting here.
+
+Only the explanation remains.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>"Waterfront landscape"
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Allen Smith
+	(Date of birth and death unknown)
+
+<CENTER-PARAGRAPH><COLOR-BLUE>A scene of this area from long ago. 
+	From the style, it looks like it was 
+	done sometime around 1820.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>There were a lot fewer people then,
+	and only a handful of buildings.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>"Waterfront landscape"
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Allen Smith
+	(Date of birth and death unknown)
+
+<CENTER-PARAGRAPH><COLOR-BLUE>A scene of this area from long ago. 
+	From the style, it looks like it was 
+	done sometime around 1820.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>There were a lot fewer people then,
+	and only a handful of buildings.<SEPARATORB>
+---------------
+<COLOR-BLUE>"Misty day,
+	 remains of the Judgment"
+
+It's him...<SEPARATORB>
+---------------
+There's nothing particularly
+	special about this photograph.<SEPARATORB>
+---------------
+There's nothing of particular
+	interest inside the case.<SEPARATORB>
+---------------
+Many antique-looking photographs
+	are lined up. They look like old
+	photos of this town.<SEPARATORB>
+---------------
+There's nothing useful written on them.<SEPARATORB>
+---------------
+I got an <COLOR-GREEN>obsidian goblet<COLOR-WHITE>.<SEPARATORB>
+---------------
+A photo is hanging here.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Wiltse Coal Mine<SEPARATORB>
+---------------
+There is a photo of a deep,
+	deep hole. What could this be?<SEPARATORB>
+---------------
+A photo is hanging here.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Brookhaven Hospital (1880)
+
+<CENTER-PARAGRAPH><COLOR-BLUE>This hospital was built in
+	response to a great plague
+	that followed a wave of
+	immigration to this area.
+	It was originally little more
+	than a shack, but it gradually 
+	grew and grew.<SEPARATORB>
+---------------
+There is a photo of a deep,
+	deep hole. What could this be?<SEPARATORB>
+---------------
+A photo of the Director of the old
+	Brookhaven Hospital. It looks like
+	he was a famous person in town.<SEPARATORB>

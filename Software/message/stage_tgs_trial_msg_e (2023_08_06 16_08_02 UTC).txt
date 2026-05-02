@@ -1,0 +1,88 @@
+﻿--------------- strings=28 language=english
+---------------
+Something is written on it.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>I got the key from Joseph.
+	It's probably the key to that box.<SEPARATORB>
+---------------
+There's a white lab jacket.
+	There's nothing particularly
+	interesting.<SEPARATORB>
+---------------
+There's something written on
+	the wall.<SEPARATORB>
+---------------
+<CENTER-PER-LINE><COLOR-BLUE><GLOBALYOFFSET-TERNNUMBERS>Tern tern tern the numbers
+	better not forget them
+	So I'll right them down here
+	The other one, my secret name<SEPARATORB>
+---------------
+There's a box with lots of locks
+	on it.
+
+There are a total of <VARIABLE-01> locks.<SEPARATORB>
+---------------
+There are a total of <VARIABLE-01> locks.<SEPARATORB>
+---------------
+There's nothing inside the box.
+
+No, I'm wrong...
+	There are a few hairs inside.<SEPARATORB>
+---------------
+There's nothing in the box
+	anymore.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Louise
+	I'll take care of you four ever.
+	It's my destiny!<SEPARATORB>
+---------------
+A locked box.<SEPARATORB>
+---------------
+There's something stuck in the
+	drainage pipe.
+
+The hole is too small. I can't get
+	my hand inside to reach it.
+
+Maybe if I had a long, narrow tool
+	of some kind...<SEPARATORB>
+---------------
+There's nothing in the hole.<SEPARATORB>
+---------------
+I turn the handle, but no water
+	comes out.<SEPARATORB>
+---------------
+I'll never be able to snare it like
+	this.<SEPARATORB>
+---------------
+It isn't long enough.<SEPARATORB>
+---------------
+There's a cover over the
+	elevator's call button.
+
+It's locked and I can't get it open.<SEPARATORB>
+---------------
+I'm pressing the buttons but the
+	elevator doesn't move.<SEPARATORB>
+---------------
+The locker won't open.<SEPARATORB>
+---------------
+It doesn't look like I can
+	go past here.<SEPARATORB>
+---------------
+Nothing interesting here.<SEPARATORB>
+---------------
+Doesn't look like there's anything
+	useful here.<SEPARATORB>
+---------------
+I got the <COLOR-GREEN>"Purple Bull" key<COLOR-WHITE>.<SEPARATORB>
+---------------
+I used the <COLOR-GREEN>"Purple Bull" key<COLOR-WHITE>.<SEPARATORB>
+---------------
+I got a <COLOR-GREEN>piece of hair<COLOR-WHITE>.<SEPARATORB>
+---------------
+I got the <COLOR-GREEN>bent needle<COLOR-WHITE>.<SEPARATORB>
+---------------
+I got an <COLOR-GREEN>elevator key<COLOR-WHITE>.<SEPARATORB>
+---------------
+I used an <COLOR-GREEN>elevator key<COLOR-WHITE>.<SEPARATORB>

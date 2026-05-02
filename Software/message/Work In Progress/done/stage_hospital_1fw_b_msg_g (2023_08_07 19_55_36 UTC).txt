@@ -1,0 +1,56 @@
+﻿--------------- strings=26 language=german
+---------------
+Wacht! Wacht!
+	Er is iets dat ik moet pakken!
+---------------
+Later, oké?
+---------------
+Maar het is belangrijk!
+---------------
+Wat is het?
+---------------
+Een brief van Mary.
+---------------
+Huh?
+---------------
+Ik wil het pakken. Is dat goed?
+---------------
+Ja!
+---------------
+Kom op, schiet op!
+---------------
+Is het daarbinnen?
+---------------
+Ja. Achterin.
+---------------
+Wat doe je, Laura?
+---------------
+Het is helemaal achterin. Op het bureau.
+---------------
+Laura! Wat doe je!?
+---------------
+Ha-ha! Ik heb je te pakken!
+---------------
+Doe de deur open, Laura.
+---------------
+Waarom zou ik?
+	Ik ben een leugenaar, toch?
+---------------
+Zal ik de deur openen?
+	Huh? Huh? Wil je dat?
+---------------
+Wat is het toverwoord?
+---------------
+Laura!
+---------------
+Oké. Ik denk dat ik het kan openen...
+---------------
+Ik denk laat je gewoon hier.
+---------------
+Snotneus! Maak 'm open!
+---------------
+Jij... Jij...
+---------------
+Laura?
+---------------
+Jij klootviool!

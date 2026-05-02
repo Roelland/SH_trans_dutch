@@ -1,0 +1,31 @@
+﻿--------------- strings=8 language=german
+---------------
+Ik heb een <COLOR-GREEN>handpistool<COLOR-WHITE> gekregen.<SEPARATORB>
+---------------
+De muur is bezaaid met kogelgaten.<SEPARATORB>
+---------------
+Er liggen lege hulzen op de grond.<SEPARATORB>
+---------------
+Er ligt een sleutel op de grond aan
+	de andere kant van de tralies.
+
+Als ik mijn arm uitstrek, kan ik
+	hem misschien net bereiken.
+
+Zal je het oppakken?<SELECT-YES-OR-NO>
+---------------
+Ik kan het niet bereiken, hoe ver ik
+	ook reik.
+
+Maar wie is dat kind?<SEPARATORB>
+---------------
+Au!!
+---------------
+Ha-ha!
+---------------
+Hé, wacht!
+---------------
+Verdomme!
+---------------
+Het is een winkelwagen.
+	Wat doet dat hier?<SEPARATORB>

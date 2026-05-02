@@ -1,0 +1,70 @@
+﻿--------------- strings=28 language=german
+---------------
+Ja.
+---------------
+Nee.
+---------------
+Het is te donker
+	om de kaart te lezen.<SEPARATORB>
+---------------
+Ik heb geen kaart
+	van deze omgeving.<SEPARATORB>
+---------------
+Het is gesloten.<SEPARATORB>
+---------------
+Het is geopent.<SEPARATORB>
+---------------
+Het slot is afgebroken.
+	Ik krijg het niet open.<SEPARATORB>
+---------------
+Ik krijg het niet open.<SEPARATORB>
+---------------
+Wat is dit...?
+
+Als ik hier naar kijk 
+	voelt het alsof iemand 
+	meekijkt in mijn hoofd....
+
+Het geeft me een vreemd gevoel.<SEPARATORB>
+---------------
+Ik heb <COLOR-GREEN>pistool munitie<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb <COLOR-GREEN>shotgun munitie <COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb <COLOR-GREEN>jachtgeweer munitie<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>gezondsheid-drankje<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>EHBO-koffer<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>Ampul<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik druk op de knop, 
+	maar er gebeurd niks.<SEPARATORB>
+---------------
+<COLOR-RED>Je kunt het spel niet opslaan
+	met de trial versie.<SEPARATORB>
+---------------
+DUALSHOCK®2 niet aangesloten
+---------------
+Verbind analoog controller(DUALSHOCK®2) met controller port 1
+---------------
+Schijf/DVD-lade open
+---------------
+Schijf/DVD ontbreekt
+---------------
+Schijf/DVD controleren 
+---------------
+Verkeerde Schijf/DVD
+---------------
+Ik pak <COLOR-GREEN>Revolver Patronen<COLOR-WHITE>.<SEPARATORB>
+---------------
+Verbind opnieuw de controller aan 
+	Controller Port <VARIABLE-01>
+	en druk op START. 
+---------------
+Laden ... 
+---------------
+Druk op de START-knop. 
+---------------
+Bestanden ontbreken. Her-installeer Silent Hill 2
