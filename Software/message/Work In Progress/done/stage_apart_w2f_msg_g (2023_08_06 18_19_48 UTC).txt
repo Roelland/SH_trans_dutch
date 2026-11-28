@@ -23,7 +23,7 @@ Haal je het eruit?<SELECT-YES-OR-NO>
 Het lijkt op een portemonnee.
 	Er zit een of ander briefje in.
 
-<CENTER-PARAGRAPH><VARIABLE-01> >><VARIABLE-02> <<<VARIABLE-03> >><VARIABLE-04><SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE><VARIABLE-01> >> <VARIABLE-02> << <VARIABLE-03> >> <VARIABLE-04><SEPARATORB>
 ---------------
 Er zit een soort memo in de portemonnee.
 
