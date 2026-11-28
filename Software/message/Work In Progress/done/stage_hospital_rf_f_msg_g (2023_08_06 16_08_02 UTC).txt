@@ -1,0 +1,69 @@
+﻿--------------- strings=7 language=german
+---------------
+Er ligt iets op de grond.
+	Is dit een dagboek?<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>9 mei
+	  Regen.
+	  De hele dag uit het raam gestaard.
+	  Vredig hier - niets te doen.
+	  Mag nog steeds niet naar buiten.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>10 mei
+	  Het regent nog steeds.
+	  Een beetje met de dokter gepraat.
+	  Zouden ze me gered hebben als
+	  ik geen gezin had om te voeden?
+	  Ik weet dat ik zielig ben, zwak.
+	  Niet iedereen kan sterk zijn.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>11 mei
+	  Weer regen.
+	  De medicijnen maakten me vandaag
+	  misselijk.
+	  Als ik alleen beter ben als ik
+	  gedrogeerd ben, wie ben ik dan?
+
+<CENTER-PARAGRAPH><COLOR-BLUE>12 mei
+	  Regen zoals gewoonlijk.
+	  Ik wil niemand nog meer tot last
+	  zijn, maar ik ben hoe dan ook
+	  een last.
+	  Kan het echt zo'n zonde zijn om
+	  te vluchten in plaats van vechten?
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  Sommigen zeggen dat misschien,
+	  maar zij hoeven niet in mijn
+	  schoenen te staan.
+	  Het is misschien egoïstisch, maar
+	  het is wat ik wil.
+	  Het is zo te zwaar.
+	  Het is gewoon te zwaar....
+
+<CENTER-PARAGRAPH><COLOR-BLUE>13 mei
+	  Het is opgeklaard.
+	  De dokters hebben me verteld dat ik
+	  ontslagen ben - dat ik naar huis
+	  moet.
+	  Ik<LONG-LINE-PATIENTS-DIARY><SEPARATORB>
+---------------
+Hier houdt het dagboek op.
+	Er staat verder niets meer in.
+
+Wat deed een dagboek hier boven?<SEPARATORB>
+---------------
+De deur gaat niet open.
+	Iets houdt hem van de andere
+	kant dicht.
+
+Hij gaat niet open, hoe hard
+	ik het ook probeer.<SEPARATORB>
+---------------
+Het metalen gaas is roestig en valt
+	uit elkaar. Als ik hard duw, kan ik
+	het waarschijnlijk wegduwen.<SEPARATORB>
+---------------
+Het ziet er niet naar uit dat ik
+	hier verder kan.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>daksleutel<COLOR-WHITE> gebruikt.<SEPARATORB>

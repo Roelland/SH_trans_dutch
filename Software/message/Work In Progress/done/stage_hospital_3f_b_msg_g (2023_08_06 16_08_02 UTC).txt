@@ -1,0 +1,63 @@
+﻿--------------- strings=11 language=german
+---------------
+Er ligt een stuk papier op het bed.
+
+Gewoon wat gekrabbel...
+	Hé, er staat iets op geschreven.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Ze is een engel die niemand kent
+	alleen ik kan de Vrouwe van de Deur
+	zien ze kunnen niet over haar Brug
+	van Draad lopen ze vallen door het
+	gewicht van hun misdaden.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Als opgezwollen en lelijke lijken
+	verslindt ze hun zonden
+	zonde en zondaar allebei ze redt
+	me ze is een engel.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Ze is een engel die niemand kent
+	alleen ik kan de Vrouwe van de Deur
+	zien ze kunnen niet over haar Brug
+	van Draad lopen ze vallen door het
+	gewicht van hun misdaden.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Als opgezwollen en lelijke lijken
+	verslindt ze hun zonden
+	zonde en zondaar allebei ze redt
+	me ze is een engel.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>koperen ring<COLOR-WHITE> om de "hand"
+	van de vrouw op het schilderij gedaan.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>loden ring<COLOR-WHITE> om de "hand"
+	van de vrouw op het schilderij gedaan.<SEPARATORB>
+---------------
+Ik druk op de knoppen, maar de
+	lift beweegt niet.<SEPARATORB>
+---------------
+Er hangt een schilderij van een vrouw
+	op de deur.
+
+Vreemd genoeg is de hand op
+	het schilderij echt driedimensionaal
+	en steekt hij uit.<SEPARATORB>
+---------------
+Ik druk op de knop, maar er
+	gebeurt niets.<SEPARATORB>
+---------------
+Er ligt een stuk papier op het bed.
+
+Er staat iets op geschreven,
+	maar het is te donker om te lezen.<SEPARATORB>
+---------------
+Er staan lege
+	medicijnflesjes.
+	Nam Maria deze in?
+
+Is Maria nu ook ziek?<SEPARATORB>
+---------------
+Maria is hier niet...
+	Waar zou ze heen zijn gegaan?<SEPARATORB>
+---------------
+Er is hier niets nuttigs.<SEPARATORB>

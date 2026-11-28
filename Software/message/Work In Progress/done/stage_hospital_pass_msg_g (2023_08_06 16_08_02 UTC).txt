@@ -1,8 +1,8 @@
 ﻿--------------- strings=4 language=german
 ---------------
-Mach auf!
+Doe open!
 ---------------
-Nein!!
+Nee!!
 ---------------
 James!
 ---------------

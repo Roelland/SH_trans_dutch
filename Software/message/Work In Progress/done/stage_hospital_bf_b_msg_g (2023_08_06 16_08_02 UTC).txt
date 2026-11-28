@@ -1,0 +1,217 @@
+﻿--------------- strings=75 language=german
+---------------
+Er zit van alles in de kast gepropt.
+
+Maar er is niets wat
+	nuttig lijkt.<SEPARATORB>
+---------------
+Er staat hier een kast.
+
+Er lijkt niets op te liggen.<SEPARATORB>
+---------------
+Er staat hier een kast.
+
+Er zitten rode handafdrukken
+	op de kast.
+
+Schuif je de kast opzij?<SELECT-YES-OR-NO>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb de sleutel van de direkteur -
+	van het moeseum. Ik heb het agter de
+	biddende vrouw ferstopt toen we weg
+	ginge voor een uitje. Ik heb het
+	gepakt maar niet gestoolen. Ik ben
+	geen diev.<SEPARATORB>
+---------------
+Er ligt een briefje op de grond.
+	Het handschrift is moeilijk te lezen.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb de sleutel van de direkteur -
+	van het moeseum. Ik heb het agter de
+	biddende vrouw ferstopt toen we weg
+	ginge voor een uitje. Ik heb het
+	gepakt maar niet gestoolen. Ik ben
+	geen diev.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>koperen ring<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>sleutel van de kelderberging<COLOR-WHITE>
+	gebruikt.<SEPARATORB>
+---------------
+James!
+---------------
+Mary!
+---------------
+O, Maria, jij bent het.
+	Ik dacht dat je...
+---------------
+Sorry...
+---------------
+Hoe dan ook, ik ben blij dat je leeft.
+---------------
+"Hoe dan ook"!?
+---------------
+Wat bedoel je, "hoe dan ook"!?
+---------------
+Je klinkt niet echt blij
+	om me te zien.
+---------------
+Ik werd daar bijna vermoord!
+---------------
+Waarom probeerde je me niet te redden?
+---------------
+Je geeft alleen maar om die dode
+	vrouw van je!
+---------------
+Ik ben nog nooit zo bang geweest
+	in mijn hele leven!
+---------------
+Het kan je helemaal niets schelen
+	wat er met mij gebeurt, hè?
+---------------
+Nee, ik...
+---------------
+Blijf dan bij me!
+---------------
+Laat me nooit meer alleen!
+---------------
+Jij moet voor mij zorgen!
+---------------
+En Laura?
+	Heb je haar gevonden?
+---------------
+Ja, maar ze is weggerend.
+---------------
+We moeten haar vinden!
+---------------
+Je lijkt echt om haar te geven.
+	Ken je haar?
+---------------
+Ik heb haar nog nooit ontmoet.
+---------------
+Ik heb gewoon met haar te doen.
+	Ze is helemaal alleen...
+---------------
+En om de een of andere reden...
+---------------
+heb ik het gevoel dat ik haar
+	moet beschermen.
+---------------
+Hallo allemaal! Bedankt voor
+	het afstemmen!
+---------------
+Welkom bij weer een spannende
+	aflevering van "Snoep of je leven"!
+---------------
+Hier beantwoord je de vragen
+	goed en win je
+	een fantastische prijs,
+---------------
+of je beantwoordt ze fout en
+	krijg je de straf.
+---------------
+Het hangt allemaal van jou af.
+---------------
+En onze gelukkige—of moet ik zeggen
+	ongelukkige—kandidaat van vandaag is
+	James!
+---------------
+James Sunderland!
+---------------
+Ben je klaar om "Snoep of je leven"
+	te spelen?
+---------------
+Oké, hier komt je eerste vraag.
+---------------
+Draaimolen,
+	spookhuis,
+---------------
+achtbaan, reuzenrad
+	en theekopjes.
+---------------
+Silent Hill heeft een spannend
+	pretpark
+---------------
+waar kinderen en volwassenen dol op zijn.
+---------------
+De vraag is:
+	Hoe heet dit
+	pretpark?
+---------------
+Eén: Fantasy Land
+---------------
+Twee: Silent Hill Amusement Park
+---------------
+Drie: Lakeside Amusement Park
+---------------
+Oké, snel door naar vraag
+	nummer twee.
+---------------
+Een paar jaar geleden was Silent Hill
+	getuige van een gruwelijke moord.
+---------------
+Een broer en zus speelden op straat
+	toen ze werden aangevallen en
+	met een bijl in stukken
+	werden gehakt!!
+---------------
+Gescheurd vlees, verbrijzelde botten,
+	opgespat bloed en ten slotte...
+	Laat je tranen maar gaan...
+---------------
+Wat een vreselijke tragedie.
+---------------
+Wat een gruwelijk einde voor zulke
+	onschuldige levens... Nu de vraag:
+---------------
+Hoe heette de moordenaar
+	die deze gruweldaad pleegde?
+---------------
+Eén: Walter Sullivan
+---------------
+Twee: Scott Fairbanks
+---------------
+Drie: Eric Gein
+---------------
+En nu onze derde en laatste
+	vraag.
+---------------
+Ten zuiden van het meer ligt een
+	verlaten oude wijk: South Vale.
+---------------
+Van daaruit naar Paleville, het
+	centrale vakantiegebied ten noordwesten
+	van het meer,
+---------------
+kun je maar één weg
+	nemen.
+---------------
+Eén weg, meer niet.
+---------------
+De derde en laatste vraag is:
+	Hoe heet die weg?
+---------------
+Eén: Bachman Road
+---------------
+Twee: Rendell Street
+---------------
+Drie: Nathan Avenue
+---------------
+Nou, dat was de laatste
+	vraag.
+---------------
+Heb je het allemaal uitgedokterd?
+---------------
+Weet je de antwoorden? Ga dan
+	naar de opslagruimte op de 3e verdieping
+	om je prijzen op te halen!
+---------------
+Maar pas op.
+	Als je het fout hebt...
+---------------
+Nou, iedereen bedankt voor het
+	afstemmen. Tot de volgende keer.
+---------------
+Doei!
+---------------
+Wat was dat?

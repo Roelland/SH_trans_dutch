@@ -105,3 +105,5 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 **2026-11-28 — group 1a translated and moved to done/: stage_observation, stage_toilet, stage_town_east.** Draft translated, every line reviewed/rewritten and approved by Roel; inscription town_east #32 translated by Roel. Shared text (Mary's letter opening, memos, swamp monument) taken over from existing translations.
 
 **2026-11-28 — stage_town_west translated and moved to done/ → group 1 (start + town) complete.** Draft reviewed line by line and approved by Roel (#2, #3, #8 rewritten by Roel). Place names kept English per glossary.
+
+**2026-11-28 — group 2 (hospital rest) translated and moved to done/: stage_hospital_2f_f, 3f_b, 3f_f, bf_b, pass, rf_f.** Draft reviewed and approved by Roel. Radio quiz "Snoep of je leven": answer options keep English names so the code stays solvable. Notes/diary reused from memo_x.

@@ -1,0 +1,100 @@
+﻿--------------- strings=32 language=german
+---------------
+Er staat iets op
+	de muur geschreven.<SEPARATORB>
+---------------
+<CENTER-PER-LINE><COLOR-BLUE><GLOBALYOFFSET-TERNNUMBERS>Draai draai draai de nummers
+	liever niet vergeten
+	Daarom schrijf ik ze hier op
+	De andere, mijn geheime naam<SEPARATORB>
+---------------
+Er staat iets op de muur geschreven.
+
+<COLOR-BLUE>Als Joseph kalm lijkt, mag hij
+	uit zijn cel worden gehaald.<SEPARATORB>
+---------------
+Er staat een kist met veel sloten
+	erop.
+
+In totaal zijn er <VARIABLE-01> sloten.<SEPARATORB>
+---------------
+In totaal zijn er <VARIABLE-01> sloten.<SEPARATORB>
+---------------
+Er zit niets in de kist.
+
+Nee, ik vergis me...
+	Er zitten een paar haren in.<SEPARATORB>
+---------------
+Er zit niets meer in de
+	kist.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Louise
+	Ik zal voor altijt voor je zorgen.
+	Dat is mijn lot!<SEPARATORB>
+---------------
+Er zit iets vast in de
+	afvoerpijp.
+
+Het gat is te klein. Ik krijg
+	mijn hand er niet in.
+
+Misschien met een lang, dun
+	stuk gereedschap...<SEPARATORB>
+---------------
+Er zit niets in het gat.<SEPARATORB>
+---------------
+Ik draai aan de kraan, maar er
+	komt geen water uit.<SEPARATORB>
+---------------
+Zo krijg ik het er nooit
+	uit.<SEPARATORB>
+---------------
+Het is niet lang genoeg.<SEPARATORB>
+---------------
+Er zit een kap over de
+	liftknop.
+
+Hij zit op slot en ik krijg hem niet open.<SEPARATORB>
+---------------
+Ik heb wat <COLOR-GREEN>haar<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>liftsleutel<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>daksleutel<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>liftsleutel<COLOR-WHITE> gebruikt.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>"Paarse Stier"-sleutel<COLOR-WHITE>
+	gebruikt.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>"Lapis-Oog"-sleutel<COLOR-WHITE>
+	gebruikt.<SEPARATORB>
+---------------
+Ik druk op de knoppen, maar de
+	lift beweegt niet.<SEPARATORB>
+---------------
+James, wacht even.
+---------------
+Ik ben een beetje moe...
+---------------
+Het is gewoon een kater.
+---------------
+Je moet rusten.
+---------------
+Mmm. Zo lekker...
+---------------
+Ik ga haar zoeken...
+	Laura.
+---------------
+Ik ben zo snel mogelijk terug.
+---------------
+Ik ben zo weer in orde.
+	Heb je Laura gevonden?
+---------------
+James, ik wil je
+	iets vragen. Wat als...
+---------------
+Wat als je Mary niet vindt?
+	Wat doe je dan?
+---------------
+Daar heb ik niet over nagedacht.

@@ -1,0 +1,114 @@
+﻿--------------- strings=32 language=german
+---------------
+Het kluisje gaat niet open.<SEPARATORB>
+---------------
+Het lijkt er niet op dat hier iets
+	nuttigs is.<SEPARATORB>
+---------------
+Er zat een naald in het
+	knuffeldier.<SEPARATORB>
+---------------
+Gewoon een normaal knuffeldier.
+	Verder is er niets.<SEPARATORB>
+---------------
+Er zit iets in de zak
+	van de witte doktersjas.<SEPARATORB>
+---------------
+Er hangt een witte doktersjas.
+	Er is niets bijzonders aan.<SEPARATORB>
+---------------
+Er staat hier een typemachine.
+	Daar heb ik niets aan.<SEPARATORB>
+---------------
+Er staat hier een typemachine.
+	Daar heb ik niets aan.
+
+Wacht eens...
+	Wat is dit?
+
+Er zit nog een vel doorslagpapier
+	in de typemachine.
+
+Ik kan de afdruk erop nog lezen.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>ik ken het geheim ik geef hen
+	iets om deze demon te bestrijden
+	bescherming zoeken is zinloos hij
+	is mijn instrument hij moet mijn
+	bevelen opvolgen ja, de kist is
+	nutteloos
+
+<CENTER-PARAGRAPH><COLOR-BLUE>nu mag ik het niet vergeten <VARIABLE-01>
+	dat is mooi hij is nu het laagst
+	ook ik zal vrij zijn en hij zal mij
+	dienen ik ben een genie niemand
+	kan mij stoppen kan mij stoppen
+	niemand kan mij stoppen kan
+	stoppen kan stoppen nee nee<SEPARATORB>
+---------------
+Verspreide papieren.
+	Gewoon blanco wit papier.<SEPARATORB>
+---------------
+Er zit een kap over de
+	liftknop.
+
+Hij zit op slot en ik krijg hem niet open.<SEPARATORB>
+---------------
+Ik druk op de knoppen, maar de
+	lift beweegt niet.<SEPARATORB>
+---------------
+Er ligt een <COLOR-GREEN>shotgun<COLOR-WHITE> in het kluisje.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>shotgun<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>gebogen naald<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>sleutel van de
+	onderzoekskamer<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>"Lapis-Oog"-sleutel<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>liftsleutel<COLOR-WHITE> gebruikt.<SEPARATORB>
+---------------
+Au!
+---------------
+Wat is er?
+---------------
+Ik prikte me alleen...
+---------------
+Gaat het?
+---------------
+Ja.
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>ik weet het ik weet het nummer van
+	de kist <VARIABLE-01> het kan hem niet
+	meer helpen de knopsleutel maakt
+	me niet bang dus niemand kan
+	stoppen wie ik ben ik weet niet
+	wie ik ben is wie ik ben is wie
+	ik ben is<SEPARATORB>
+---------------
+Niets interessants hier.<SEPARATORB>
+---------------
+Een televisie.
+	Hij lijkt kapot te zijn.<SEPARATORB>
+---------------
+Er is hier niets wat
+	nuttig lijkt.<SEPARATORB>
+---------------
+Er is iets op het
+	prikbord geplakt. Maar het is eigenlijk
+	niets interessants.<SEPARATORB>
+---------------
+Dit is geen moment om naar een
+	stomme poster te kijken.<SEPARATORB>
+---------------
+Er zit niets bijzonders in
+	het kluisje.<SEPARATORB>
+---------------
+Er ligt hier een tijdschrift.
+	Daar heb ik nu
+	niets aan.<SEPARATORB>
+---------------
+Er staat hier een tas.
+	Er zit niets in.<SEPARATORB>
