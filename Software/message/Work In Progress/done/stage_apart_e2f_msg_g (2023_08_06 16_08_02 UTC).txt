@@ -38,13 +38,13 @@ Wat is dit?<SEPARATORB>
 	Scott<SEPARATORB>
 ---------------
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Drie verschillende maten,
-	de tijd is op de vlucht.
+	de tijd op de vlucht.
 	Drie jonge mannen cirkelen
-	rondom de zon.
-	Ulysses is klein en
-	heel, heel langzaam,
+	rond de zon in de lucht.
+	Ulysses is klein
+	en sloft maar wat aan,
 	Scott kan niet stoppen,
-	hij is altijd onderweg. <SEPARATORB>
+	blijft altijd maar gaan. <SEPARATORB>
 ---------------
 De klok is gestopt om <VARIABLE-01>:<VARIABLE-02>
 	en 15 seconden.<SEPARATORB>
