@@ -28,11 +28,11 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 | 20 | stage_delusion_2_msg | 96 |  | - | ok | - | - |  |
 | 21 | stage_delusion_3_msg | 109 |  | - | ok | - | - |  |
 | 22 | stage_eddie_boss_msg | 365 |  | - | ok | - | - |  |
-| 23 | stage_end_dog_msg | 8 |  | - | ok | - | - |  |
-| 24 | stage_end_maria_msg | 144 |  | - | ok | - | - |  |
-| 25 | stage_end_rebirth_msg | 105 |  | - | ok | - | - |  |
-| 26 | stage_end_recovery_msg | 234 |  | - | ok | - | - |  |
-| 27 | stage_end_suicide_msg | 234 |  | - | ok | - | - | Dutch was saved as _e; moved to _g in step 0 |
+| 23 | stage_end_dog_msg | 8 |  | - | ok | ok | - |  |
+| 24 | stage_end_maria_msg | 144 |  | - | ok | ok | - |  |
+| 25 | stage_end_rebirth_msg | 105 |  | - | ok | ok | - |  |
+| 26 | stage_end_recovery_msg | 234 |  | - | ok | ok | - |  |
+| 27 | stage_end_suicide_msg | 234 |  | - | ok | ok | - | Dutch was saved as _e; moved to _g in step 0 |
 | 28 | stage_forest_msg | 356 |  | - | ok | - | - | Dutch was saved as _e; moved to _g in step 0 |
 | 29 | stage_heaven_night_msg | 129 |  | - | ok | - | - |  |
 | 30 | stage_hospital_1f_f_msg | 709 |  | - | ok | ok | - |  |
@@ -93,3 +93,5 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 **2026-11-28 — step 3, stage_apart_w1f done (all apartment files done):** Angela scene: "Het is makkelijker om te vluchten", subtitle lines shortened, hesitations kept; clock poem now rhymes (Ulysses/Mildred/Scott).
 
 **2026-11-28 — step 3, hospital group done (1fe_b, 1f_f, 1fw_b, 2f_b):** Laura scenes: reversed line "Dan doe ik hem maar niet open", "Jij scheetkop!" (child insult), incomplete sentences fixed. Kept by Roel: 1f_f #30 pause "Maar vorig jaar... Mary was al...", #2 "kaart" is a real card.
+
+**2026-11-28 — step 3, endings done (maria, rebirth, recovery, suicide, dog):** "Ik zal je jouw Mary nooit teruggeven!" (was ungrammatical/reversed), natural word order, "Ik zei toch…" synced in recovery + suicide.

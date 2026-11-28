@@ -1,3 +1,3 @@
 ﻿--------------- strings=1 language=german
 ---------------
-Dus jij zat hierachter?
+Dus jij zat hierachter!
