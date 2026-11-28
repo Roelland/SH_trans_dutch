@@ -289,58 +289,58 @@ Grote munt met de afbeelding van een slang.
 ---------------
 Munt [Oude Man]
 ---------------
-Grote munt met de afbeelding van een kale, oude man. 
-	Gevonden in de vuilbak. 
+Grote munt met het gezicht van een oude man.
+	Uit de uitgang van de vuilstortkoker gehaald.
 ---------------
 Munt [Gevangene]
 ---------------
-Grote munt met de afbeelding van een gevangene. 
-	Gevonden in het westelijke gedeelte van appartement.
+Grote munt met de afbeelding van een gevangene.
+	Gevonden in het westelijke appartementengebouw.
 ---------------
 Haar
 ---------------
-Een lange, bruine haar.
-	Het zat in de "Kist"
+Lang, bruin haar.
+	Het zat in die "kist."
 ---------------
 Gebogen naald
 ---------------
-Roestige, gebogen naald. Verstopt in de 
-	knuffeldier bij de kleedkamer.
+Roestige, gebogen naald. Hij zat vast in
+	het knuffeldier in de kleedkamer.
 ---------------
 Batterij
 ---------------
-Opgeraapt in het ziekenhuis.
-	Een doodgewone batterij. 
+Gevonden in de ziekenkamer.
+	Een doodgewone batterij.
 ---------------
 Koperen ring
 ---------------
-Ik vond het in de kelder van het ziekenhuis.	
-	Het is gegraveerd met een afbeelding van een spin.
+Ik vond hem in de kelder van het ziekenhuis.
+	Er staat een spin in gegraveerd.
 ---------------
 Loden ring
 ---------------
-Ring uit de koelkast.
-	Het is gegraveerd met een walgelijk, opgeblazen gezicht.
+Ring uit de koelkast. Er staat een
+	walgelijk, opgezwollen gezicht in gegraveerd.
 ---------------
 Moersleutel
 ---------------
-Ik vond dit op een veranda in Lindsey Street.
-	Het is gereedschap voor het draaien van bouten en moeren.
+Gevonden op een veranda in Lindsey Street.
+	Gereedschap om moeren en bouten mee te draaien.
 ---------------
 Tablet van "De Onderdrukker"
 ---------------
-Metalen tablet met "De Onderdrukker" getekend
-	op één zijde. Gevonden in de cel.
+Metalen tablet met aan één kant "De Onderdrukker"
+	erop getekend. Gevonden in de cel.
 ---------------
 Tablet van "Gulzig Varken"
 ---------------
-Metalen tablet met "Gulzig Varken" getekend
-	op één zijde. Gevonden in de eetkamer.
+Metalen tablet met aan één kant "Gulzig Varken"
+	erop getekend. Gevonden in de eetkamer.
 ---------------
 Tablet van "De Verleidster"
 ---------------
-Metalen tablet met "Verleidster" getekend
-	op één zijde. Gevonden in de douche-ruimte.
+Metalen tablet met aan één kant "Verleidster"
+	erop getekend. Gevonden in de doucheruimte.
 ---------------
 Hoefijzer
 ---------------
@@ -349,8 +349,8 @@ Metalen hoefijzer.
 ---------------
 Aansteker
 ---------------
-Metalen aansteker. Het lijkt erop dat de vlam
-	sterker is dan een normale aanstekers.
+Metalen aansteker. De vlam lijkt sterker
+	dan bij gewone aanstekers.
 ---------------
 Wassen pop
 ---------------
@@ -359,7 +359,7 @@ Pop gesneden uit was.
 ---------------
 Kabelknipper
 ---------------
-Gereedschap om draden of elektrische kabels door te knippen.
+Gereedschap om draden of kabels door te knippen.
 ---------------
 Verdunner
 ---------------
@@ -395,8 +395,8 @@ Gevonden in het blikje in de keuken van de bar.
 ---------------
 Roestkleurig ei
 ---------------
-Het is zo groot als een kwartel-ei.
-	Pyramid Head hield het vast.
+Het is zo groot als een kwartelei.
+	Piramidekop hield het vast.
 ---------------
 Scharlakenrood ei
 ---------------
@@ -429,34 +429,35 @@ Misschien kan ik het ergens gebruiken...
 Wit bord
 ---------------
 Wit metalen bord met vierkante gaten
-	erin gestanst. Gevonden in de gang 
-	van 2e verdieping.
+	erin gestanst. Gevonden in de hal
+	op de 2e verdieping.
 ---------------
 Zwart bord
 ---------------
 Zwart metalen bord met vierkante gaten
-	erin gestanst. Gevonden in de tuin
-	van de 2e verdieping.
+	erin gestanst. Gevonden in de tuin op
+	de 2e verdieping van de villa.
 ---------------
 Rood bord
 ---------------
-Rode metalen plank met vierkante gaten
-	erin gestanst. Gevonden in de tuin
-	van de 2e verdieping.
+Rood metalen bord met vierkante gaten
+	erin gestanst. Gevonden in de tuin op
+	de 2e verdieping van de villa.
 ---------------
 Acaciasleutel
 ---------------
-Gegraveerd met een Acacia bloem.
-	Gevonden in een stenen plaat.
+Er is een acaciabloem in gegraveerd.
+	Zat vast in een stenen plaat.
 ---------------
 Lucifers
 ---------------
-Er zijn nog maar twee a drie lucifers over.
+Er zijn nog maar twee à drie lucifers over.
 	Gevonden in de kinderkamer.
 ---------------
 Verjaardagskaart en cadeau
 ---------------
-Een verjaardagskaart en ongeopend cadeau van Amy.
+Een verjaardagskaart en een ongeopend
+	cadeau van Amy.
 ---------------
 Witte vloeistof
 ---------------
@@ -464,13 +465,13 @@ Klein flesje gevuld met een onbekende
 	witte vloeistof. Op het etiket staat: 
 	"Ik ontken u."
 ---------------
-Het lijkt erop dat het hetzelfde type 
-	batterij is	van de zaklamp.
+Het lijkt hetzelfde type batterij te zijn
+	als in de zaklamp.
 ---------------
-Het mes is bevlekt met iets roods.
+Het lemmet is bevlekt met iets roods.
 ---------------
-Nu ik er aan denk, er was een
-	grote klok aanwezig in kamer 208...
+Nu ik eraan denk, er stond een
+	grote klok in kamer 208...
 ---------------
 Op de achterkant van de munt staat een halve maan.
 ---------------
@@ -480,33 +481,33 @@ De gevangene lijkt op een vrouw.
 ---------------
 Er staat "binnenplaats."
 ---------------
-Er werd op mijn hand getrapt toen ik het 
-	probeerde  te pakken. Ik vraag me af wat er is gebeurd
-	met dat kind?
+De eerste keer dat ik dit probeerde te pakken,
+	trapte iemand op mijn hand. Wat zou er met
+	dat kind gebeurd zijn?
 ---------------
 Op het label staat
 	"brandtrap."
 ---------------
-Er was een brandtrap aan het 
-	westelijke eind van de gang, op de 2e verdieping.
+Aan het westelijke eind van de gang op
+	de 2e verdieping was een brandtrap.
 	Misschien kan ik hem daar gebruiken?
 ---------------
-Dit moet de sleutel zijn die in dat briefje wordt genoemd.
-	Degene die "achter was gelaten bij oom David."
+Dit moet de sleutel uit dat briefje zijn.
+	Die "bij oom David achtergelaten" is.
 ---------------
 Er staat "Noordzijde Trappenhuis."
 ---------------
-Er staat "Het is twijfel die u lijdt 
-	naar het vagevuur."
+Er staat "'t Is de twijfel die u
+	naar het vagevuur leidt."
 ---------------
 Kamer 312 is de kamer waar Mary en
 	ik drie jaar geleden verbleven.
 ---------------
-Op het label staat "Silent Hill" geschreven
-	met mijn handschrift.
+Op het label staat "Silent Hill",
+	in mijn handschrift.
 ---------------
-Dit is de videoband
-	die ik destijds heb opgenomen. 
+Dit is zeker de videoband
+	die ik toen heb opgenomen.
 ---------------
 In de steel is een slang gekerfd.
 ---------------
@@ -514,8 +515,8 @@ In de steel is een slang gekerfd.
 	zie ik die stad.
 	Silent Hill.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Je beloofde dat je 
-	daar naar toe zou brengen.
+<CENTER-PARAGRAPH><COLOR-BLUE>Je beloofde dat je me er ooit weer
+	mee naartoe zou nemen.
 	Maar je hebt het nooit gedaan.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Ik ben daar nu alleen...
@@ -528,73 +529,78 @@ Er is niets geschreven op
 ---------------
 Er zit niets in de envelop.
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Mijn liefste Laura, 
-	Ik laat deze brief achter bij Rachel
-	om aan je te geven als ik er niet meer ben.
+<CENTER-PARAGRAPH><COLOR-BLUE>Mijn liefste Laura,
+	Ik laat deze brief achter bij Rachel,
+	zodat ze hem je geeft als ik er
+	niet meer ben.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Ik ben nu ver weg. 
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik ben nu ver weg.
 	Op een rustige, mooie plek.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Vergeef me dat ik geen afscheid 
-	heb genomen	voordat ik vertrok.
-	
-<CENTER-PARAGRAPH><COLOR-BLUE>Zorg goed voor jezelf, Laura. 
+<CENTER-PARAGRAPH><COLOR-BLUE>Vergeef me dat ik geen afscheid
+	heb genomen voordat ik vertrok.
 
-<CENTER-PARAGRAPH><COLOR-BLUE> Wees lief voor de zusjes.
+<CENTER-PARAGRAPH><COLOR-BLUE>Zorg goed voor jezelf, Laura.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Doe niet te moeilijk tegen de zusters.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>En Laura, over James...
-	Ik weet dat je hem haat, omdat je denkt dat hij 
-	niet aardig voor me is, maar alsjeblieft...
-	geef hem een kans.
-	
-<CENTER-PARAGRAPH><COLOR-BLUE>Het is waar dat hij een beetje nors is, 
-	en niet veel lacht. Maar daaronder is hij echt
-	een lief persoon.
+	Ik weet dat je hem haat omdat je
+	denkt dat hij niet aardig voor me
+	is, maar geef hem alsjeblieft
+	een kans.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Het is waar dat hij soms een beetje
+	nors is, en hij lacht niet veel.
+	Maar diep vanbinnen is hij echt
+	een lief mens.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Laura...
-	Ik heb van je gehouden als mijn 
-	eigen dochter. 
+	Ik hou van je alsof je
+	mijn eigen dochter bent.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Als dingen anders waren gelopen,
-	hoopte ik je te adopteren.
+<CENTER-PARAGRAPH><COLOR-BLUE>Als het anders was gelopen,
+	had ik je graag geadopteerd.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Laura, van harte gefeliciteerd met je achtste verjaardag.
+<CENTER-PARAGRAPH><COLOR-BLUE>Fijne 8e verjaardag, Laura.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Jouw beste vriendin voor het leven,
 	Mary<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>De naam komt van de legende
-	van de mensen wiens land gestolen was.
+<CENTER-PARAGRAPH><COLOR-BLUE>De naam komt van de legende van
+	het volk van wie het land werd
+	gestolen.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Ze noemden deze plaats "De plaats
-	van de Stille Geesten." Met "Geesten,"
-	bedoelden ze niet alleen hun dode
-	familieleden, maar ook geesten
-	waarvan ze geloofden dat ze in de bomen,
-	rotsen en water rondom hen woonden.
+<CENTER-PARAGRAPH><COLOR-BLUE>Zij noemden deze plek "De Plaats
+	van de Stille Geesten." Met
+	"Geesten" bedoelden ze niet alleen
+	hun overleden familieleden, maar
+	ook de geesten die volgens hen in
+	de bomen, rotsen en het water om
+	hen heen woonden.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Volgens de legende was dit
-	de plek waar de heiligste ceremonies
-	plaatsvonden.
+<CENTER-PARAGRAPH><COLOR-BLUE>Volgens de legende vonden hier de
+	heiligste ceremonies plaats.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Maar het waren niet de voorouders 
-	van de mensen die nu in deze stad wonen, maar diegene die het 
-	land van de oorspronkelijke bewoners hebben afgepakt. 
-	Er waren andere voor hen. 
+<CENTER-PARAGRAPH><COLOR-BLUE>Maar het waren niet de voorouders van
+	de mensen die nu in deze stad wonen
+	die dit volk als eersten hun land
+	afnamen. Er waren anderen vóór hen.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>In die tijd droeg deze stad
 	een andere naam. Maar die naam is
-	nu hopeloos verloren in de sluier
+	nu hopeloos verloren in de sluiers
 	van de tijd.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Wat we weten is dat 
-	er een andere naam was en dat, voor een bepaalde reden, 
-	de stad werd verlaten door haar inwoners<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>We weten alleen dat er een andere
+	naam was, en dat de stad om een of
+	andere reden ooit door haar
+	inwoners werd verlaten.<SEPARATORB>
 ---------------
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Spreek.
 	Ik ben de Bloedrode.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De leugens en de nevel zijn 
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De leugens en de nevel zijn
 	niet zij, maar ik.
 	Jullie weten allemaal dat ik Eén ben.
 	Ja, en de Eén ben ik.
@@ -602,43 +608,44 @@ Er zit niets in de envelop.
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Gelovigen, hoor mij!
 	Twintig maal twintig mannen en
 	zevenduizend beesten.
-	Luister naar mijn woorden 
-	en spreek ze uit tot allen
-	dat zij zich onderwerpen onder 
-	het licht van de trotse 
+	Luister naar mijn woorden en
+	verkondig ze aan allen, opdat ze
+	altijd gehoorzaamd worden, zelfs
+	onder het licht van de trotse
 	en genadeloze zon.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Bittere wraak zal ik 
-	op u brengen en	gij zult mijn eeuwige toorn ondergaan.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Bittere wraak zal ik over u
+	brengen en gij zult mijn
+	eeuwige toorn ondergaan.
 
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De schoonheid van de verwelkende bloem
 	en de laatste strijd van de stervende
-	man, dit zijn mijn zegeningen.
+	man, dat zijn mijn zegeningen.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Op de plaats der stilte,
-	zult gij mij, en alles wat in mij zit, altijd aanroepen.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Gij zult mij en alles wat ik ben
+	altijd aanroepen in de plaats
+	der stilte.
 
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Oh, trotse geur van het leven die
-	naar het hart vliegt. Oh kelk
-	die bruist met de witste
-	wijn, het is in u 
-	dat alles begint.<SEPARATORB>
+	naar het hart vliegt. Oh kelk,
+	tot de rand gevuld met de witste
+	wijn, in u begint alles.<SEPARATORB>
 ---------------
 Zit dit ding zonder batterijen?
-	Er is geen licht als ik op de knop druk.
+	Hij gaat niet aan als ik op de knop druk.
 ---------------
-Is dit het kapot?
-	Er gebeurd niets als ik op de schakelaar druk. 
+Is dit ding kapot?
+	Er gebeurt niets als ik op de knop druk.
 ---------------
 Ik heb het <COLOR-GREEN>gezondheidsdrankje<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>EHBO-koffer<COLOR-WHITE>	op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>EHBO-koffer<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
-ik heb de <COLOR-GREEN>ampul<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>ampul<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
 Ik heb het <COLOR-GREEN>pistool<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
-ik heb de <COLOR-GREEN>pistoolmunitie<COLOR-WHITE>	op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>pistoolmunitie<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>shotgun<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
@@ -650,7 +657,7 @@ Ik heb de <COLOR-GREEN>jachtgeweermunitie<COLOR-WHITE> op de plank gelegd.<SEPAR
 ---------------
 Ik heb de <COLOR-GREEN>hyper-spuitbus<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>plank<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>houten plank<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>stalen pijp<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
@@ -670,17 +677,22 @@ Ik heb <COLOR-GREEN>Laura's brief<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
 Ik heb <COLOR-GREEN>Angela's mes<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van de onderzoekskamer<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel van de onderzoekskamer<COLOR-WHITE>
+	op de plank gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van hotelkamer 312<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel van hotelkamer 312<COLOR-WHITE>
+	op de plank gelegd.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>verdunner<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>"De Kleine Zeemeermin"-muziekdoos<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>"De Kleine Zeemeermin"-muziekdoos<COLOR-WHITE>
+	op de plank gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>"Assepoester"-muziekdoos<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>"Assepoester"-muziekdoos<COLOR-WHITE>
+	op de plank gelegd.<SEPARATORB>
 ---------------
-Ik heb het <COLOR-GREEN>boek "Verloren Herinneringen"<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb het <COLOR-GREEN>boek "Verloren Herinneringen"<COLOR-WHITE>
+	op de plank gelegd.<SEPARATORB>
 ---------------
 Ik heb het <COLOR-GREEN>witte chrisma<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
@@ -707,15 +719,15 @@ Op de achterkant staat een nest met eieren.
 
 ...staat er op de achterkant geschreven.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Wanneer de Bloedrode Woorden zijn gevonden,
+<CENTER-PARAGRAPH><COLOR-BLUE>Als de Bloedrode Woorden zijn gevonden,
 	zal ik dit ding opdragen.
-	Oh Goden, diep in slaap.
-	Geef ons eeuwig geluk.
-	
+	Oh Goden, diep in slaap,
+	Schenk ons eeuwig geluk.
+
 ...staat er op de achterkant geschreven.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>AAN MIJN LIEFSTE PAPA
-	GELUKKIGE VERJAARDAG!
+	FIJNE VERJAARDAG!
 	VAN AMY BALDWIN<SEPARATORB>
 ---------------
 Opties
