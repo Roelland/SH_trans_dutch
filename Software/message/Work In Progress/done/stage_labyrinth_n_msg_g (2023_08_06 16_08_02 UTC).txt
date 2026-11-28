@@ -214,16 +214,16 @@ Er hangt een touw aan
 
 Trek je eraan?<SELECT-YES-OR-NO>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Nur der ohne Sünde ist,
-	kann dir hier helfen.
-	Ziehe fälschlicherweise am
-	Seil eines Kriminellen und 
-	deine Belohnung wird dir
-	auf die wunderlichste 
-	Weise zuteil werden.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Alleen de zondeloze
+	kan je hier helpen.
+	Trek je per ongeluk
+	aan het touw van een crimineel,
+	dan zal je beloning worden
+	geretourneerd in de vorm van
+	verwonderde vervreemding.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Hütet Euch jedoch vor der Strafe
-	gesendet, keine Proben<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Vrees echter,
+	de straf komt nader<SEPARATORB>
 ---------------
 Het heeft geen zin meer om
 	hieraan te trekken.<SEPARATORB>
