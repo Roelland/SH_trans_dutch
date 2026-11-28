@@ -1,0 +1,211 @@
+﻿--------------- strings=59 language=german
+---------------
+Ah...
+---------------
+Is daar... iemand?
+---------------
+Doe open.
+---------------
+Hallo?
+---------------
+Hou op.
+	Je stoort me.
+---------------
+Pfoe, godzijdank.
+	Eindelijk iemand gevonden.
+---------------
+Kun je de deur opendoen?
+---------------
+Nee.
+---------------
+Maar waarom?
+---------------
+Moet ik echt al je
+	vervelende vragen beantwoorden?
+---------------
+Ja.
+---------------
+O, dat wist ik niet.
+---------------
+Ik wil alleen zijn.
+	Andere mensen irriteren me alleen maar.
+---------------
+Ik wil gewoon een ander
+	menselijk gezicht zien.
+---------------
+Weet je wat er in deze
+	stad aan de hand is?
+---------------
+Er is hier niemand... alleen monsters.
+---------------
+Ja, dat weet ik.
+---------------
+Maar wat dan nog?
+---------------
+Het heeft niets met mij te maken.
+	Als hier niemand is, is er ook
+	niemand die me stoort.
+---------------
+Wil je alleen zijn in dit
+	gekkenhuis?
+---------------
+Ja, precies.
+---------------
+Maar hoe kun je zeggen dat het
+	deze stad is die gek is?
+---------------
+Misschien zijn wij
+	het wel die gek zijn?
+---------------
+Wij allebei, hopeloos gek...
+---------------
+Ben je nu tevreden?
+	Laat je me dan met rust?
+---------------
+Mijn naam is... Maria.
+	Hoe heet jij?
+---------------
+Ernest.
+---------------
+Hemingway?
+---------------
+Baldwin.
+---------------
+Ernest...
+	Ik kom terug.
+---------------
+Ernest, ben je daar?
+---------------
+Nee, blijkbaar niet...
+---------------
+Ik heb een <COLOR-GREEN>wit bord<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>acaciasleutel<COLOR-WHITE> gebruikt.<SEPARATORB>
+---------------
+Ik heb <COLOR-GREEN>lucifers<COLOR-WHITE>.<SEPARATORB>
+---------------
+Deze kalender is van tien jaar geleden.
+	Tien jaar geleden... november.<SEPARATORB>
+---------------
+Er ligt iets onder de stoel.
+
+Is dit een verjaardagskaart?
+
+<CENTER-PARAGRAPH><COLOR-BLUE>AAN MIJN LIEFSTE PAPA
+	FIJNE VERJAARDAG!
+	VAN AMY BALDWIN<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>verjaardagskaart
+	en het cadeau<COLOR-WHITE>.<SEPARATORB>
+---------------
+Er ligt hier een boek.
+	Het lijkt een plantenencyclopedie.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Acacia
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Een geslacht van groenblijvende
+	bomen van de mimosastam van de
+	vlinderbloemenfamilie. Zijn kleine
+	bloemen zijn geel of wit en groeien
+	in trossen. Veelvoorkomende soorten
+	zijn onder andere de "gomboom."
+
+<CENTER-PARAGRAPH><COLOR-BLUE>De Acaciaboom is een krachtig
+	symbool in vele religies over de
+	hele wereld. In het christendom
+	staat het voor eeuwig leven en
+	moraliteit.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>In het oude Egypte stond het voor
+	zuiverheid en wedergeboorte, terwijl
+	het in het oude Babylonië werd
+	beschouwd als de boom van de Godin
+	Ishtar en het was een symbool van
+	leven.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Het was ook een heilige boom voor de
+	oude Joden, die de heilige Ark des
+	Verbonds ervan bouwden en voor wie
+	het een vreedzame dood en een
+	verlossing van verdriet betekende.<SEPARATORB>
+---------------
+Er staat hier een klok.
+
+Hij is vast kapot.
+	De wijzers bewegen niet.<SEPARATORB>
+---------------
+Er staan geen bijzonder interessante
+	boeken in de kast.<SEPARATORB>
+---------------
+Er is niets interessants in
+	of boven de open haard.<SEPARATORB>
+---------------
+De kast staat vol met sprookjes
+	en andere kinderboeken.
+
+Ik weet zeker dat ik dit nooit heb
+	gelezen, maar het komt me
+	toch bekend voor.<SEPARATORB>
+---------------
+Een klein kinderbed.<SEPARATORB>
+---------------
+Er zit een pop op de stoel.
+
+Nu ik beter kijk, is hij heel vies.
+
+Wie hier ook woonde, moet echt
+	dol op dit ding zijn geweest.<SEPARATORB>
+---------------
+Er staan knuffels boven op de
+	kast. Niets bijzonders.
+
+O, is dit een teddybeer?
+
+Hij is niet zo goed gemaakt, maar
+	hij is toch wel schattig.
+
+Laura zou hem vast geweldig vinden.
+	Ze is dol op beren.
+
+"Laura?"
+
+Over wie heb ik het?<SEPARATORB>
+---------------
+Er staan knuffels op een rij.<SEPARATORB>
+---------------
+Er staat hier een kaars.<SEPARATORB>
+---------------
+Ik zie niets.
+	Had ik maar wat licht...<SEPARATORB>
+---------------
+Een brandende kaars geeft
+	hier wat licht.<SEPARATORB>
+---------------
+Er staat hier een houten kist.
+	Er is niets bijzonders aan.<SEPARATORB>
+---------------
+Er liggen stapels boeken op de vloer.
+	Niets erg interessants.
+
+Ik had toch nooit veel met
+	literatuur en filosofie.<SEPARATORB>
+---------------
+Het is een stapel rommel.
+	Er lijkt niets nuttigs
+	tussen te zitten.<SEPARATORB>
+---------------
+Het is een vaas en een leeuwenbeeld.
+	Daar heb ik nu niets aan.<SEPARATORB>
+---------------
+Er hangen schilderijen aan de muur.
+	Er is hier niets bijzonders.<SEPARATORB>
+---------------
+Hier kan ik niet door.
+	Er staat een muur in de weg.<SEPARATORB>
+---------------
+Geef het...
+---------------
+aan mijn papa...
+---------------
+Ik heb met een <COLOR-GREEN>lucifer<COLOR-WHITE>
+	de kaars aangestoken.<SEPARATORB>

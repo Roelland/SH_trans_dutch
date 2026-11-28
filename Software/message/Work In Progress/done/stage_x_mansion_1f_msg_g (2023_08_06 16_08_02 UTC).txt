@@ -1,0 +1,356 @@
+﻿--------------- strings=109 language=german
+---------------
+Ken jij een klein meisje
+	dat Amy heet?
+---------------
+Waarom vraag je me dat?
+---------------
+Deze brief, "AAN MIJN LIEFSTE
+	PAPA..." Hij is van een meisje dat
+	Amy Baldwin heet.
+---------------
+Ben jij "PAPA"?
+---------------
+Ja.
+---------------
+Waar heb je die gevonden?
+---------------
+Boven op zolder.
+---------------
+Oh...
+---------------
+Wat een dwaas...
+	Nu het te laat is,
+	begrijp ik eindelijk waarom.
+---------------
+Waarom ze daar was...
+---------------
+Waarom ze die lege envelop
+	vasthield toen ze... toen ze viel...
+---------------
+Ernest,
+	Amy... is ze...?
+---------------
+Het spijt me.
+	Het spijt me dat ik je eraan herinnerde.
+---------------
+Je hoeft je niet te verontschuldigen.
+	Je hebt me nergens aan herinnerd.
+---------------
+Ik ben het nooit vergeten...
+---------------
+Maria.
+---------------
+Sommige dingen vergeten we en
+	sommige dingen kunnen we nooit vergeten.
+---------------
+Het is vreemd... Ik weet niet welke
+	van de twee droeviger is.
+---------------
+Het is tien jaar geleden, maar toch...
+---------------
+Ernest... het spijt me.
+	Ik wist het niet...
+---------------
+Nee, het is goed.
+---------------
+Maria, die brief...
+---------------
+Ik laat hem hier.
+---------------
+Bedankt.
+---------------
+Maria?
+	Dan moet jij...
+---------------
+Daarom...
+	Daarom kon je me zien.
+---------------
+Huh?
+---------------
+Dan mag ik misschien ook
+	op een wonder hopen...
+---------------
+Wat bedoel je?
+---------------
+In het appartement hiernaast staat
+	een flesje met een witte vloeistof.
+---------------
+Ik weet niet precies waar,
+	maar ik weet dat het daar ergens is.
+---------------
+Ik moet het hebben.
+---------------
+Je... wilt dat ik het voor je haal?
+---------------
+Alsjeblieft...
+---------------
+Waarom haal je het niet zelf?
+---------------
+Als ik kon, geloof me, dan deed ik het.
+	Maar ik...
+---------------
+... Wit?
+---------------
+Ik doe de deur naar het
+	trappenhuis open.
+---------------
+Ernest, geloof je echt
+	dat het zal werken?
+---------------
+Ik weet het niet...
+---------------
+Nou, dat geeft niet. Ik vecht best
+	voor een onmogelijke zaak.
+---------------
+Het is in elk geval beter dan opgeven
+	en niets doen.
+---------------
+Maria... dank je.
+---------------
+Denk je dat wonderen echt
+	kunnen gebeuren?
+---------------
+Dit is Silent Hill.
+---------------
+Ja, misschien is dat juist het probleem.
+---------------
+Ach Maria... Je denkt te veel na.
+	Ik kom hier vandaan. Dit is mijn stad.
+---------------
+Dank je, Maria.
+---------------
+Dat is het enige wat ik niet
+	zelf kon halen.
+---------------
+Toen ik erachter kwam,
+	kon ik dit huis niet meer uit.
+---------------
+Zo lang...
+---------------
+Ja, maar zal...
+---------------
+Maria, de Goden zijn hier.
+---------------
+Dat weet jij ook.
+	Jij bent in deze stad geboren.
+---------------
+Ik weet niet of "God" het
+	juiste woord is.
+---------------
+Geloof jij in het Lot?
+---------------
+Niet echt.
+---------------
+Dan is het goed.
+---------------
+Ernest, mag ik dit openmaken?
+---------------
+Dit is een doodlopend stuk.
+	Hierachter is niets.
+---------------
+Dat weet ik.
+---------------
+Dus...
+	Wat als ik had gezegd dat ik
+	wel in het Lot geloofde?
+---------------
+Die James, dat is een slechte man.
+---------------
+James...
+---------------
+J, ja... dat weet ik...
+---------------
+Hij zoekt een jou
+	die jij niet bent.
+---------------
+Omdat hij aardig is?
+---------------
+Weet jij... iets?
+---------------
+Ja.
+	Maria, jij bent...
+---------------
+Hoe dan ook, dat denk jij maar.
+	Je weet eigenlijk helemaal niets.
+---------------
+Dat is goed.
+---------------
+Oké.
+---------------
+Ik heb een <COLOR-GREEN>plattegrond van de villa<COLOR-WHITE>.<SEPARATORB>
+---------------
+De open haard is dichtgetimmerd.
+	Er staat <COLOR-BLUE>"Niet gebruiken"<COLOR-WHITE> op.<SEPARATORB>
+---------------
+Om de een of andere reden staat er een
+	ladder in de open haard die omhoog gaat.
+
+Halverwege zie ik iets wat
+	op een gat lijkt.
+
+Klim je de ladder op?<SELECT-YES-OR-NO>
+---------------
+Ga je de ladder af?<SELECT-YES-OR-NO>
+---------------
+Er zit een vierkante uitsparing in het
+	midden van de grafsteen.
+
+En daarboven staat een zorgvuldig
+	uitgehakt grafschrift.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Met jou stierf de vreugde.
+	Alleen wanhoop en een toekomst
+	van zinloze morgens blijven over.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Maar ik zal nooit opgeven.
+	Eén, om je mooie glimlach
+	weer te zien.
+	Eén, om de zegen van
+	de goden af te smeken.
+	Ik wacht op die dag.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Als de borden alles bedekken,
+	Zal ook alle droefheid bedekt zijn
+	Maar tot mijn dromen
+	terugkeren naar de werkelijkheid,
+	Zal ik alle pijn
+	moeten slikken.
+
+Er zit een sleutel stevig vast in
+	de steen onder de uitsparing.
+
+Hoe ik het ook probeer, ik krijg
+	hem er niet uit.<SEPARATORB>
+---------------
+Het bord zit erin.
+
+Haal je het bord eruit?<SELECT-YES-OR-NO>
+---------------
+Het bord zit erin.
+
+De gaten in de borden overlappen
+	elkaar. Ik kan de andere kant
+	nog zien.
+
+Haal je het bord eruit?<SELECT-YES-OR-NO>
+---------------
+Er zitten drie borden in.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>"Verloren Herinneringen"
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb het sterkste vertrouwen - je
+	mag het zelfs geloof noemen - in het
+	wonder genaamd "Opstanding van de
+	Doden."
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Op de heuvel waar
+	het licht neerdaalde,
+	zong het Beest zijn lied.
+	Met woorden van bloed,
+	druppels mist en
+	het vat van de nacht,
+	werd het graf een open veld.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>De mensen huilden van angst en
+	vreugde bij de hereniging, maar mijn
+	geloof in de redding van Xuchilpaba
+	wankelde niet.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Er wordt ook over gesproken in de
+	oude legendes. De oorspronkelijke
+	aanbidders geloofden niet dat de
+	dood het einde was, maar dat het
+	simpelweg het pad was waarlangs de
+	overledene terugkeerde naar de
+	natuur. Ze geloofden ook dat het
+	proces omkeerbaar was.
+
+Onderaan de pagina staat iets
+	gedrukt.
+
+Heeft Ernest dit geschreven?
+	Wat zou het betekenen?
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Bloed = Rood,
+	Mist = Wit,
+	Nacht = Zwart<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>zwart bord<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>rood bord<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>acaciasleutel<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik krijg dit niet open.<SEPARATORB>
+---------------
+De luiken zijn dicht.
+	Hier kan ik niet door.<SEPARATORB>
+---------------
+Dood...<SEPARATORB>
+---------------
+Toen de drie borden elkaar
+	overlapten, kwam de sleutel los.<SEPARATORB>
+---------------
+Ik heb het <COLOR-GREEN>witte bord<COLOR-WHITE> eruit gehaald.<SEPARATORB>
+---------------
+Ik heb het <COLOR-GREEN>zwarte bord<COLOR-WHITE> eruit gehaald.<SEPARATORB>
+---------------
+Ik heb het <COLOR-GREEN>rode bord<COLOR-WHITE> eruit gehaald.<SEPARATORB>
+---------------
+<GLOBALYOFFSET-BOARDPUZZLE><SELECTABLE-TEXT>Zo erin doen.<SELECTABLE-TEXT>Kwartslag naar rechts, dan erin.<SELECTABLE-TEXT>Halve slag draaien, dan erin.<SELECTABLE-TEXT>Kwartslag naar links, dan erin.<SEPARATORB>
+---------------
+Ik heb het <COLOR-GREEN>witte bord<COLOR-WHITE>
+	in het gat gedaan.<SEPARATORB>
+---------------
+Ik heb het <COLOR-GREEN>zwarte bord<COLOR-WHITE>
+	in het gat gedaan.<SEPARATORB>
+---------------
+Ik heb het <COLOR-GREEN>rode bord<COLOR-WHITE>
+	in het gat gedaan.<SEPARATORB>
+---------------
+Gewoon een rij servies.
+	Daar heb ik niets mee te maken.<SEPARATORB>
+---------------
+Er zit niets in.
+	Jammer...<SEPARATORB>
+---------------
+Het is een schilderij van bloemen.<SEPARATORB>
+---------------
+Het is een stilleven.<SEPARATORB>
+---------------
+Het is een wereldbol.
+	Daar heb ik niets aan.<SEPARATORB>
+---------------
+Ik heb geen reden om te bellen.<SEPARATORB>
+---------------
+Een vitrine met siervaatwerk.
+	Niet erg interessant.<SEPARATORB>
+---------------
+Hier staan een dweil en een emmer.
+	Ik heb toch geen zin
+	om schoon te maken.<SEPARATORB>
+---------------
+Hier is niets wat ik nu kan gebruiken.<SEPARATORB>
+---------------
+Hier kan ik niet door.
+	Er staat een muur in de weg.<SEPARATORB>
+---------------
+De boekenkast staat vol met
+	complete reeksen
+	moeilijk uitziende boeken.
+
+Daar heb ik geen interesse in.<SEPARATORB>
+---------------
+Er staat hier een klok, maar hij
+	loopt niet meer.
+
+Hier heb ik niets aan.<SEPARATORB>
+---------------
+Er liggen boeken op het bureau.
+	Niets ziet er erg interessant uit.<SEPARATORB>
+---------------
+Amy's cadeau voor haar vader, Ernest.
+	Gevonden bij de verjaardagskaart.
+
+Ik laat dit maar hier.<SEPARATORB>

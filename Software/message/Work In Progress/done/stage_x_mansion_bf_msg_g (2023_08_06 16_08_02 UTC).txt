@@ -1,0 +1,11 @@
+﻿--------------- strings=2 language=german
+---------------
+Er ligt een soort plaat op
+	de vloer.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Amy Baldwin
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>God hield te veel van haar.
+	Zeven jaar was niet genoeg.<SEPARATORB>
+---------------
+<COLOR-BLUE>BLIJF UIT HET SPOOKHUIS<SEPARATORB>

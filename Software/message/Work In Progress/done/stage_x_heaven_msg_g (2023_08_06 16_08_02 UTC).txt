@@ -1,0 +1,54 @@
+﻿--------------- strings=17 language=german
+---------------
+Ja.
+---------------
+Nee.
+---------------
+Toen ik wakker werd,
+	was ik helemaal alleen.
+---------------
+Iedereen is weg...
+	Komt dat door die monsters?
+---------------
+Wat moet ik nu doen?
+---------------
+Vechten en blijven leven?
+---------------
+Of krijgen die monsters me te pakken?
+---------------
+Ik heb geen enkele reden om
+	verder te leven, maar...
+---------------
+Maar ik ben bang om dood te gaan.
+	Ik ben zo bang voor pijn.
+---------------
+Moet ik... vluchten?
+---------------
+Ik wil iemand vinden.
+	Ik ben niet graag alleen...
+---------------
+Maar... maar leeft er nog
+	wel iemand?
+---------------
+Ik heb een <COLOR-GREEN>Chinees hakmes<COLOR-WHITE>.<SEPARATORB>
+---------------
+Is er geen ander wapen dan dit
+	pistool? Ik voel me niet zo zeker
+	met alleen dit.<SEPARATORB>
+---------------
+Het zit op slot.
+
+Iemand heeft kauwgom in het
+	slot gestopt. Van deze kant krijg
+	ik het niet open.<SEPARATORB>
+---------------
+<COLOR-BLUE>Heaven's Night
+
+De naam van deze zaak.<SEPARATORB>
+---------------
+<TEXT-POS-120>Dit extra scenario is geschreven
+	als aanvulling op het hoofdspel.
+	We raden aan het pas te spelen
+	nadat je het hoofdspel hebt uitgespeeld.
+	
+	Wil je het spelen?

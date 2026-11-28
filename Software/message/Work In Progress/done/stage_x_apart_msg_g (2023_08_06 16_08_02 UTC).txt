@@ -1,0 +1,41 @@
+﻿--------------- strings=8 language=german
+---------------
+Hierlangs kom ik bij de steeg
+	die naar het park loopt.
+
+Maar eerst moet ik mijn belofte
+	aan Ernest nakomen.<SEPARATORB>
+---------------
+Er staat iets op het bureau geschreven.
+
+Maar het is te donker om te lezen.<SEPARATORB>
+---------------
+Vanuit het raam kan ik het
+	appartement hiernaast zien.<SEPARATORB>
+---------------
+Het zit op slot.
+
+Er zit een briefje op de deur geplakt.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Lieve Tim,
+	Ik moet een boodschap doen, dus
+	ik ga even weg.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb de huissleutel bij oom
+	David achtergelaten. (Je weet
+	waar hij woont, toch? De sleutel
+	ligt in de kamer bij de trap op
+	de eerste verdieping.)
+	Ik ben zo snel mogelijk terug, dus
+	pas alsjeblieft op het huis
+	terwijl ik weg ben.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>plattegrond van het
+	appartementencomplex<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>witte vloeistof<COLOR-WHITE>.<SEPARATORB>
+---------------
+Het is een kluis.
+	Maar ik weet niet hoe ik hem open krijg.<SEPARATORB>
+---------------
+Walgelijk...<SEPARATORB>

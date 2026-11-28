@@ -1,13 +1,13 @@
 ﻿--------------- strings=6 language=german
 ---------------
-James ... 
+James...
 ---------------
-Mary? 
+Mary?
 ---------------
-Nein... Sie sind es nicht.
+Nee... je bent het niet.
 ---------------
-Sehe ich wie deine Freundin aus?
+Lijk ik op je vriendinnetje?
 ---------------
-Ich ... heiße Maria.
+Mijn naam... is Maria.
 ---------------
-Ich kann hier nichts machen. <SEPARATORB>
+Er is hier niets voor mij te doen.<SEPARATORB>
