@@ -1,0 +1,31 @@
+﻿--------------- strings=10 language=german
+---------------
+Mary...
+	Ben je echt in deze stad?
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Als je Mary echt wilt zien,
+	kun je maar beter doodgaan.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Maar James, misschien ga je wel
+	naar een andere plek dan Mary.<SEPARATORB>
+---------------
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Hier was een GAT.
+	En nu is het weg.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>hyper-spuitbus<COLOR-WHITE>.<SEPARATORB>
+---------------
+Er ligt hier een kaart.<SEPARATORB>
+---------------
+Er ligt een briefje op de bank.
+
+<COLOR-BLUE>Ik wacht in "BAR Neely's"<SEPARATORB>
+---------------
+Er ligt hier een kaart.<SEPARATORB>
+---------------
+Wat is dat symbool aan het eind van
+	Martin Street?<SEPARATORB>
+---------------
+Ik heb het op mijn eigen kaart
+	gekopieerd.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>blauwe edelsteen<COLOR-WHITE>.<SEPARATORB>

@@ -1,0 +1,80 @@
+﻿--------------- strings=30 language=german
+---------------
+Ik kwam van deze weg vandaan.
+	Het heeft geen zin om terug te gaan.<SEPARATORB>
+---------------
+Met de auto kom ik niet verder.
+	Dan maar lopen...<SEPARATORB>
+---------------
+Er ligt een kaart in de auto.
+	Die kan ik beter meenemen.<SEPARATORB>
+---------------
+Verder is er niets de moeite waard.<SEPARATORB>
+---------------
+Er ligt niets op de
+	passagiersstoel.<SEPARATORB>
+---------------
+Er ligt niets op de
+	passagiersstoel.
+
+De kaart ligt op de bestuurdersstoel.<SEPARATORB>
+---------------
+Mary...
+	Ben je echt in deze stad?
+---------------
+In mijn slapeloze dromen,
+	zie ik die stad.
+---------------
+Silent Hill.
+---------------
+Je beloofde dat je me er ooit weer
+	mee naartoe zou nemen.
+---------------
+Maar je hebt het nooit gedaan.
+---------------
+Ik ben daar nu alleen...
+---------------
+Op onze "speciale plek..."
+---------------
+Wachtend op jou...
+---------------
+Ik kreeg een brief.
+---------------
+Op de envelop stond
+	"Mary."
+---------------
+De naam van mijn vrouw...
+---------------
+Het is belachelijk...
+	Het kan gewoon niet waar zijn...
+---------------
+Dat blijf ik mezelf maar voorhouden...
+---------------
+Een dood iemand kan geen brief schrijven.
+---------------
+Mary is drie jaar geleden gestorven
+	aan die verdomde ziekte.
+---------------
+Waarom zoek ik haar dan?
+---------------
+Onze "speciale plek..."
+	Wat zou ze bedoelen?
+---------------
+Deze hele stad was onze
+	speciale plek.
+---------------
+Bedoelt ze het park
+	aan het meer?
+---------------
+We hebben er de hele dag doorgebracht.
+	Met z'n tweeën, starend naar
+	het water.
+---------------
+Zou Mary daar echt zijn?
+---------------
+Leeft ze echt... wacht ze op mij?
+---------------
+Ik heb een <COLOR-GREEN>plattegrond van Silent Hill<COLOR-WHITE>.<SEPARATORB>
+---------------
+Je moet eens iets aan die
+	hoest doen...

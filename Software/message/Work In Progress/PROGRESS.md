@@ -99,3 +99,7 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 **2026-11-28 — step 3, hotel/labyrinth/Eddie group done (hotel_fire, labyrinth_w, eddie_boss, delusion_2, delusion_3, bowling):** Eddie "ik heb een... een mens gedood..." (verb was missing), "Het is hier zo heet als de hel.", spiral key "gebruikt" restored, "Dood Door Spietsen", long lines wrapped.
 
 **2026-11-28 — step 3, last group done (forest, heaven_night, common, config_pc, result) → language review of the done folder COMPLETE (35/35):** result_msg header was German ("SPIEL-ERGEBNIS" → ＳＰＥＬＲＥＳＵＬＴＡＡＴ), config_pc "Run/Guard" was "Uitvoeren/Bewaken", key names Escape/Return restored, "skull" line synced between forest and common. Next: step 4 (in-game test), then the untranslated files.
+
+## Translating the remaining files (group 1: start + town)
+
+**2026-11-28 — group 1a translated and moved to done/: stage_observation, stage_toilet, stage_town_east.** Draft translated, every line reviewed/rewritten and approved by Roel; inscription town_east #32 translated by Roel. Shared text (Mary's letter opening, memos, swamp monument) taken over from existing translations.

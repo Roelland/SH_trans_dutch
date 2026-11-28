@@ -1,0 +1,197 @@
+﻿--------------- strings=34 language=german
+---------------
+Er is geen reden om terug te gaan.
+	Ik ga Mary zoeken...<SEPARATORB>
+---------------
+De weg is versperd.
+	Langs deze kant kan ik niet verder.
+
+Zo kom ik niet bij het park.
+	Ik moet een andere weg zoeken.<SEPARATORB>
+---------------
+Er is een stuk van de weg
+	ingestort. Zo kan ik niet verder.
+
+Zo kom ik niet bij het park.
+	Ik moet een andere weg zoeken.<SEPARATORB>
+---------------
+Dood... Zou het dat wezen
+	geweest zijn?
+
+Wat is er aan de hand in deze stad?<SEPARATORB>
+---------------
+Er staat iets op geschreven.
+
+Jammer dat ik het niet kan lezen,
+	het oppervlak is weggesleten.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Overblijfsels van <HIDDEN-TEXT>XXXX<HIDDEN-TEXT> Moeras
+
+<CENTER-PARAGRAPH><COLOR-BLUE>De <HIDDEN-TEXT>x met<HIDDEN-TEXT>er grond rondom
+	dit monume<HIDDEN-TEXT>nt<HIDDEN-TEXT> was oorspronkelijk
+	een moeras, maar werd later
+	ged<HIDDEN-TEXT>emp<HIDDEN-TEXT>t.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Van oud<HIDDEN-TEXT>sher ha<HIDDEN-TEXT>d h<HIDDEN-TEXT>et moera<HIDDEN-TEXT>s de
+	bijnaam Bloedmoeras, omdat de
+	<HIDDEN-TEXT>beul<HIDDEN-TEXT>en het water waarmee ze hun
+	ex<HIDDEN-TEXT>ecutiewerkt<HIDDEN-TEXT>uigen wasten
+	hierin loosden.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Misschien is het o<HIDDEN-TEXT>m die reden
+	d<HIDDEN-TEXT>at veel mensen beweren in de
+	om<HIDDEN-TEXT>geving<HIDDEN-TEXT> geesten te h<HIDDEN-TEXT>ebben<HIDDEN-TEXT>
+	gezien.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Overblijfsels van <HIDDEN-TEXT>XXXX<HIDDEN-TEXT> Moeras
+
+<CENTER-PARAGRAPH><COLOR-BLUE>De <HIDDEN-TEXT>x met<HIDDEN-TEXT>er grond rondom
+	dit monume<HIDDEN-TEXT>nt<HIDDEN-TEXT> was oorspronkelijk
+	een moeras, maar werd later
+	ged<HIDDEN-TEXT>emp<HIDDEN-TEXT>t.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Van oud<HIDDEN-TEXT>sher ha<HIDDEN-TEXT>d h<HIDDEN-TEXT>et moera<HIDDEN-TEXT>s de
+	bijnaam Bloedmoeras, omdat de
+	<HIDDEN-TEXT>beul<HIDDEN-TEXT>en het water waarmee ze hun
+	ex<HIDDEN-TEXT>ecutiewerkt<HIDDEN-TEXT>uigen wasten
+	hierin loosden.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Misschien is het o<HIDDEN-TEXT>m die reden
+	d<HIDDEN-TEXT>at veel mensen beweren in de
+	om<HIDDEN-TEXT>geving<HIDDEN-TEXT> geesten te h<HIDDEN-TEXT>ebben<HIDDEN-TEXT>
+	gezien.<SEPARATORB>
+---------------
+Ik kan nu niet vluchten.
+
+Het is gevaarlijk om dit monster
+	mijn rug toe te keren.<SEPARATORB>
+---------------
+Oh...
+---------------
+Is het dood?
+	Wat is het in godsnaam?
+---------------
+Het is geen mens...
+---------------
+O ja.
+---------------
+Is dit ding kapot?
+---------------
+Ja.......... Ik b........r...
+	Kom naar .....................s...
+---------------
+...............acht o................
+---------------
+.............eb je m.............
+---------------
+Jam.......
+---------------
+Wat is...
+---------------
+Ik kan het maar beter meenemen.
+	Misschien heb ik het nodig.
+---------------
+Ik heb de <COLOR-GREEN>sleutel van het
+	appartementshek<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>sleutel van het appartementshek<COLOR-WHITE>
+	gebruikt.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik ga alles opschrijven wat ik tot
+	nu toe heb geleerd. Misschien zal
+	dat jou op de een of andere manier
+	helpen.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Als je dit leest,
+	betekent het waarschijnlijk dat ik
+	al dood ben.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik zag die demonen. Ze waren er,
+	dat weet ik zeker. Maar mijn vriend
+	zegt dat hij niets heeft gezien.
+	Als dat waar is, betekent dit dan
+	dat wat ik zag een illusie was?
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Maar of die demon die mensen at nu
+	echt was, of slechts een soort
+	hallucinatie die mijn geest heeft
+	verzonnen: één ding weet ik zeker,
+	ik ben alle hoop voorbij.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Het lijkt erop dat ze worden
+	aangetrokken door licht. Daarom zijn
+	mensen die licht nodig hebben hun
+	natuurlijke prooi. Ze reageren ook
+	sterk op geluid.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Als je wilt blijven leven, kun je
+	beter gewoon in het donker gaan
+	zitten en stil blijven. Maar zelfs
+	dat zal je waarschijnlijk niet
+	redden.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Als je ze wilt bevechten, is het
+	belangrijkste dat je rustig blijft.
+	Het is gevaarlijk om een wapen af
+	te vuren als je gek bent van angst.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Richt goed en haal dan de trekker
+	over. En vergeet niet ze af te
+	maken. Ik denk dat je de meeste van
+	die wezens kunt doden, ook al zijn
+	ze taaier dan mensen.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Ren weg.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Ren weg! Ren weg! Ren weg! 
+	Ren weg! Ren weg! Ren weg! 
+	Ren weg! Ren weg! Ren weg! <SEPARATORB>
+---------------
+Er ligt een notitieblok op de grond.<SEPARATORB>
+---------------
+Er ligt een gescheurde notitiepagina
+	op de grond.<SEPARATORB>
+---------------
+Zijn deze sporen... bloed!?
+---------------
+Die schaduw van net...
+---------------
+Die schaduw van net laat me niet los.
+	Wat was dat?<SEPARATORB>
+---------------
+<COLOR-BLUE>De deur die duisternis ontwaakt,
+	opent zijn weg naar nachtmerries.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Of misschien ben je een dwaas.
+	De waarheid verraadt mensen meestal.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Een deel van die afgrond ligt in
+	het oude Genootschap.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>De sleutel van het Genootschap
+	ligt in het park.
+	Aan de voet van de biddende
+	vrouw, in de grond,
+	in een kist.
+	Om die te openen heb ik een
+	moersleutel nodig.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Mijn patiënt heeft het daar
+	begraven. Ik wist het, maar deed
+	niets. Het maakte me onrustig om
+	zoiets in de buurt te hebben.
+	Ik zocht niet naar de waarheid,
+	ik zocht naar rust.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik zag dat ding ook.
+	Ik vluchtte, maar het museum
+	was ook verzegeld.
+	Nu durft niemand nog in de buurt
+	van die plek te komen.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Als je nog steeds niet wilt
+	stoppen, James,
+	dan bid ik tot de Heer om genade
+	voor je eeuwige ziel.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>moersleutel<COLOR-WHITE>.<SEPARATORB>
