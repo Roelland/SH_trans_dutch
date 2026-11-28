@@ -1,22 +1,22 @@
 ﻿--------------- strings=252 language=german
 ---------------
-Gebruik
+Gebruiken
 ---------------
 Herladen
 ---------------
 Volume aanpassen
 ---------------
-Knop
+Aan/uit
 ---------------
 Aan
 ---------------
 Uit
 ---------------
-Onderzoek
+Onderzoeken
 ---------------
-Gebruiken
+Uitrusten
 ---------------
-Weg doen 
+Afleggen
 ---------------
 Optie
 ---------------
@@ -28,13 +28,13 @@ Status
 ---------------
 Uitrusting
 ---------------
-Bevel
+Acties
 ---------------
 Combineren
 ---------------
 Ik kan dit hier niet gebruiken.<SEPARATORB>
 ---------------
-Dit heeft geen nut.<SEPARATORB>
+Dit alleen heeft geen nut.<SEPARATORB>
 ---------------
 Deze combinatie is niet logisch.<SEPARATORB>
 ---------------
@@ -42,24 +42,23 @@ O<XOFFSET-01>p <XOFFSET-03>d<XOFFSET-01>e <XOFFSET-03>p<XOFFSET-01>l<XOFFSET-01>
 ---------------
 Gezondheidsdrankje(s)
 ---------------
-Herstelt energie door voeding. 
-	Milde herstelling.
+Herstelt energie door voeding.
+	Het effect is vrij mild.
 ---------------
-EHBO-koffer
+EHBO-koffer(s)
 ---------------
 Herstelt energie door wondverzorging.
-	Gemiddelde herstelling.
+	Het effect is matig.
 ---------------
 Ampul(len)
 ---------------
-Herstelt energy door pijnmedicatie
-	Sterke herstelling. 
+Herstelt energie door pijnstilling.
+	Het effect is krachtig.
 ---------------
 Pistool
 ---------------
-Een vol magazijn houd 10 kogels.
-	Licht handpistool, weinig tegenslag
-	en gemakkelijk te gebruiken.
+Een vol magazijn bevat 10 kogels. Licht pistool.
+	Weinig stopkracht, maar makkelijk te gebruiken.
 ---------------
 Pistoolmunitie
 ---------------
@@ -67,9 +66,8 @@ Kogels voor een pistool.
 ---------------
 Shotgun
 ---------------
-Max. 6 patronen. Zwaar in de hand,
-	maar schiet op meerdere vijanden
-	tegelijkertijd. 
+Max. 6 patronen. Lastig te gebruiken,
+	maar raakt meerdere vijanden tegelijk.
 ---------------
 Shotgunmunitie
 ---------------
@@ -77,12 +75,12 @@ Hagelpatronen voor een shotgun.
 ---------------
 Jachtgeweer
 ---------------
-Max. 4 patronen. Veel tussentijd tussen 
-	de schoten, maar is zeer krachtig. 
+Max. 4 patronen. Lange tijd tussen de schoten,
+	maar elk schot is zeer krachtig.
 ---------------
 Jachtgeweermunitie
 ---------------
-Patronen voor jachtgeweer. 
+Munitie voor een jachtgeweer.
 ---------------
 Revolver 
 ---------------
@@ -95,23 +93,23 @@ Patronen voor de revolver.
 ---------------
 Hyper-spuitbus 
 ---------------
-Vreemde spuitbus.
-	Werkingen zijn onbekend.
+Verdachte spuitbus.
+	De werking is onbekend.
 ---------------
 Houten plank
 ---------------
-Houten plank met een roestige spijker op het eind. 
-	Niet krachtig, maar gemakkelijk om te gebruiken. 
+Houten plank met spijkers aan één kant.
+	Niet erg krachtig, maar makkelijk te gebruiken.
 ---------------
 Stalen pijp
 ---------------
-Een pijp van één meter lang. 
-	Niet erg destructief, maar met een brede reikwijdte.
+Stalen pijp van een meter lang.
+	Niet erg verwoestend, maar groot bereik.
 ---------------
 Groot mes
 ---------------
-Een enorm wapen, gedragen door Pyramid Head. 
-	Lastig om te gebruik, maar zeer dodelijk.
+Enorm wapen, gehanteerd door Piramidekop.
+	Lastig te gebruiken, maar dodelijk.
 ---------------
 Kettingzaag
 ---------------
@@ -120,18 +118,18 @@ Benzine-aangedreven kettingzaag.
 ---------------
 Chinees hakmes 
 ---------------
-Vierkantig mes. 
-	Lelijk, maar krachtig en gemakkelijk om te gebruiken. 
+Mes met een vierkant lemmet.
+	Lelijk, maar krachtig en makkelijk te gebruiken.
 ---------------
 Zaklamp
 ---------------
-AAN/UIT schakelaar.
-	Op dit moment in borstzak. 
+Met één druk AAN/UIT.
+	Zit nu in mijn borstzak.
 ---------------
 Radio
 ---------------
-Kleine, draagbare radio. 
-	Het ruist als monsters in de buurt zijn.
+Kleine, draagbare radio.
+	Ruist als er monsters in de buurt zijn.
 ---------------
 Foto van Mary
 ---------------
@@ -139,106 +137,109 @@ Een foto van haar toen ze nog gezond was.
 ---------------
 Brief van Mary
 ---------------
-Het is absoluut Mary's naam met haar
-	handschrift op de envelop.
+Dat is zonder twijfel Mary's naam, in haar eigen
+	handschrift, op de voorkant van de envelop.
 ---------------
 Laura's brief
 ---------------
-Brief, waarschijnlijk gegeven aan Laura door Mary. 
+Brief die Mary aan Laura zou hebben gegeven.
 ---------------
 Videoband
 ---------------
-Een videoband die ik drie jaar geleden was vergeten in het hotel. 
+Videoband die ik drie jaar geleden in het
+	hotel heb laten liggen.
 ---------------
 Angela's mes
 ---------------
 Het mes van Angela. Ik ben niet van
-	plan om dit wapen te gebruiken.
+	plan om dit als wapen te gebruiken.
 ---------------
 Hondensleutel
 ---------------
-Gevonden in een hondenhuis.
-	Geen idee waar ik het kan gebruiken.
+Gevonden in een hondenhok.
+	Geen idee waar ik hem kan gebruiken.
 ---------------
 Sleutel van het appartementshek
 ---------------
-Een oude sleutel die ik heb gevonden op straat.
+Een oude sleutel die ik in de stad heb gevonden.
 ---------------
 Sleutel van kamer 202
 ---------------
-"202" staat geschreven op de sleutel.
+"202" staat bovenop de sleutel.
 	Gevonden in kamer 208.
 ---------------
 Kloksleutel
 ---------------
-Er zit een kleine klok op het uiteinde van de sleutel.
-	Het zat in een gat van de muur in kamer 202.
+Aan het uiteinde zit een klein klokje.
+	Het zat in een gat in de muur van kamer 202.
 ---------------
 Sleutel van de binnenplaats
 ---------------
-Deursleutel die leid naar de westzijde-trap
-	van de binnenplaats. 
+Sleutel van de deur tussen de gang bij het
+	westelijke trappenhuis en de binnenplaats.
 ---------------
 Brandtrapsleutel
 ---------------
-Deze sleutel opent de deur naar de brandtrap
-	in de gang. Gevonden op de derde verdieping.
+Sleutel van de deur van de gang naar de
+	brandtrap. Lag op de gang van de 3e verdieping.
 ---------------
 Sleutel van Lyne's huis
 ---------------
-Gevonden in het muntenpuzzel bureau. 
+Het lag in het bureau met de muntenpuzzel.
 	Op het label staat "Lyne."
 ---------------
 Sleutel van het trappenhuis
 ---------------
-De sleutel voor de deur naar het westelijke  
-	trappenhuis van het appartement.
+Sleutel van de deur tussen de gang van de
+	westvleugel en het trappenhuis.
 ---------------
 Sleutel van de onderzoekskamer
 ---------------
 "Onderzoekskamer" staat op het label.
-	Gevonden in de dokters jaszak 
-	in de mannen kleedkamer.
+	Gevonden in de zak van de witte doktersjas
+	in de kleedkamer voor mannen.
 ---------------
 Daksleutel
 ---------------
-Sleutel voor toegang tot het dak.
-	Gevonden op de 3e verdieping waar Maria ligt te rusten.
+Sleutel van het dak van de kantoorvleugel.
+	Lag in de kamer op de 3e verdieping
+	waar Maria rust.
 ---------------
 "Paarse Stier"-sleutel
 ---------------
-Op de sleutel staat een paarse stier getekend. 
-	Gevonden op het bureau van documenatiekamer. 
+Er staat een paarse stier op getekend.
+	Lag op het bureau in de archiefkamer.
 ---------------
 "Lapis-Oog"-sleutel
 ---------------
-Een oog is uitgesneden aan de bovenkant van de sleutel. 
-	De iris is gemaakt van een lapis lazuli.
+Bovenop de sleutel is een oog uitgesneden.
+	De iris is van lapis lazuli.
 ---------------
 Liftsleutel
 ---------------
-"Lift voor Patiëntenafdeling" staat op het label. 
-	Gevonden in het afvoerputje.
+"Lift patiëntenvleugel" staat op het label.
+	Het zat vast in de afvoer van het bad.
 ---------------
 Sleutel van de kelderberging
 ---------------
-Het zat in de muur met dat vreemde schilderij. 
-	Het is de keldersleutel van het ziekenhuis opslagruimte.
+Het zat in de muur met dat vreemde schilderij.
+	Het is de sleutel van de berging in
+	de kelder van het ziekenhuis.
 ---------------
 Sleutel van de ziekenhuislobby
 ---------------
-Gevonden in het bureau van de directie.
-	Sleutels van de ziekenhuis balie.
+Gevonden in het kantoor van de directeur.
+	Sleutel van de lobby van het ziekenhuis.
 ---------------
 Oude bronzen sleutel
 ---------------
-Antieke bronzen sleutel. Het lag verborgen
-	achter een standbeeld in het park.
+Antieke bronzen sleutel. Lag verborgen achter
+	een van de beelden op een rij in het park.
 ---------------
 Sleutel met spiraaltekst
 ---------------
-Sleutel met een slanke, 8 cm lange cilinder eraan vast.
-	De cilinder is gegraveerd met een spiraalvormig schrift.
+Sleutel met een slanke cilinder van 8 cm.
+	In de cilinder is spiraalschrift gegraveerd.
 ---------------
 Sleutel van de Vervolgden
 ---------------
@@ -252,8 +253,8 @@ De sleutel van kamer 312 in het hotel.
 ---------------
 Sleutel van hotelkamer 204
 ---------------
-Sleutel van kamer 204
-	Gevonden in de koffer bij de garderobe.
+Sleutel van kamer 204.
+	Uit de koffer in de garderobe gehaald.
 ---------------
 Sleutel van de personeelslift
 ---------------
@@ -262,24 +263,24 @@ Een label met daarop "Personeelslift."
 ---------------
 Barsleutel
 ---------------
-Sleutel de ondergrondse hotelbar die naar de lang leidt. 
-	Gevonden in de stookruimte. 
+Sleutel van de deur tussen de ondergrondse
+	hotelbar en de gang. Gevonden in de stookruimte.
 ---------------
 "Vis"-sleutel
 ---------------
-Sleutel met vis-vormige sleutelhanger. 
-	Het lag op een tafel in het restaurant. 
+Sleutel met een visvormige sleutelhanger.
+	Het lag op een tafel in het restaurant.
 ---------------
 Sleutel van het hoteltrappenhuis
 ---------------
-Deursleutel van de trap naar 
-	de hal op de 3e verdieping. 
-	Het was verborgen in de grote muziekdoos in de lobby.
+Sleutel van de deur tussen het trappenhuis
+	en de gang op de 3e verdieping. Lag verstopt
+	in de grote muziekdoos in de lobby.
 ---------------
 Sixpack frisdrank
 ---------------
-Zware sixpack met bedorven frisdrank.  
-	Het lag in de gang van de 1ste verdieping. 
+Een zware sixpack frisdrank, over de datum.
+	Lag in de gang op de 1e verdieping.
 ---------------
 Munt [Slang]
 ---------------

@@ -6,7 +6,7 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 
 | # | File | Words | Priority / risk | 1. Auto-check | 2. Glossary & sync | 3. Language review | 4. In-game test | Notes |
 |---|------|------:|-----------------|:---:|:---:|:---:|:---:|-------|
-| 1 | item_x_msg | 2474 | **high** — Put on shelf (small font), item names = glossary | - | ok | - | - | string 20 'Put on shelf' was missing; inserted 'Op de plank leggen' — test in game |
+| 1 | item_x_msg | 2474 | **high** — Put on shelf (small font), item names = glossary | - | ok | part 1/2 | - | string 20 'Put on shelf' was missing; inserted 'Op de plank leggen' — test in game |
 | 2 | letter_msg | 460 | **high** — TEXT-POS, keep in sync with w1/w2 | - | ok | - | - |  |
 | 3 | letter_w1_msg | 457 | **high** — TEXT-POS, keep in sync | - | ok | - | - |  |
 | 4 | letter_w2_msg | 10 | **high** — TEXT-POS, keep in sync | - | ok | - | - |  |
@@ -75,3 +75,5 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 **2026-11-28 — step 3, memo_x part 2 (strings 41–80):** puzzle text fixed (#80 counterfeiter = "biljetten namaken", #55 lengtes, #68/#69 box-code notes, #73 Vrouwe van de Deur / Brug van Draad), #60 "begane grond" (US first floor — check in game), stray '.' after SEPARATORB in #75 removed, HIDDEN-TEXT re-paired in #50/#78, long lines rewrapped to ≤38 chars; synced to e1f, e2f, w2f, apart_out, hospital_1f_f.
 
 **2026-11-28 — step 3, memo_x part 3 (strings 81–115) → memo_x language review done:** floors follow the game literally (#60 back to "eerste verdieping", rule in GLOSSARY), #97 "old society" = Historisch Genootschap + moersleutel, #96 Nietzsche quote, #113 "borden" (puzzle items), #81 "treden", grammar fixes, long lines rewrapped; synced to w2f, hospital_1f_f, hospital_1fe_b, hospital_2f_b. In-game: check page heights of rewrapped memos at 4:3.
+
+**2026-11-28 — step 3, item_x part 1 (strings 1–119):** menu terms (Gebruiken/Uitrusten/Afleggen/Onderzoeken/Acties), 48 descriptions fixed or shortened to ≤52 chars × 3 lines, Piramidekop, patiëntenvleugel as fixed term (also memo_x, hospital_1f_f).

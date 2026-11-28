@@ -464,7 +464,7 @@ Er is nog iets bijgeschreven.
 	uitdrukken met 4 cijfers.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Hoe dan ook, moet de deurcode naar 
-	de Patiëntenafdeling echt zo vaak
+	de patiëntenvleugel echt zo vaak
 	worden veranderd?<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>ik ken het geheim ik geef hen

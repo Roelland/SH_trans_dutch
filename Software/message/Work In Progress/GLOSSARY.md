@@ -97,6 +97,9 @@ All decisions below were made by Roel and applied on 2026-11-28.
 | flashlight | zaklamp |
 | ammo | munitie |
 | Lady (riddles) | Dame |
+| Patient Wing (hospital) | patiëntenvleugel |
+| Inventory menu: Use / Equip / Unequip / Examine / Combine / Command | Gebruiken / Uitrusten / Afleggen / Onderzoeken / Combineren / Acties |
+| Item descriptions | max **52 characters per line, 3 lines** (same as English) |
 
 ## 5. Text that appears in several files — master copy
 
