@@ -1,9 +1,10 @@
 ﻿--------------- strings=7 language=german
 ---------------
-Is het kapot? Ik druk op de knoppen,
+Is hij kapot? Ik druk op de knoppen,
 	maar de lift reageert niet.<SEPARATORB>
 ---------------
-Ik gebruikte de <COLOR-GREEN>sleutel van de ziekenhuislobby<COLOR-WHITE>.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel van de ziekenhuislobby<COLOR-WHITE>
+	gebruikt.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>sleutel van de ziekenhuislobby<COLOR-WHITE> gekregen.<SEPARATORB>
 ---------------
@@ -20,11 +21,11 @@ Ik heb ze op mijn kaart gekopieerd.<SEPARATORB>
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Volg de kaart.
 	Er is een brief en een moersleutel.<SEPARATORB>
 ---------------
-Er is hier een oud boek over de
+Er ligt hier een oud boek over de
 	geschiedenis van Silent Hill.<SEPARATORB>
 ---------------
 Boeken over geneeskunde, de stad
-	en de regio staan hier opgesteld.
+	en de regio staan hier op een rij.
 
-Ik heb niet de tijd om
-	hier te staan lezen.<SEPARATORB>
+Ik heb geen tijd om dat
+	allemaal te gaan staan lezen.<SEPARATORB>

@@ -3,14 +3,14 @@
 Er is iets dat lijkt op
 	een koelkast.
 
-Wil je het openen?<SELECT-YES-OR-NO>
+Doe je hem open?<SELECT-YES-OR-NO>
 ---------------
-Er zit niets in de koelkast.
-	Er komt een afschuwelijke geur
-	van binnen.<SEPARATORB>
+Er zit niets meer in de koelkast.
+	Er komt een afschuwelijke
+	stank uit.<SEPARATORB>
 ---------------
 Het lukt niet. De deur is te
-	zwaar om zelf te openen.<SEPARATORB>
+	zwaar om alleen open te krijgen.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>batterij<COLOR-WHITE> gekregen.<SEPARATORB>
 ---------------
@@ -18,17 +18,18 @@ Ik heb de <COLOR-GREEN>sleutel van de kelderberging<COLOR-WHITE> gekregen.<SEPAR
 ---------------
 Ik heb de <COLOR-GREEN>loden ring<COLOR-WHITE> gekregen.<SEPARATORB>
 ---------------
-Kun je het niet eens openen?
+Krijg je hem niet open?
 ---------------
-Maria, help me eens.
+Ja...
+	Maria, help me even.
 ---------------
 Kom op...
 ---------------
 Jij bent toch de grote
 	sterke vent?
 ---------------
-Hoe klein meisje 
-	zoals ik helpen?
+Hoe moet een klein meisje
+	zoals ik nou helpen?
 ---------------
 Wat is dit?
 	Niet echt schattig, hè?

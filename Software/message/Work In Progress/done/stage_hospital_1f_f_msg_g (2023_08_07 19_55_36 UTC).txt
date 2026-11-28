@@ -96,11 +96,12 @@ Ik druk op de knoppen, maar de
 ---------------
 Ik heb de <COLOR-GREEN>"Paarse Stier"-sleutel<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik gebruikte de <COLOR-GREEN>sleutel van de onderzoekskamer<COLOR-WHITE>.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel van de onderzoekskamer<COLOR-WHITE>
+	gebruikt.<SEPARATORB>
 ---------------
 Ik heb een <COLOR-GREEN>plattegrond van het ziekenhuis<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ben je van plan te gaan?
+Waar ben je van plan heen te gaan?
 ---------------
 Maar we hebben Laura nog niet gevonden.
 ---------------
@@ -116,11 +117,11 @@ Die grote, dikke kletskous.
 ---------------
 Hoe ken je Mary?
 ---------------
-Wat is het probleem?
+Wat maakt het uit?
 ---------------
-Waarom kun je het me gewoon niet zeggen?
+Waarom kun je het me niet gewoon vertellen?
 ---------------
-Ga je schreeuwen als ik het niet zeg?
+Ga je tegen me schreeuwen als ik het niet doe?
 ---------------
 Nee... dat doe ik niet.
 ---------------
@@ -146,13 +147,13 @@ We kunnen later verder praten.
 ---------------
 Dit is geen plek voor een kind.
 ---------------
-Er zijn allerlei vreemde
-	dingen hier.
+Er zijn hier allerlei vreemde
+	dingen...
 ---------------
-Ik kan niet geloven dat je
-	niet dat een ongedeert bent!
+Hoe is het mogelijk dat je
+	geen schrammetje hebt!
 ---------------
-Waarom zou dat?
+Waarom zou ik?
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Gang patiëntenvleugel 3e verd. - 7335<SEPARATORB>
 ---------------
@@ -167,8 +168,8 @@ Verschillende soorten papieren en
 Er is niets interessants.<SEPARATORB>
 ---------------
 Er hangen allerlei memo's
-	op. Maar er is niets
-	bijzonders interessant.<SEPARATORB>
+	op. Maar er zit niets bijzonders
+	tussen.<SEPARATORB>
 ---------------
 Er zit niets in.<SEPARATORB>
 ---------------
@@ -177,22 +178,22 @@ Er hangt een memo
 
 <COLOR-BLUE>Alleen voedsel! Geen medicijnen bewaren!<SEPARATORB>
 ---------------
-Het slot van de kluis is kapot.<SEPARATORB>
+Het slot van het kluisje is kapot.<SEPARATORB>
 ---------------
 Documenten liggen verspreid
-	over de tafel. Niets bijzonder.<SEPARATORB>
+	over de tafel. Er is niets bijzonders bij.<SEPARATORB>
 ---------------
 Er liggen medische dossiers op
 	het bureau. Niets bijzonders.<SEPARATORB>
 ---------------
-De glazen kastdeur is open
+De glazen kastdeur is open.
 
 Wat is dit dossier?
 
-<COLOR-BLUE>Laboratoriumresultaten van een persoonlijkheids-
-	stoornistest.
+<COLOR-BLUE>Labuitslagen van een test op
+	persoonlijkheidsstoornissen.
 
-Laboratoriumresultaten?
-	Ik wil dat niet lezen.<SEPARATORB>
+Labuitslagen?
+	Dat wil ik niet lezen.<SEPARATORB>
 ---------------
 Er is niets nuttigs.<SEPARATORB>

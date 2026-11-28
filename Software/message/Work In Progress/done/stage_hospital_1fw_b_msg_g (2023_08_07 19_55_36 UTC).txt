@@ -13,23 +13,23 @@ Een brief van Mary.
 ---------------
 Huh?
 ---------------
-Ik wil het pakken. Is dat goed?
+Ik wil hem gaan halen. Is dat goed?
 ---------------
-Ja!
+Ja, ja!
 ---------------
 Kom op, schiet op!
 ---------------
-Is het daarbinnen?
+Ligt hij daarbinnen?
 ---------------
 Ja. Achterin.
 ---------------
 Wat doe je, Laura?
 ---------------
-Het is helemaal achterin. Op het bureau.
+Verder naar achteren. In het bureau.
 ---------------
 Laura! Wat doe je!?
 ---------------
-Ha-ha! Ik heb je te pakken!
+Ha-ha! Je bent erin getrapt!
 ---------------
 Doe de deur open, Laura.
 ---------------
@@ -43,9 +43,10 @@ Wat is het toverwoord?
 ---------------
 Laura!
 ---------------
-Oké. Ik denk dat ik het kan openen...
+Oké. Dan doe ik hem maar niet open...
 ---------------
-Ik denk laat je gewoon hier.
+Ik laat je gewoon
+	zo zitten.
 ---------------
 Snotneus! Maak 'm open!
 ---------------
@@ -53,4 +54,4 @@ Jij... Jij...
 ---------------
 Laura?
 ---------------
-Jij klootviool!
+Jij scheetkop!

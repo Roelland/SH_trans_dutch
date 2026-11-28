@@ -35,10 +35,10 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 | 27 | stage_end_suicide_msg | 234 |  | - | ok | - | - | Dutch was saved as _e; moved to _g in step 0 |
 | 28 | stage_forest_msg | 356 |  | - | ok | - | - | Dutch was saved as _e; moved to _g in step 0 |
 | 29 | stage_heaven_night_msg | 129 |  | - | ok | - | - |  |
-| 30 | stage_hospital_1f_f_msg | 709 |  | - | ok | - | - |  |
-| 31 | stage_hospital_1fe_b_msg | 120 |  | - | ok | - | - |  |
-| 32 | stage_hospital_1fw_b_msg | 141 |  | - | ok | - | - |  |
-| 33 | stage_hospital_2f_b_msg | 249 |  | - | ok | - | - |  |
+| 30 | stage_hospital_1f_f_msg | 709 |  | - | ok | ok | - |  |
+| 31 | stage_hospital_1fe_b_msg | 120 |  | - | ok | ok | - |  |
+| 32 | stage_hospital_1fw_b_msg | 141 |  | - | ok | ok | - |  |
+| 33 | stage_hospital_2f_b_msg | 249 |  | - | ok | ok | - |  |
 | 34 | stage_hotel_fire_msg | 170 |  | - | ok | - | - |  |
 | 35 | stage_labyrinth_w_msg | 282 |  | - | ok | - | - |  |
 
@@ -91,3 +91,5 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 **2026-11-28 — step 3, apartments group 2 (e2f, out) done:** typos ("nie topen", "AuEr"), clock inscription, vuilstortkoker, grammar.
 
 **2026-11-28 — step 3, stage_apart_w1f done (all apartment files done):** Angela scene: "Het is makkelijker om te vluchten", subtitle lines shortened, hesitations kept; clock poem now rhymes (Ulysses/Mildred/Scott).
+
+**2026-11-28 — step 3, hospital group done (1fe_b, 1f_f, 1fw_b, 2f_b):** Laura scenes: reversed line "Dan doe ik hem maar niet open", "Jij scheetkop!" (child insult), incomplete sentences fixed. Kept by Roel: 1f_f #30 pause "Maar vorig jaar... Mary was al...", #2 "kaart" is a real card.
