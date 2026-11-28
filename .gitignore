@@ -1,0 +1,6 @@
+# gebouwde ondertitels (maak ze met build.bat)
+Release/sh2e/etc/message/*.mes
+# originele, door het spel ongebruikte bestanden horen wel in het pakket
+!Release/sh2e/etc/message/item_msg_g.mes
+!Release/sh2e/etc/message/memo_msg_g.mes
+!Release/sh2e/etc/message/m_card_msg_g.mes
