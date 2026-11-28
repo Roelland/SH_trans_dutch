@@ -7,9 +7,9 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 | # | File | Words | Priority / risk | 1. Auto-check | 2. Glossary & sync | 3. Language review | 4. In-game test | Notes |
 |---|------|------:|-----------------|:---:|:---:|:---:|:---:|-------|
 | 1 | item_x_msg | 2474 | **high** — Put on shelf (small font), item names = glossary | - | ok | ok | - | string 20 'Put on shelf' was missing; inserted 'Op de plank leggen' — test in game |
-| 2 | letter_msg | 460 | **high** — TEXT-POS, keep in sync with w1/w2 | - | ok | - | - |  |
-| 3 | letter_w1_msg | 457 | **high** — TEXT-POS, keep in sync | - | ok | - | - |  |
-| 4 | letter_w2_msg | 10 | **high** — TEXT-POS, keep in sync | - | ok | - | - |  |
+| 2 | letter_msg | 460 | **high** — TEXT-POS, keep in sync with w1/w2 | - | ok | ok | - |  |
+| 3 | letter_w1_msg | 457 | **high** — TEXT-POS, keep in sync | - | ok | ok | - |  |
+| 4 | letter_w2_msg | 10 | **high** — TEXT-POS, keep in sync | - | ok | ok | - |  |
 | 5 | m_card_x_msg | 1076 | **high** — save-screen colours + 11/27-char limits | - | ok | - | - |  |
 | 6 | memo_x_msg | 4127 | **high** — riddles/memos, shared text | - | ok | ok | - | coin riddles synced with stage_apart_w1f 2026-11-28 |
 | 7 | option_msg | 786 | **high** — full-width headers, 3D/2D strings, 4:3 | - | ok | - | - |  |
@@ -79,3 +79,5 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 **2026-11-28 — step 3, item_x part 1 (strings 1–119):** menu terms (Gebruiken/Uitrusten/Afleggen/Onderzoeken/Acties), 48 descriptions fixed or shortened to ≤52 chars × 3 lines, Piramidekop, patiëntenvleugel as fixed term (also memo_x, hospital_1f_f).
 
 **2026-11-28 — step 3, item_x part 2 (strings 120–252) → item_x language review done:** Mary's letter to Laura ("de zusters" = nuns, merged pages fixed), "Rood bord" (board puzzle), Crimson Ceremony meaning + "kelk tot de rand gevuld", history text p4 meaning, "leidt naar het vagevuur", long lines shortened. Open for letter review: letter_msg/letter_w1 #3 must match item_x #208 ("Je beloofde dat je me er ooit weer mee naartoe zou nemen."). In-game: "Op de plank leggen" spacing.
+
+**2026-11-28 — step 3, letters done (letter_msg, letter_w1, letter_w2):** every string has the same number of lines as the English (max 37 chars), so the English TEXT-POS values are used in all three files (letter_w1 had German values). Translation fixes #3, 6, 7, 9, 14, 16, 17, 19, 21, 22, 26, 29–31, 33, 35. In-game: test text crawl vs Mary's voice in the In Water ending and one other ending.

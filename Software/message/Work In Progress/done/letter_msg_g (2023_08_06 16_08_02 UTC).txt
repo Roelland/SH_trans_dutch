@@ -5,68 +5,70 @@ In mijn slapeloze dromen,
 ---------------
 <TEXT-POS-025>Silent Hill.
 ---------------
-<TEXT-POS-035>Je beloofde dat je 
-	daar naar toe zou brengen.
+<TEXT-POS-035>Je beloofde dat je me er ooit weer
+	mee naartoe zou nemen.
 	Maar je hebt het nooit gedaan.
 ---------------
-<TEXT-POS-025> Ik ben daar nu alleen...
+<TEXT-POS-025>Ik ben daar nu alleen...
 ---------------
 <TEXT-POS-025>Op onze "speciale plek..."
 	Wachtend op jou...
 ---------------
-<TEXT-POS-108>Ik wacht op je,
-	zodat je mij weer kunt zien.
+<TEXT-POS-108>Wachtend tot je me
+	komt opzoeken.
 ---------------
-<TEXT-POS-035>Maar je komt niet.
+<TEXT-POS-035>Maar je komt nooit.
 ---------------
 <TEXT-POS-026>En dus wacht ik, gewikkeld in mijn
 	cocon van pijn en eenzaamheid.
 ---------------
-<TEXT-POS-018>Ik weet dat ik vreselijke
-	dingen heb aangedaan. Dingen die je me 
-	nooit zult vergeven.
+<TEXT-POS-018>Ik weet dat ik je iets
+	vreselijks heb aangedaan. Iets wat je
+	me nooit zult vergeven.
 ---------------
-<TEXT-POS-044>Ik wou dat ik dat kon veranderen,
-	maar dat kan ik niet.
+<TEXT-POS-044>Ik wou dat ik dat kon
+	veranderen, maar dat kan ik niet.
 ---------------
-<TEXT-POS-027>Ik voel me zielig en lelijk,
-	 terwijl ik hier lig en op je wacht.
+<TEXT-POS-027>Ik voel me zo zielig en lelijk,
+	zoals ik hier lig, wachtend op jou...
 ---------------
-<TEXT-POS-027>Elke dag staar ik naar de scheuren in het plafond,
-	en het enige waar ik aan kan denken
-	is hoe oneerlijk het is...
+<TEXT-POS-027>Elke dag staar ik naar de scheuren in
+	het plafond en kan ik alleen maar
+	denken aan hoe oneerlijk het is...
 ---------------
 <TEXT-POS-192>De dokter kwam vandaag.
-	Hij vertelde me dat ik naar huis
-	kon, voor een kort verblijf.
+	Hij zei dat ik voor een korte
+	tijd naar huis mocht.
 ---------------
 <TEXT-POS-033>Het is niet dat ik beter word.
-	Het is waarschijnlijk mijn laatste kans om...
+	Het is alleen dat dit misschien
+	mijn laatste kans is...
 ---------------
 <TEXT-POS-050>Ik denk dat je weet wat ik bedoel...
 ---------------
-<TEXT-POS-100>Vooralsnog, ik ben blij om 
-	thuis te komen. Ik heb je vreselijk gemist.
+<TEXT-POS-100>Toch ben ik blij dat ik thuiskom.
+	Ik heb je vreselijk gemist.
 ---------------
 <TEXT-POS-025>Maar ik ben bang, James.
-	Ik ben bang dat je jij niet
-	wacht op mijn thuiskomst.
+	Ik ben bang dat je eigenlijk niet
+	wilt dat ik thuiskom.
 ---------------
-<TEXT-POS-120>Als je me komt bezoeken,
-	dan zie ik hoe moeilijk het voor je is...
+<TEXT-POS-120>Als je me komt opzoeken, zie ik
+	hoe zwaar het voor je is...
 ---------------
-<TEXT-POS-040>Ik weet niet als je naar me kijkt
-	of je me haat, of medelijden hebt.
-	Misschien verafschuw je me...
+<TEXT-POS-040>Ik weet niet of je me
+	haat of medelijden met me hebt...
+	Of misschien walg je gewoon van me...
 ---------------
 <TEXT-POS-045>Het spijt me.
 ---------------
-<TEXT-POS-035>Toen ik ze mij vertelde dat
-	ik ging sterven, wilde ik het niet accepteren.
+<TEXT-POS-035>Toen ik voor het eerst hoorde dat
+	ik zou sterven, wilde ik dat
+	gewoon niet accepteren.
 ---------------
-<TEXT-POS-040>Ik was zo boos de gehele tijd, en ik
-	heb iedereen aangevallen van wie ik hield.
-	Vooral jij, James.
+<TEXT-POS-040>Ik was de hele tijd zo boos en ik
+	haalde uit naar al mijn dierbaren.
+	Vooral naar jou, James.
 ---------------
 <TEXT-POS-080>Daarom begrijp ik het
 	als je me haat.
@@ -76,37 +78,36 @@ In mijn slapeloze dromen,
 ---------------
 <TEXT-POS-175>Ik zal altijd van je houden.
 ---------------
-<TEXT-POS-134>Ondanks dat ons leven zo moest
-	eindigen, zou ik het niet ruilen voor wat 
-	dan ook in de wereld. 
-	We hadden prachtige jaren samen.
+<TEXT-POS-134>Ook al moest ons leven samen zo
+	eindigen, ik zou het voor niets ter
+	wereld willen ruilen. We hebben
+	prachtige jaren samen gehad.
 ---------------
-<TEXT-POS-121>Tsja, deze brief is erg lang geworden,
-	dus ik zal afscheid van je nemen.
+<TEXT-POS-121>Nou, deze brief is te lang
+	geworden, dus ik neem afscheid.
 ---------------
-<TEXT-POS-040>Ik heb de verpleegster gevraagd om dit
-	aan je te geven als ik er niet meer ben.
+<TEXT-POS-040>Ik vroeg de verpleegster je dit
+	te geven als ik er niet meer ben.
 ---------------
-<TEXT-POS-040>Dat betekent dat als je dit leest,
-	ik dood ben.
+<TEXT-POS-040>Dat betekent dat ik al dood ben
+	als je dit leest.
 ---------------
-<TEXT-POS-080>Ik kan je niet vragen 
-	mij te blijven herinneren.
-	Maar, dat je mij vergeet,
-	kan ik niet	verdragen. 
+<TEXT-POS-080>Ik kan je niet vragen om me te
+	onthouden, maar ik kan niet verdragen
+	dat je me vergeet.
 ---------------
-<TEXT-POS-080>De laatste jaren toen ik
-	ziek werd... 
-	Het spijt me zo voor wat ik je.... 
-	...wat ik ons heb aangedaan.
+<TEXT-POS-080>Deze laatste jaren, sinds ik ziek
+	werd... Het spijt me zo van wat ik
+	jou en ons heb aangedaan...
 ---------------
-<TEXT-POS-095>Je hebt mij zoveel gegeven, en
-	ik kon niets terugdoen.  
+<TEXT-POS-095>Je hebt me zoveel gegeven en
+	ik heb je niets kunnen
+	teruggeven.
 ---------------
-<TEXT-POS-095>Daarom wil ik dat je 
-	je eigen leven gaat leiden. 
+<TEXT-POS-095>Daarom wil ik dat je nu voor
+	jezelf gaat leven.
 	Doe wat het beste voor jou is, James.
 ---------------
 <TEXT-POS-160>James...
 ---------------
-<TEXT-POS-120>Jij maakte me gelukkig.
+<TEXT-POS-120>Jij hebt me gelukkig gemaakt.

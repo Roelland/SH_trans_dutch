@@ -107,7 +107,7 @@ When one copy changes, change the master and copy it to the others (keep each fi
 
 | Text | Master | Copies |
 |---|---|---|
-| Mary's letter | letter_msg | letter_w1 |
+| Mary's letter | letter_msg | letter_w1, letter_w2, item_x #208 (opening). Each string keeps the **same number of lines as the English** (max 37 chars) and uses the **English TEXT-POS values** |
 | Coin riddles (3 difficulties) | stage_apart_w1f #2–4 | memo_x #61–63 |
 | "To the right is the lady…" | memo_x #64 | stage_apart_w1f #64 |
 | "De Weg Naar Morgen" | memo_x #51 | stage_apart_e2f #28 |
