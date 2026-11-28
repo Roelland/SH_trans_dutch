@@ -107,3 +107,5 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 **2026-11-28 — stage_town_west translated and moved to done/ → group 1 (start + town) complete.** Draft reviewed line by line and approved by Roel (#2, #3, #8 rewritten by Roel). Place names kept English per glossary.
 
 **2026-11-28 — group 2 (hospital rest) translated and moved to done/: stage_hospital_2f_f, 3f_b, 3f_f, bf_b, pass, rf_f.** Draft reviewed and approved by Roel. Radio quiz "Snoep of je leven": answer options keep English names so the code stays solvable. Notes/diary reused from memo_x.
+
+**2026-11-28 — group 3: stage_society, prison_bf, prison_n, prison_s, labyrinth_e translated and moved to done/.** stage_labyrinth_n translated except riddle #15/#16 (Roel translates) — stays in Work In Progress/ until then. Gallows inscriptions: moord, diefstal, ontvoering, oplichting, verduistering, mishandeling, valsemunterij, brandstichting.

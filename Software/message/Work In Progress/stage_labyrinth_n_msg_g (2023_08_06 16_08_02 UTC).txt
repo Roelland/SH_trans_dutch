@@ -1,241 +1,218 @@
 ﻿--------------- strings=38 language=german
 ---------------
-<COLOR-BLUE>Dieser Mann wurde wegen Mordes
-	gehängt. Recht und Rache wurden
-	damit Genüge getan.<SEPARATORB>
+<COLOR-BLUE>Deze man werd opgehangen
+	wegens moord. Gerechtigheid
+	en wraak zijn geschied.<SEPARATORB>
 ---------------
-<COLOR-BLUE>Dieser Mann wurde wegen
-	Diebstahls gehängt. Recht und
-	Rache wurden damit Genüge getan.<SEPARATORB>
+<COLOR-BLUE>Deze man werd opgehangen
+	wegens diefstal. Gerechtigheid
+	en wraak zijn geschied.<SEPARATORB>
 ---------------
-<COLOR-BLUE>Dieser Mann wurde wegen
-	Entführung gehängt. Recht und
-	Rache wurden damit Genüge getan.<SEPARATORB>
+<COLOR-BLUE>Deze man werd opgehangen
+	wegens ontvoering. Gerechtigheid
+	en wraak zijn geschied.<SEPARATORB>
 ---------------
-<COLOR-BLUE>Dieser Mann wurde wegen Betrugs
-	gehängt. Recht und Rache wurden
-	damit Genüge getan.<SEPARATORB>
+<COLOR-BLUE>Deze man werd opgehangen
+	wegens oplichting. Gerechtigheid
+	en wraak zijn geschied.<SEPARATORB>
 ---------------
-<COLOR-BLUE>Dieser Mann wurde wegen
-	Unterschlagung gehängt. Recht und
-	Rache wurden damit Genüge getan.<SEPARATORB>
+<COLOR-BLUE>Deze man werd opgehangen
+	wegens verduistering. Gerechtigheid
+	en wraak zijn geschied.<SEPARATORB>
 ---------------
-<COLOR-BLUE>Dieser Mann wurde wegen
-	Körperverletzung gehängt.
-	Recht und Rache wurden
-	damit Genüge getan.<SEPARATORB>
+<COLOR-BLUE>Deze man werd opgehangen
+	wegens mishandeling. Gerechtigheid
+	en wraak zijn geschied.<SEPARATORB>
 ---------------
-<COLOR-BLUE>Dieser Mann wurde wegen
-	Fälscherei gehängt. Recht und
-	Rache wurden damit Genüge getan.<SEPARATORB>
+<COLOR-BLUE>Deze man werd opgehangen
+	wegens valsemunterij. Gerechtigheid
+	en wraak zijn geschied.<SEPARATORB>
 ---------------
-<COLOR-BLUE>Dieser Mann wurde wegen
-	Brandstiftung gehängt. Recht und
-	Rache wurden damit Genüge getan.<SEPARATORB>
+<COLOR-BLUE>Deze man werd opgehangen
+	wegens brandstichting. Gerechtigheid
+	en wraak zijn geschied.<SEPARATORB>
 ---------------
-Sein Gesicht ist mit einem Blatt
-	Papier bedeckt. Darauf steht
-	etwas geschrieben.<SEPARATORB>
+Zijn gezicht is bedekt met
+	een stuk papier. Er staat
+	iets op geschreven.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Er hat ein schlimmes
-	Verbrechen begangen.
-	Er hat ein glückliches Heim in
-	einen Haufen Asche verwandelt.
-	Dafür sollte er sterben.
+<CENTER-PARAGRAPH><COLOR-BLUE>Hij beging een gruwelijke misdaad.
+	Hij veranderde een gelukkig huis
+	in een hoop as.
+	Daarvoor moet hij sterven.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Auch sie begingen Verbrechen. 
-	Sie versuchten, andere zu
-	betrügen und zu beschwindeln.
-	Also ist auch ihre Belohnung
-	nur natürlich.
+<CENTER-PARAGRAPH><COLOR-BLUE>Zij hebben ook misdaden gepleegd.
+	Ze probeerden te frauderen
+	en anderen te bedriegen.
+	Dus ook hun loon is verdiend.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Selbst ihm kann nicht
-	vergeben werden,
-	meinem Freund ohne linke Hand.
-	Und so kümmert sein
-	Tod mich nicht.
+<CENTER-PARAGRAPH><COLOR-BLUE>Ook hij kan niet worden vergeven,
+	mijn vriend zonder zijn linkerhand.
+	En dus stoort zijn dood me niet.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Und was ist mit ihm?
-	Auch er ist nicht ohne Sünde.
-	Hier gibt es nur einen,
-	der unschuldig ist.
+<CENTER-PARAGRAPH><COLOR-BLUE>En hoe zit het met hem?
+	Ook hij is niet zonder zonde.
+	Er is hier slechts één
+	die onschuldig is.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Das vermisste Kind war
-	nirgends zu finden,
-	Und so gab es keinen
-	Beweis für seine Schuld.
-	Sein Tod war eine Tragödie.
+<CENTER-PARAGRAPH><COLOR-BLUE>Het vermiste kind was
+	nergens te vinden,
+	en dus was er
+	geen bewijs van zijn schuld.
+	Zijn dood was een tragedie.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Mehr will ich nicht sagen.
-	Es war weder Gerechtigkeit
-	noch Vergeltung.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Dat is alles wat ik wil zeggen.
+	Het was noch gerechtigheid
+	noch vergelding.<SEPARATORB>
 ---------------
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Tote Männer, tote Männer
-	baumeln in 'nem Baum
-	Wieviele tote Männer
-	sind da anzuschaun?
-	Die Zungen blau und
-	das Gesicht aschgrau
-	Wie sie sich drehen
-	und wiegen, oh schau
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Dode mannen, dode mannen
+	hangend in een boom
+	Hoeveel dode mannen
+	zie je daar?
+	Tong blauw en
+	gezicht grauw
+	Kijk naar ze als ze
+	draaien en zwaaien
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Der erste, er mordete
-	den Metzgermann
-	Briet ihn in der großen
-	Pfanne dann
-	Serviert ihn seinen
-	hungrigen Gästen
-	Und gab auf deren Bitten
-	Nachschlag zum Besten 
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De eerste doodde
+	de slager
+	En kookte hem toen
+	in de koekenpan
+	Diende hem op aan zijn hongerige gasten
+	En gaf ze meer op verzoek
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Der Nächste mit Lachen
-	und Zuckerwerk
-	Stahl arme Kinder von
-	den Straßen am Berg
-	An Männer in gar
-	widerlicher Kleidung
-	Verkauft er die Braven
-	als deren Sklaven
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De volgende met zijn glimlach
+	en snoepjes
+	Roofde arme kinderen van de straten
+	Aan louche mannen, zo verdorven
+	Verkocht hij ze als slaven
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Der Dieb brach ein in
-	ein Haus bei Nacht
-	Und hatte einen bösen
-	Schreck, der Tropf
-	Am Morgen ist er im
-	Gefängnis erwacht
-	Denn er hatte sich mit
-	Bier gefüllt den Kropf.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Inbrekend in een huis bij nacht
+	De dief had een nare schrik
+	Vulde zijn dwaze hoofd met bier
+	Werd wakker in de morgen
+	in de gevangenis
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Der Künstler mit der sicheren Hand
-	Malt Geldscheine jetzt
-	für Pfand und Tand
-	Aber der Regen war sein Verderben
-	Die Tinte rann, sein
-	Leben liegt in Scherben
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De kunstenaar, groots in zijn kunde
+	Probeerde biljetten na te maken
+	Maar in de regen werd hij ontmaskerd
+	Toen de inkt die hij gebruikte
+	begon te lopen
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Mit dem Versprechen
-	eines großen Ertrags
-	Nahm er Gold, das er
-	nicht verdient, des Tags
-	Hortet und packt
-	es fort, so sacht
-	Verschwand still und
-	heimlich in der Nacht
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Met beloftes van grote winst
+	Nam hij goud dat hij niet verdiende
+	Pakte het op uit het zicht
+	Glipte stilletjes weg in de nacht
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Zu Asche verbrannt
-	zwei Häuser und ein Haus
-	Der Sheriff weiß nicht
-	ein noch aus
-	Sieht einen Fremden
-	in der Stadt mit Vase
-	Sperrt ihn ein und schlägt
-	ihm platt die Nase
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Drie huizen tot as verbrand
+	De sheriff, die geen kant meer op kon
+	Bespeurde een vreemdeling in zijn stad
+	Sloot hem op en sloeg hem neer
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Tote Männer, tote Männer
-	baumeln in 'nem Baum
-	Wieviele tote Männer sind
-	da anzuschaun?
-	Sechs Fuß lang und
-	sechs Mann breit
-	Um ihren Hals die
-	Schlinge liegt bereit<SEPARATORB>
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Dode mannen, dode mannen
+	hangend in een boom
+	Hoeveel dode mannen
+	zie je daar?
+	Zes voet lang en
+	zes mannen breed
+	Rond hun nek
+	is de strop gebonden<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Ich habe nicht den Wunsch zu
-	sterben. Aber morgen werde ich
-	die dreizehn Stufen ersteigen.
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik wil niet sterven.
+	Maar morgen zal ik
+	de dertien treden beklimmen.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Bitte - so antwortet mit doch,
-	Warum muss ich am Morgen
-	sterben?
+<CENTER-PARAGRAPH><COLOR-BLUE>Alsjeblieft, iemand, antwoord mij:
+	Waarom moet ik morgen sterven?
 
-<CENTER-PARAGRAPH><COLOR-BLUE> Der Häftling neben mir glaubte
-	mir. "Weil sie alle verrückt sind,
-	deshalb." sagte er.
-	 Seine Meinung ändert nichts,
-	ich weiß. "Jetzt weißt du, warum
-	ich gegen sie losgeschlagen
-	habe", murmelte er.
+<CENTER-PARAGRAPH><COLOR-BLUE>De man die naast mij gevangen zit
+	geloofde me. "Omdat ze
+	allemaal gek zijn, daarom," zei hij.
+	Natuurlijk weet ik dat zijn mening
+	niets zal veranderen. "Nu weet je
+	waarom ik naar ze uithaalde,"
+	mompelde hij.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Der Mann, der gestern hingerichtet
-	wurde, der, der sagte, er verkaufe
-	Träume, sagte, das sei nicht wahr.
+<CENTER-PARAGRAPH><COLOR-BLUE>De man die gisteren werd
+	geëxecuteerd, die had gezegd dat
+	zijn werk was om dromen te verkopen,
+	zei dat het niet waar was.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Aber der Mann, der übermorgen
-	für das Stehlen von Kindern
-	hingerichtet wird, schrie zurück,
-	dass es wahr sei.
+<CENTER-PARAGRAPH><COLOR-BLUE>Maar de man die overmorgen zal worden
+	geëxecuteerd voor het stelen van
+	kinderen schreeuwde terug dat het
+	waar was.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Der Mann, der heute gehängt wurde,
-	antwortete nicht. "Sie töten mich so
-	oder so," sagte er. Er wurde bei der
-	Unterschlagung öffentlicher Gelder
-	geschnappt, und so gibt es für ihn
-	keine Hoffnung auf Gnade.
+<CENTER-PARAGRAPH><COLOR-BLUE>De man die vandaag is opgehangen gaf
+	geen antwoord. "Ze zullen me toch
+	doden," zei hij. Hij was betrapt op
+	het verduisteren van publiek geld,
+	dus hij heeft geen hoop op genade.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Der Mann, der immer leise vor sich
-	hin lächelt, sagte: "Ich bin glücklich,
-	denn ich werde bald bei ihr sein".
+<CENTER-PARAGRAPH><COLOR-BLUE>De man die altijd rustig
+	naar zichzelf glimlacht zei: "Ik ben
+	blij, want ik zal snel bij haar zijn."
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Ich habe nicht den Wunsch zu
-	sterben. Mich verlangt es nur, nach
-	Hause zurückzukehren. Aber ich
-	weiß, dass bleibt ein Traum. Zwar
-	habe ich nichts getan, doch wird mir
-	dieses Verbrechen zur Last gelegt.
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik wil niet sterven. Ik verlang er
+	alleen naar om naar huis te gaan.
+	Maar ik weet dat het niet zo zal
+	zijn. Hoewel ik niets heb gedaan, is
+	deze misdaad mij opgedrongen.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Jemand errette mich. Dies ist keine
-	Strafe. Sie dürsten nach Blut und
-	ich bin ihr Opferlamm!<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Iemand red me. Dit is geen
+	oordeel. Ze zijn bloeddorstig
+	en ik ben hun offerlam!<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Wir können den Sünder mit dem
-	Tod bestrafen, doch was nützt es?
+<CENTER-PARAGRAPH><COLOR-BLUE>We kunnen de dood brengen over het
+	hoofd van de zondaar, maar wat heeft
+	het voor zin?
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Im Namen der Vergeltung haben
-	wir heute an einer bitteren
-	Komödie teilgenommen.
+<CENTER-PARAGRAPH><COLOR-BLUE>In naam van vergelding,
+	namen we vandaag deel aan een bittere
+	komedie.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Du, wie du da baumelst,
-	aufgeknüpft an deinem Halse,
-	unverziehen und verflucht von allen.
+<CENTER-PARAGRAPH><COLOR-BLUE>Jij, hangend zoals je hangt,
+	aan je nek,
+	Onvergeven en vervloekt door iedereen.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Fünf von ihnen begingen
-	Verbrechen, sechs gingen einen
-	heben und wurden dort gefangen
-	genommen.
+<CENTER-PARAGRAPH><COLOR-BLUE>Vijf van hen pleegden misdaden,
+	zes gingen wat drinken en
+	werden daar gevangen.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Nur einer von ihnen war unschuldig,
-	aber das wussten sie nicht.
+<CENTER-PARAGRAPH><COLOR-BLUE>Slechts één van hen was onschuldig,
+	maar dat wisten ze niet.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Die verräterischen Blutspuren
-	sind Beweis ihrer Schuld.
-	Mit Füßen getreten und so
-	erschaffen, sie sind die Pfade
-	in die Hölle oder in das Nichts.
+<CENTER-PARAGRAPH><COLOR-BLUE>De overgebleven bloedvlekken
+	zijn het bewijs van hun schuld.
+	Vertrapt en zo gecreëerd,
+	zijn ze de paden naar
+	Hel of de Leegte.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Die weißen Verbände
-	blutrot befleckt,
-	Die Überreste auf der verbrannten
-	schwarzen Erde,
-	Die geflüsterten Schreie
-	der Jungfrau.
-	Sie sind nur ein bedeutungsloser
-	Vertrag.
+<CENTER-PARAGRAPH><COLOR-BLUE>De witte verbanden bevlekt
+	met karmozijn,
+	De resten op de verschroeide
+	zwarte aarde,
+	De gefluisterde kreten van
+	het meisje.
+	Ze zijn slechts een zinloos
+	contract.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Sie sind auch ein Zeichen der Schuld.
+<CENTER-PARAGRAPH><COLOR-BLUE>Het zijn ook tekenen van schuld.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Eines jedoch wurde begangen
-	ohne einen Grund.
-	Es wurde begangen aus Angst
-	und einer übervollen Fantasie.
+<CENTER-PARAGRAPH><COLOR-BLUE>Maar een van hen was
+	zonder reden gedaan.
+	Het werd gedaan uit angst
+	en een levendige verbeelding.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Sich alleine am Ende
-	eines Seils zu drehen,
-	das ist nichts weniger als
-	eine Schade für uns alle.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Alleen draaiend aan het
+	einde van een touw,
+	is het niets minder dan
+	een schande voor ons allen.<SEPARATORB>
 ---------------
-Da hängt ein Seil von der Decke.
+Er hangt een touw aan
+	het plafond.
 
-Wirst du daran ziehen?<SELECT-YES-OR-NO>
+Trek je eraan?<SELECT-YES-OR-NO>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Nur der ohne Sünde ist,
 	kann dir hier helfen.
@@ -248,78 +225,76 @@ Wirst du daran ziehen?<SELECT-YES-OR-NO>
 <CENTER-PARAGRAPH><COLOR-BLUE>Hütet Euch jedoch vor der Strafe
 	gesendet, keine Proben<SEPARATORB>
 ---------------
-Ich glaube, es gibt keinen Grund
-	mehr, noch länger daran zu ziehen.<SEPARATORB>
+Het heeft geen zin meer om
+	hieraan te trekken.<SEPARATORB>
 ---------------
-Der Griff kann erst gedreht werden, 
-	nachdem die Handschellen
-	abgenommen wurden.<SEPARATORB>
+Ik kan de hendel niet draaien zolang
+	de handboeien er nog om zitten.<SEPARATORB>
 ---------------
-Hier steht ein Name auf
-	dem Grabstein.
+Er staat een naam op
+	de grafsteen.
 
 <COLOR-BLUE>Eddie Dombrowski<SEPARATORB>
 ---------------
-Hier steht ein Name auf
-	dem Grabstein.
+Er staat een naam op
+	de grafsteen.
 
 <COLOR-BLUE>Angela Orosco<SEPARATORB>
 ---------------
-Hier steht ein Name auf
-	dem Grabstein.
+Er staat een naam op
+	de grafsteen.
 
 <COLOR-BLUE>James Sunderland<SEPARATORB>
 ---------------
 Maria?
 ---------------
-Maria...?
+...Maria?
 ---------------
-Maria, nein...
+Maria, nee...
 ---------------
-Was ist mit dir geschehen?
+Wat is er met je gebeurd?
 ---------------
-Warum...warum...
+Waarom... waarom...
 ---------------
-Mary.....
+Mary...
 ---------------
-In diesem Raum gibt es nichts
-	mehr für mich....<SEPARATORB>
+Er is niets meer voor mij
+	in deze kamer...<SEPARATORB>
 ---------------
-Ich habe den <COLOR-GREEN>Schlüssel des fälschlich
-	Angeklagten<COLOR-WHITE>.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel van de Vervolgden<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ich habe den <COLOR-GREEN>Schlüssel des fälschlich
-	Angeklagten<COLOR-WHITE> benutzt.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel van de Vervolgden<COLOR-WHITE>
+	gebruikt.<SEPARATORB>
 ---------------
-Hier steht ein Name auf
-	dem Grabstein.
+Er staat een naam op
+	de grafsteen.
 
 <COLOR-BLUE>Walter Sullivan<SEPARATORB>
 ---------------
-Der Name auf dem Grabstein ist zu
-	zerkratzt, um ihn lesen zu können.<SEPARATORB>
+De naam op de grafsteen is te
+	bekrast om te lezen.<SEPARATORB>
 ---------------
-Hier ist eine Grabinschrift.
+Hier staat een grafschrift.
 
-<COLOR-BLUE>Dieser Verbrecher trank eine letzte 
-	Flasche Bier, bevor er hingerichtet 
-	und hier zur ewigen Ruhe gebettet
-	wurde.<SEPARATORB>
+<COLOR-BLUE>Deze misdadiger dronk nog een laatste
+	fles bier voordat hij werd geëxecuteerd
+	en hier ter eeuwige rust werd gelegd.<SEPARATORB>
 ---------------
-Hier steht ein Name auf
-	dem Grabstein.
+Er staat een naam op
+	de grafsteen.
 
-<COLOR-BLUE>Miriam K. -"Verräterin"<SEPARATORB>
+<COLOR-BLUE>Miriam K. - "Verraadster"<SEPARATORB>
 ---------------
-Hier ist ein tiefes Loch.
-	Aber es ist nichts darin.<SEPARATORB>
+Hier is een diep gat.
+	Maar er zit niets in.<SEPARATORB>
 ---------------
-Hier kann ich nichts mehr tun.
+Er is hier niets meer
+	wat ik kan doen.
 
-Ich will nicht, aber ich werde sie 
-	einfach hier zurücklassen müssen...<SEPARATORB>
+Ik wil het niet, maar ik zal haar
+	hier zo moeten achterlaten...<SEPARATORB>
 ---------------
-Hier liegt das Papier, das
-	das Gesicht der Leiche bedeckte.<SEPARATORB>
+Het papier dat het gezicht van het
+	lijk bedekte, ligt hier.<SEPARATORB>
 ---------------
-Wirst du gehen?<SELECT-YES-OR-NO>
+Ga je naar beneden?<SELECT-YES-OR-NO>

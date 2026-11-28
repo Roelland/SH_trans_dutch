@@ -1,0 +1,71 @@
+﻿--------------- strings=17 language=german
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik geef u bloed om boete te doen
+	voor de Drie Zonden.
+
+... staat er boven de gravure.
+
+Onder de gravure zitten drie
+	vierkante uitsparingen.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik geef u bloed om boete te doen
+	voor de Drie Zonden.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>tablet van
+	"De Onderdrukker"<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>tablet van "De Onderdrukker"<COLOR-WHITE>
+	erin gezet.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>tablet van "Gulzig Varken"<COLOR-WHITE>
+	erin gezet.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>tablet van "De Verleidster"<COLOR-WHITE>
+	erin gezet.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>hoefijzer<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>wassen pop<COLOR-WHITE>.<SEPARATORB>
+---------------
+De tralies zitten stevig dicht.
+	Ik krijg ze niet open.<SEPARATORB>
+---------------
+<COLOR-BLUE>Brandende Man<SEPARATORB>
+---------------
+<COLOR-BLUE>436 Mensen bij een Recital<SEPARATORB>
+---------------
+<COLOR-BLUE>Vrouw in Vlucht<SEPARATORB>
+---------------
+Er hangen drie touwen
+	aan het schavot.<SEPARATORB>
+---------------
+Er liggen kleren met bloedvlekken.<SEPARATORB>
+---------------
+Er liggen tijdschriften.
+	Niets bijzonders.<SEPARATORB>
+---------------
+Er liggen overal boeken op
+	het bed en de vloer.
+
+<COLOR-BLUE>"Zwarte Magie uit de Afgrond"
+	"Opstanding van de Doden"
+
+<COLOR-BLUE>"De Kroniek van Agrippa"
+	"Manuscript van de IJzeren Ringen"
+
+Ik moet me daar maar niet
+	te veel zorgen om maken.<SEPARATORB>
+---------------
+Er liggen overal boeken op
+	het bed en de vloer.
+
+<COLOR-BLUE>"Over Offers en de Kunst van
+	 het Oproepen van Demonen"
+	"Boek van de Ziener"
+
+<COLOR-BLUE>"Het Feestmaal van de Succubi"
+	"De Gevallen Engelen van Genade
+	 en Gunst"
+
+Ik moet me daar maar niet
+	te veel zorgen om maken.<SEPARATORB>

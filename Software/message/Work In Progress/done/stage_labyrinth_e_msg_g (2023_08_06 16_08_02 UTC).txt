@@ -1,0 +1,106 @@
+﻿--------------- strings=29 language=german
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Het li<HIDDEN-TEXT>ch<HIDDEN-TEXT>aam va<HIDDEN-TEXT>n<HIDDEN-TEXT> een man, later
+	geïdentificeerd als Thomas Oro<HIDDEN-TEXT>sc<HIDDEN-TEXT>o
+	(<HIDDEN-TEXT>hou<HIDDEN-TEXT>thakker, leeftijd <HIDDEN-TEXT>3<HIDDEN-TEXT>9), werd
+	<HIDDEN-TEXT>mid<HIDDEN-TEXT>den in zijn ka<HIDDEN-TEXT>mer<HIDDEN-TEXT> gevonden, op
+	zijn rug lig<HIDDEN-TEXT>gend<HIDDEN-TEXT>.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>De waarschijnlijke doodsoor<HIDDEN-TEXT>zaak w<HIDDEN-TEXT>aren
+	meerdere steekwonden aan de voorkant
+	van de hals en de linkerkant van de
+	romp, toegebracht met een scherp
+	wapen. Het geschatte tijd<HIDDEN-TEXT>stip v<HIDDEN-TEXT>an
+	overlijden ligt tussen 23.00 <HIDDEN-TEXT>uur e<HIDDEN-TEXT>n
+	half één 's nachts.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Vanwege sporen van een worsteling
+	in de kamer en het ontbreken van een
+	moordwapen, be<HIDDEN-TEXT>sch<HIDDEN-TEXT>ouwt de politie
+	dit als moord en is er een
+	moordonderzoek gestart.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Gezien het feit dat het geld in de
+	kamer onaangeroerd was en de heer
+	Oro<HIDDEN-TEXT>sco e<HIDDEN-TEXT>en verleden van dronkenschap
+	en geweld had, vermoedt de poli<HIDDEN-TEXT>tie d<HIDDEN-TEXT>at
+	h<HIDDEN-TEXT>et mo<HIDDEN-TEXT>tief geen roof w<HIDDEN-TEXT>as, maa<HIDDEN-TEXT>r
+	<HIDDEN-TEXT>een so<HIDDEN-TEXT>ort passiemo<HIDDEN-TEXT>ord<HIDDEN-TEXT> was. <SEPARATORB>
+---------------
+Er ligt een krant op de grond.
+
+Hij zit onder iets wat
+	op bloed lijkt en is
+	deels onleesbaar.<SEPARATORB>
+---------------
+Het wezen is dood.<SEPARATORB>
+---------------
+Nee, papa! Alsjeblieft! Niet doen!
+---------------
+Gaat het?
+---------------
+Angela! Rustig!
+---------------
+Commandeer me niet!
+---------------
+Ik probeer je niet te commanderen.
+---------------
+Wat wil je dan?
+---------------
+O, ik snap het. Je probeert
+	aardig tegen me te zijn, hè?
+---------------
+Ik weet wat je van plan bent.
+	Het is altijd hetzelfde.
+---------------
+Je bent maar op één ding uit.
+---------------
+Nee, dat is helemaal niet waar.
+---------------
+Je hoeft niet te liegen.
+	Zeg het maar gewoon.
+---------------
+Of je kunt me gewoon dwingen.
+	Me in elkaar slaan zoals hij altijd deed.
+---------------
+Je denkt toch alleen
+	maar aan jezelf.
+---------------
+Jij walgelijk varken.
+---------------
+Angela...
+---------------
+Raak me niet aan!!
+---------------
+Je maakt me ziek!
+---------------
+Je zei dat je vrouw Mary dood was,
+	toch?
+---------------
+Ja, ze was ziek...
+---------------
+Leugenaar!
+---------------
+Ik weet alles van jou...
+---------------
+Je wilde haar niet meer
+	om je heen hebben. Je had vast
+	iemand anders gevonden.
+---------------
+Dat is belachelijk... Ik heb nooit...
+---------------
+Ik kan niet zomaar weglopen
+	en haar achterlaten.<SEPARATORB>
+---------------
+Zelfs als ik nu terugga,
+	waar moet ik dan heen?
+
+Er is geen weg terug en
+	nergens om naartoe te vluchten.<SEPARATORB>
+---------------
+Er liggen overal kranten op de
+	muren en de vloer. Er lijkt niets
+	interessants bij te zitten.
+
+Maar deze heeft de datum van vandaag...
+	Dat is vreemd.<SEPARATORB>

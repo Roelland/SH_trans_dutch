@@ -1,0 +1,77 @@
+﻿--------------- strings=13 language=german
+---------------
+Hier hing vroeger waarschijnlijk een
+	schilderij.
+
+Alleen de uitleg is er nog.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>"Landschap aan het water"
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Allen Smith
+	(geboorte- en sterfdatum onbekend)
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Een tafereel van deze omgeving van
+	lang geleden. Te oordelen naar de
+	stijl is het rond 1820 gemaakt.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Er woonden toen veel minder mensen,
+	en er stonden maar een handvol
+	gebouwen.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>"Landschap aan het water"
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Allen Smith
+	(geboorte- en sterfdatum onbekend)
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Een tafereel van deze omgeving van
+	lang geleden. Te oordelen naar de
+	stijl is het rond 1820 gemaakt.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Er woonden toen veel minder mensen,
+	en er stonden maar een handvol
+	gebouwen.<SEPARATORB>
+---------------
+<COLOR-BLUE>"Mistige dag,
+	 overblijfselen van het Oordeel"
+
+Hij is het...<SEPARATORB>
+---------------
+Er is niets bijzonders aan
+	deze foto.<SEPARATORB>
+---------------
+Er zit niets bijzonders
+	in de vitrine.<SEPARATORB>
+---------------
+Er staan veel antiek uitziende foto's
+	op een rij. Het lijken oude
+	foto's van deze stad.<SEPARATORB>
+---------------
+Er staat niets nuttigs op.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>kelk van obsidiaan<COLOR-WHITE>.<SEPARATORB>
+---------------
+Hier hangt een foto.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Wiltse-kolenmijn<SEPARATORB>
+---------------
+Een foto van een diep,
+	diep gat. Wat zou dit zijn?<SEPARATORB>
+---------------
+Hier hangt een foto.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Brookhaven Hospital (1880)
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Dit ziekenhuis werd gebouwd
+	vanwege een grote plaag
+	die volgde op een golf
+	immigranten naar deze streek.
+	Eerst was het niet veel meer
+	dan een schuur, maar het werd
+	steeds groter.<SEPARATORB>
+---------------
+Een foto van een diep,
+	diep gat. Wat zou dit zijn?<SEPARATORB>
+---------------
+Een foto van de directeur van het oude
+	Brookhaven Hospital. Hij was blijkbaar
+	een bekend persoon in de stad.<SEPARATORB>

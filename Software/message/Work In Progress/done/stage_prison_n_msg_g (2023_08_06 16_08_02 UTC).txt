@@ -1,0 +1,163 @@
+﻿--------------- strings=44 language=german
+---------------
+Het is een lijk. Het lichaam
+	zit vol kogelgaten.<SEPARATORB>
+---------------
+Er ligt hier een tijdschrift.
+
+Dat heb ik nog nooit gezien.
+	Waarschijnlijk een plaatselijk
+	tijdschrift.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Toluca Lake, de belangrijkste
+	toeristische attractie van de stad.
+	Dit heldere, prachtige meer heeft
+	echter ook een andere kant.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Het lijkt misschien een typisch
+	spookverhaal, zoals je dat in veel
+	oude stadjes in het hele land
+	vindt. Maar in dit geval is de
+	legende waar.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Op een mistige novemberdag in
+	1918 keerde de Little Baroness,
+	een schip vol toeristen, niet
+	terug naar de haven.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Een krantenartikel van destijds
+	meldt alleen: "Het schip is om de
+	een of andere reden waarschijnlijk
+	gezonken." Ondanks een uitgebreide
+	zoektocht door de politie is tot
+	op heden geen enkel wrakstuk
+	gevonden, noch een van de 14
+	lichamen van passagiers of
+	bemanning.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>In 1939 vond er een nog vreemder
+	incident plaats.
+
+Er zijn veel pagina's uitgescheurd.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Vele lijken rusten op de bodem van
+	dit meer. Hun benige handen
+	reiken naar de boten die over hen
+	heen varen. Misschien reiken ze
+	naar hun kameraden.<SEPARATORB>
+---------------
+Spring je erin?<SELECT-YES-OR-NO>
+---------------
+Alleen de was smelten heeft geen zin.<SEPARATORB>
+---------------
+Hiermee alleen kan ik niets.<SEPARATORB>
+---------------
+Als ik deze was in het gat wil doen,
+	moet ik hem eerst smelten.<SEPARATORB>
+---------------
+Er zit een deksel in de grond,
+	maar ik krijg hem niet open.
+
+Er is alleen een kuiltje over waar
+	vroeger waarschijnlijk een handvat zat.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>plattegrond van de
+	gevangenis<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>tablet van "Gulzig Varken"<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>tablet van "De Verleidster"<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>jachtgeweer<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>aansteker<COLOR-WHITE>.<SEPARATORB>
+---------------
+Iemand vermoorden is niks bijzonders.
+---------------
+Gewoon het pistool tegen z'n hoofd... pang!
+---------------
+Jij... heb jij hem vermoord?
+---------------
+M, maar... het was mijn schuld niet!
+---------------
+Hij, hij dwong me ertoe!
+---------------
+Rustig, Eddie.
+---------------
+Vertel me wat er gebeurd is.
+---------------
+Die vent... hij, hij had het verdiend!
+---------------
+Ik heb niks gedaan!
+	Hij kwam gewoon op me af!
+---------------
+Bovendien lachte hij me uit
+	met zijn ogen!
+---------------
+Net als die andere...
+---------------
+Alleen daarom heb je hem vermoord?
+---------------
+Hoe bedoel je, "alleen daarom"?
+---------------
+Eddie, je kunt niet zomaar iemand
+	vermoorden om hoe hij naar je keek!
+---------------
+O nee? Waarom niet?
+---------------
+Tot nu toe liet ik altijd
+	over me heen lopen.
+---------------
+Net als die stomme hond...
+---------------
+Die had het ook verdiend!
+---------------
+Eddie!
+---------------
+Ik maakte maar een grapje, James.
+---------------
+Hij was al dood toen ik hier kwam.
+	Echt.
+---------------
+Hoe dan ook, ik moet gaan.
+---------------
+Ga je daar alleen naar buiten?
+---------------
+Ja.
+---------------
+Eddie...
+---------------
+Er ligt hier een dagboek.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Gevangenen voelen geen berouw. In
+	feite beschouwen ze zichzelf niet
+	eens als schurken. Zelfs de meest
+	ongeschoolde bruut zal de weinige
+	woorden die hij kent gebruiken om
+	zichzelf te rechtvaardigen.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>En zulke nietige dromen hebben ze,
+	zelfs in het donker bloeiend.
+	Gevangenen zijn daarop geen
+	uitzondering.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Hoe vuil of weerzinwekkend het eigen
+	leven en bestaan ook moge zijn, de
+	menselijke aard is blijvend.<SEPARATORB>
+---------------
+Een schoolbord. Wat erop
+	stond is helemaal vervaagd en
+	ik kan het niet lezen.<SEPARATORB>
+---------------
+Er liggen documenten op het bureau.
+	Ze hebben verder niets
+	met mij te maken.<SEPARATORB>
+---------------
+Niets interessants hier.<SEPARATORB>
+---------------
+Ik klop op de deur,
+	maar er komt geen antwoord.<SEPARATORB>
+---------------
+Er is hier een douche.
+	Maar hij is kapot en er komt
+	geen water uit.<SEPARATORB>
