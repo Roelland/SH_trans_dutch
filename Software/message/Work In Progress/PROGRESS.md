@@ -103,3 +103,5 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 ## Translating the remaining files (group 1: start + town)
 
 **2026-11-28 — group 1a translated and moved to done/: stage_observation, stage_toilet, stage_town_east.** Draft translated, every line reviewed/rewritten and approved by Roel; inscription town_east #32 translated by Roel. Shared text (Mary's letter opening, memos, swamp monument) taken over from existing translations.
+
+**2026-11-28 — stage_town_west translated and moved to done/ → group 1 (start + town) complete.** Draft reviewed line by line and approved by Roel (#2, #3, #8 rewritten by Roel). Place names kept English per glossary.

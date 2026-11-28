@@ -1,0 +1,328 @@
+﻿--------------- strings=113 language=german
+---------------
+Wat is er met dat meisje gebeurd?
+
+Redt ze het echt in haar eentje
+	in een stad als deze?<SEPARATORB>
+---------------
+De grond is hier wat hoger.
+
+Zou er iets onder
+	liggen?
+
+Ga je graven?<SELECT-YES-OR-NO>
+---------------
+Een metalen kistje was begraven.
+
+Het kistje zit dicht met bouten.
+	Ik krijg het deksel niet open.<SEPARATORB>
+---------------
+Het kistje zit dicht met bouten.
+	Ik krijg het deksel niet open.<SEPARATORB>
+---------------
+Er zat een sleutel in het kistje.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Slachtoffer van vervolging
+	door d<HIDDEN-TEXT>e christe<HIDDEN-TEXT>nen.
+	Jenni<HIDDEN-TEXT>fer<HIDDEN-TEXT> Carroll leefde
+	met trots en eer.
+	Wat hier gebeurde
+	zal nooit worden vergeten.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Patrick Chester, zoon van Edward.
+	Hij vocht en stierf
+	voor het volk, voor de vrijheid
+	en voor de toekomst van ons allen.
+	Zijn nagedachtenis leeft voort.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>Ter nagedachtenis aan de zevenenzestig
+	die aan een ziekte stierven en nu
+	rusten onder het meer.<SEPARATORB>
+---------------
+Er staat iets op geschreven, maar
+	het is onleesbaar omdat het
+	oppervlak is weggesleten.<SEPARATORB>
+---------------
+Er hangt een oud, stevig uitziend
+	hangslot aan.<SEPARATORB>
+---------------
+Ik heb het <COLOR-GREEN>boek "Verloren
+	Herinneringen"<COLOR-WHITE>.<SEPARATORB>
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>De naam komt van de legende van
+	het volk van wie het land werd
+	gestolen.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Zij noemden deze plek "De Plaats
+	van de Stille Geesten." Met
+	"Geesten" bedoelden ze niet alleen
+	hun overleden familieleden, maar
+	ook de geesten die volgens hen in
+	de bomen, rotsen en het water om
+	hen heen woonden.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Volgens de legende vonden hier de
+	heiligste ceremonies plaats.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Maar het waren niet de voorouders van
+	de mensen die nu in deze stad wonen
+	die dit volk als eersten hun land
+	afnamen. Er waren anderen vóór hen.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>In die tijd droeg deze stad
+	een andere naam. Maar die naam is
+	nu hopeloos verloren in de sluiers
+	van de tijd.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>We weten alleen dat er een andere
+	naam was, en dat de stad om een of
+	andere reden ooit door haar
+	inwoners werd verlaten.<SEPARATORB>
+---------------
+Jij!
+---------------
+Jij was het, hè?
+	Jij bent degene die op
+	mijn hand trapte.
+---------------
+Ik weet het niet...
+---------------
+Misschien wel...
+---------------
+Wat doet een klein meisje als jij
+	hier eigenlijk?
+---------------
+Hè?
+	Ben je soms blind of zo?
+---------------
+Wat is dat voor brief?
+---------------
+Gaat je niks aan.
+---------------
+Jij hield toch niet van Mary!
+---------------
+Wacht!
+---------------
+Hoe weet jij hoe Mary heet!?
+---------------
+Mary?
+---------------
+Nee... je bent het niet.
+---------------
+Lijk ik op je vriendinnetje?
+---------------
+Nee... op mijn overleden vrouw.
+---------------
+Ongelooflijk...
+---------------
+Je zou haar tweelingzus kunnen zijn.
+	Je gezicht, je stem...
+---------------
+Alleen je haar en je kleren zijn
+	anders.
+---------------
+Mijn naam... is Maria.
+---------------
+Ik zie er toch niet uit als
+	een geest?
+---------------
+Zie je? Voel je hoe warm ik ben?
+---------------
+Je bent echt Mary niet...
+---------------
+Ik zei het toch, ik ben Maria.
+---------------
+Sorry, ik was... in de war.
+---------------
+Waar ga je heen?
+---------------
+Ik zoek Mary.
+	Heb je haar gezien?
+---------------
+Zei je niet dat ze dood was?
+---------------
+O ja... drie jaar geleden.
+---------------
+Maar ik kreeg een brief van haar!
+	Ze schreef dat ze wachtte
+	op onze "speciale plek."
+---------------
+En dat is hier?
+---------------
+Hoe dan ook, ik heb haar niet gezien.
+---------------
+Is dit je enige "speciale plek"?
+---------------
+Nou, het hotel ook,
+	denk ik.
+---------------
+Dat aan het meer?
+	Ik vraag me af of het er nog is...
+---------------
+Het Lakeview Hotel?
+	Ja, dat is er nog.
+---------------
+Dus het hotel was jullie "speciale
+	plek", hè?
+---------------
+Dat geloof ik graag.
+---------------
+Word niet zo boos.
+	Ik maakte maar een grapje.
+---------------
+Hoe dan ook, het is niet die kant op.
+	Het is deze kant op.
+---------------
+Ga je met me mee?
+---------------
+Wilde je me hier gewoon achterlaten?
+---------------
+Nee, maar...
+---------------
+Met al die monsters hier?
+---------------
+Nee, ik...
+---------------
+Ik ben hier helemaal alleen.
+	Alle anderen zijn weg...
+---------------
+Ik lijk op Mary, hè?
+	Je hield van haar, toch?
+---------------
+Of misschien haatte je haar...
+---------------
+Doe niet zo belachelijk.
+---------------
+Dus het is goed?
+---------------
+Ja, prima.
+---------------
+Ik wacht hier. Ik haat bowlen.
+---------------
+Ik ben hier niet om te spelen,
+	weet je?
+---------------
+Kom snel terug, oké?
+---------------
+Rende hier een klein meisje
+	naar buiten?
+---------------
+Ja, ze was te snel voor me!
+---------------
+Ga je haar niet achterna?
+---------------
+Het hotel is niet deze kant op.
+	Is dat goed?
+---------------
+Waar ga je heen?
+---------------
+Dat meisje ging niet
+	deze kant op.
+---------------
+Ik heb een <COLOR-GREEN>stalen pijp<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>moersleutel<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>moersleutel<COLOR-WHITE> gebruikt.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>oude bronzen sleutel<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>oude bronzen sleutel<COLOR-WHITE>
+	gebruikt.<SEPARATORB>
+---------------
+Daar!
+---------------
+Ik heb de <COLOR-GREEN>hondensleutel<COLOR-WHITE> uit
+	het hondenhok gehaald.<SEPARATORB>
+---------------
+Hier valt niets meer te doen.
+	Dan zoek ik maar weer verder naar Mary.<SEPARATORB>
+---------------
+Heb je Mary weer vermoord?
+---------------
+Dat was Mary niet.
+	Mary is weg.
+---------------
+Dat was gewoon iets wat ik...
+---------------
+Maria?
+---------------
+Maria.
+---------------
+Wat is er, James?
+---------------
+Ik wil jou...
+	Ik wil jou, bij me...
+---------------
+Weet je het zeker?
+---------------
+Kom op. Laten we hier weggaan.
+---------------
+En Mary dan?
+---------------
+Het is goed,
+	ik heb jou.
+---------------
+Ik moet Laura achterna.
+	Ik kan haar niet zomaar alleen laten.
+
+Misschien kan zij me ook
+	iets over Mary vertellen.<SEPARATORB>
+---------------
+Gewoon een normale muur.
+	De graffiti ziet eruit alsof een
+	kind het heeft gemaakt.<SEPARATORB>
+---------------
+Gewoon normaal afval.
+	Het heeft geen zin om
+	hierin te gaan graaien.<SEPARATORB>
+---------------
+<COLOR-BLUE>Rosewater Park<SEPARATORB>
+---------------
+Er zit niets in.<SEPARATORB>
+---------------
+Er ligt hier een kaart.<SEPARATORB>
+---------------
+<COLOR-BLUE>Lakeview Hotel<SEPARATORB>
+---------------
+Maria is dood.
+	Ik kon haar niet beschermen.
+---------------
+En Laura is ergens heen gerend.
+---------------
+Weer eens
+	kon ik niets doen om te helpen.
+---------------
+Mary...
+	Wat moet ik doen?
+---------------
+Wacht je... echt ergens
+	op mij?
+---------------
+Of is dit jouw manier om...
+---------------
+Ik ga Mary vinden.
+	Het is het enige
+	waar ik nog op kan hopen.
+---------------
+<COLOR-BLUE>Historisch Genootschap Silent Hill<SEPARATORB>
+---------------
+Deze brug is verwoest.
+	Vanaf hier kom ik niet bij het hotel.<SEPARATORB>
+---------------
+<COLOR-BLUE>Heaven's Night<SEPARATORB>
+---------------
+<COLOR-BLUE>Jacks Inn<SEPARATORB>
+---------------
+<COLOR-BLUE>Pete's Bowl-O-Rama<SEPARATORB>
+---------------
+Boten naar Lakeside Amusement Park
+	en het Lakeview Hotel.<SEPARATORB>
+---------------
+Ik heb het op mijn eigen kaart
+	gekopieerd.<SEPARATORB>
+---------------
+Dus dit is dat park...
+---------------
+Mary...
+	Ben je hier?
