@@ -94,8 +94,8 @@ Ik kan het maar beter meenemen.
 Ik heb de <COLOR-GREEN>sleutel van het
 	appartementshek<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van het appartementshek<COLOR-WHITE>
-	gebruikt.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel van het
+	appartementshek<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Ik ga alles opschrijven wat ik tot
 	nu toe heb geleerd. Misschien zal
