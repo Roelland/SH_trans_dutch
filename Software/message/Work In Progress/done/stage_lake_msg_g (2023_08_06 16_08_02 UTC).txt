@@ -1,0 +1,36 @@
+﻿--------------- strings=13 language=german
+---------------
+In drie jaar is hier
+	niets veranderd...
+---------------
+Ik heb de <COLOR-GREEN>"De Kleine
+	Zeemeermin"-muziekdoos<COLOR-WHITE>.<SEPARATORB>
+---------------
+Mary.
+---------------
+Je ziet er zo vredig uit.
+	Vergeef me dat ik je wakker maak.
+---------------
+Maar zonder jou
+	kan ik gewoon niet verder.
+---------------
+Ik kan niet leven zonder jou, Mary.
+---------------
+Deze stad, Silent Hill...
+---------------
+De Oude Goden hebben deze plek
+	niet verlaten.
+---------------
+En ze geven nog steeds macht aan
+	wie hen vereert.
+---------------
+Macht om zelfs de dood te trotseren.
+---------------
+Ah... Mary.
+---------------
+<COLOR-BLUE>WAARSCHUWING
+	VERBODEN TOEGANG<SEPARATORB>
+---------------
+Er staat een fontein in de vorm van
+	een vogel. Er komt nu geen water
+	uit.<SEPARATORB>

@@ -1,0 +1,13 @@
+﻿--------------- strings=5 language=german
+---------------
+Het is een muur.
+	Hier kom ik niet door.<SEPARATORB>
+---------------
+Een jukebox.
+	Daar heb ik nu niets aan.<SEPARATORB>
+---------------
+De koelkast gaat niet open.<SEPARATORB>
+---------------
+Het kluisje gaat niet open.<SEPARATORB>
+---------------
+Er is hier niets nuttigs.<SEPARATORB>

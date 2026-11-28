@@ -1,0 +1,110 @@
+﻿--------------- strings=44 language=german
+---------------
+Ik hoor niets meer.<SEPARATORB>
+---------------
+Er zit een ronde uitsparing
+	in de deur.<SEPARATORB>
+---------------
+Ik kan nu niet wegvluchten.<SEPARATORB>
+---------------
+Dit heb ik niet meer nodig.
+	Het is nu gewoon een lijk.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>roestkleurig ei<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>scharlakenrood ei<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb het <COLOR-GREEN>roestkleurige ei<COLOR-WHITE>
+	in de deur gelegd.<SEPARATORB>
+---------------
+Ik heb het <COLOR-GREEN>scharlakenrode ei<COLOR-WHITE>
+	in de deur gelegd.<SEPARATORB>
+---------------
+Piramidekop beweegt niet.
+	Ik hoef me geen zorgen meer
+	om hem te maken.<SEPARATORB>
+---------------
+James!
+---------------
+Stop!
+	Laat haar met rust!!
+---------------
+Laat ons allebei verdomme met rust!
+---------------
+Ik was zwak.
+---------------
+Daarom had ik jou nodig.
+---------------
+Had ik iemand nodig die me strafte
+	voor mijn zonden.
+---------------
+Maar dat is nu allemaal voorbij...
+---------------
+Ik ken de waarheid.
+	Nu is het tijd om dit te beëindigen.
+---------------
+Wat wil je, James?
+---------------
+Ik, eh, ik heb bloemen voor je.
+---------------
+Bloemen?
+	Ik wil geen verdomde bloemen.
+---------------
+Ga nou maar naar huis.
+---------------
+Mary, wat zeg je nou?
+---------------
+Kijk dan! Ik ben walgelijk!
+	Ik verdien geen bloemen.
+---------------
+Door de ziekte en de
+	medicijnen zie ik eruit als een monster.
+---------------
+Nou, waar kijk je naar?
+---------------
+Maak dat je wegkomt!
+---------------
+Laat me nou eens met rust!
+---------------
+Ik heb voor niemand nut.
+	Ik ben toch binnenkort dood.
+---------------
+Misschien vandaag, misschien morgen...
+---------------
+Het zou makkelijker zijn als ze
+	me gewoon zouden doden.
+---------------
+Maar het ziekenhuis verdient vast
+	een aardige cent aan mij.
+---------------
+Ze willen me in leven houden...
+---------------
+Ben je hier nog steeds?
+---------------
+Ik zei dat je moest gaan!
+	Ben je doof?!
+---------------
+Kom niet meer terug!
+---------------
+James...
+	Wacht...
+---------------
+Alsjeblieft, ga niet weg...
+---------------
+Blijf bij me.
+	Laat me niet alleen.
+---------------
+Ik meende het niet.
+---------------
+Alsjeblieft, James...
+---------------
+Zeg dat het goed komt.
+---------------
+Zeg dat ik niet doodga.
+---------------
+Help me...
+---------------
+Piramidekop beweegt niet meer.
+
+Het lijkt erop dat hij iets
+	vasthoudt.<SEPARATORB>

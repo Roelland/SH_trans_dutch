@@ -1,0 +1,14 @@
+﻿--------------- strings=6 language=german
+---------------
+Ze ging daar naar binnen.
+---------------
+Is er een andere weg?
+---------------
+Ja, die is er.
+---------------
+Daar doorheen.
+---------------
+Het lukt niet. Hij zit op slot.
+---------------
+James, daar kom je
+	niet doorheen.
