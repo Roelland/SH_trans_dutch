@@ -181,7 +181,8 @@ Er hangt een memo
 Het slot van het kluisje is kapot.<SEPARATORB>
 ---------------
 Documenten liggen verspreid
-	over de tafel. Er is niets bijzonders bij.<SEPARATORB>
+	over de tafel. Er is niets
+	bijzonders bij.<SEPARATORB>
 ---------------
 Er liggen medische dossiers op
 	het bureau. Niets bijzonders.<SEPARATORB>
