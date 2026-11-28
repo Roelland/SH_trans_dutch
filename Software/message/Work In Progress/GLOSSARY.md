@@ -156,3 +156,5 @@ When one copy changes, change the master and copy it to the others (keep each fi
 | Elevator doesn't move | stage_hospital_1f_f #8 | stage_labyrinth_w #1 |
 | Small room texts | "Er lijkt niets nuttigs te zijn." · "Er hangt hier een schilderij. / Er is niets bijzonders aan." · "Gewoon een normale wasmachine. / Er is niets interessants aan." | apart_e1f/e2f/e3fe/w1f/w2f |
 | Prison memo "We may visit death…" | memo_x #82 | stage_labyrinth_n (not translated yet) |
+| "Looking at this makes me feel like someone's groping around inside my skull." | common_msg #9 | stage_forest #1 (after intro pages): "Als ik hiernaar kijk, voelt het alsof / iemand in mijn schedel rondtast." |
+| "I can't turn back now…" / "Ik zei toch dat ik wilde sterven, James." | stage_end_rebirth #13 / stage_end_recovery #18 | maria #16, suicide #17/#31 |
