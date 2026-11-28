@@ -65,6 +65,10 @@ Used in m_card_x (save names "Einde - …"), result_msg and option_msg (movie me
 
 "Place + part/floor", no commas, capital per word, never longer than the English: "Hotel Alt. 3E Gang", "Appartementen West 1E", "Maria: Villa Woonkamer". Tab string max 11 chars ("Bestanden"), delete string max 27 chars.
 
+### Clock puzzle (room 208)
+
+Hand names follow the initial of the hand: **Ulysses** (uur), **Mildred** (minuut), **Scott** (seconde). English: Henry/Mildred/Scott = Hour/Minute/Second. Do not rename "Scott Fairbanks" (hospital list, unrelated). The poem rhymes (vlucht/lucht, aan/gaan).
+
 ## 3. Items — inventory name / in a sentence (green)
 
 | English | Inventory (`item_x`) | Green, in a sentence |

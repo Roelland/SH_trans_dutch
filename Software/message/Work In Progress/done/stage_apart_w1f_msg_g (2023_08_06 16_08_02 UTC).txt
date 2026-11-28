@@ -95,9 +95,8 @@ Een foto...<SEPARATORB>
 Er staat iets geschreven
 	op het bureau.<SEPARATORB>
 ---------------
-Een rij van vijf ronde deuken,
-	2,5 cm diep, zitten
-	in de tafel.<SEPARATORB>
+In de tafel zit een rij van vijf
+	ronde kuiltjes van 2,5 cm.<SEPARATORB>
 ---------------
 In welk gat zet je de
 	munt?<SEPARATORB>
@@ -113,13 +112,13 @@ Ik heb het <COLOR-GREEN>witte chrisma<COLOR-WHITE>.<SEPARATORB>
 Er is niets interessants
 	op het bureau.<SEPARATORB>
 ---------------
-Oh ... jij bent het.
+Oh... jij bent het.
 ---------------
-Ja.
+Ja...
 ---------------
 Ik ben James.
 ---------------
-Angela.
+Angela...
 ---------------
 Angela... oké.
 ---------------
@@ -131,11 +130,11 @@ Echt waar?
 ---------------
 Maar...
 ---------------
-Je bent hetzelfde als ik.
+Je bent net als ik.
 ---------------
-Het is makkelijker om gewoon te rennen.
+Het is makkelijker om te vluchten.
 ---------------
-Bovendien, het is wat we verdienen.
+Bovendien is het wat we verdienen.
 ---------------
 Nee... ik ben niet zoals jij.
 ---------------
@@ -143,7 +142,7 @@ Ben je bang?
 ---------------
 Ik... het spijt me.
 ---------------
-Het is oké...
+Het is al goed...
 ---------------
 Heb je je moeder gevonden?
 ---------------
@@ -156,14 +155,14 @@ Ik weet het niet...
 Dus alles wat je weet is dat ze in
 	deze stad woonde?
 ---------------
-Wat heb je gezegd?
+Wat zei je?
 ---------------
 Hoe weet je dat?
 ---------------
 Nou...
 ---------------
-Ik dacht gewoon, omdat dit is waar
-	je naar haar op zoek bent.
+Ik dacht gewoon, omdat je
+	haar hier zoekt.
 ---------------
 Hoe zou ik het anders weten?
 ---------------
@@ -173,28 +172,29 @@ Heb ik gelijk?
 ---------------
 Ik ben zo moe...
 ---------------
-Dus, waarom kwam je naar deze
-	stad toe?
+Waarom ben je eigenlijk naar
+	deze stad gekomen?
 ---------------
 Ik... het spijt me.
 ---------------
-Heb je de persoon gevonden waar je naar op zoek was?
+Heb je... de persoon gevonden
+	die je zoekt?
 ---------------
 Nog niet.
 ---------------
-Haar naam is Mary. Ze is mijn vrouw...
+Ze heet Mary. Ze is mijn vrouw...
 ---------------
 Het spijt me.
 ---------------
-Het is oké.
+Het is al goed.
 ---------------
-Hoe dan ook, ze is dood.
-	Ik weet niet waarom ik denk dat ze hier is.
+Hoe dan ook, ze is dood. Ik weet niet
+	waarom ik denk dat ze hier is.
 ---------------
 Is ze dood?
 ---------------
 Maak je geen zorgen, ik ben niet gek.
-	Tenminste, ik denk van niet.
+	Denk ik tenminste...
 ---------------
 Ik moet mijn mama vinden...
 ---------------
@@ -202,11 +202,11 @@ Zal ik met je meegaan?
 ---------------
 Deze stad is gevaarlijk.
 ---------------
-Nu begrijp ik wat je bedoelde daar
+Nu begrijp ik wat je bedoelde, daar
 	op de begraafplaats.
 ---------------
 Ik red me wel alleen.
-	Bovendien, ik zal je alleen maar ophouden.
+	En ik zou je toch maar ophouden.
 ---------------
 En wat doe je met... dat?
 ---------------
@@ -239,15 +239,16 @@ Het voelt alsof een kracht
 	de deur vanaf de
 	andere kant gesloten houdt.
 
-Bijna alsof ik iets of iemand moet vinden
-	voordat het me binnen zal laten.<SEPARATORB>
+Bijna alsof ik eerst iets... of
+	iemand... moet vinden voordat
+	hij me binnenlaat.<SEPARATORB>
 ---------------
 Er staat niets in de boekenkast
 	wat nuttig lijkt te zijn.<SEPARATORB>
 ---------------
 Een knuffeldier.
-	Het behoorde waarschijnlijk toe aan het
-	kind dat hier vroeger woonde.<SEPARATORB>
+	Die was vast van het kind
+	dat hier vroeger woonde.<SEPARATORB>
 ---------------
 Een kaart van de Verenigde Staten.
 	Er is niets bijzonders aan.<SEPARATORB>

@@ -14,7 +14,7 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 | 6 | memo_x_msg | 4127 | **high** — riddles/memos, shared text | - | ok | ok | - | coin riddles synced with stage_apart_w1f 2026-11-28 |
 | 7 | option_msg | 786 | **high** — full-width headers, 3D/2D strings, 4:3 | - | ok | ok | - |  |
 | 8 | stage_apart_e2f_msg | 820 | **high** — apartment riddle, also in memo_x | - | ok | ok | - |  |
-| 9 | stage_apart_w1f_msg | 863 | **high** — coin riddle (fixed 2026-11-28) | - | ok | - | - | riddles + cutscene SEPARATORB fixed 2026-11-28 |
+| 9 | stage_apart_w1f_msg | 863 | **high** — coin riddle (fixed 2026-11-28) | - | ok | ok | - | riddles + cutscene SEPARATORB fixed 2026-11-28 |
 | 10 | common_msg | 180 |  | - | ok | - | - |  |
 | 11 | config_pc_msg | 118 |  | - | ok | - | - |  |
 | 12 | result_msg | 85 |  | - | ok | - | - |  |
@@ -89,3 +89,5 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 **2026-11-28 — step 3, apartments group 1 (e1f, e3fe, e3fw, stair, w2f) done:** grammar/wording fixes (EN shown next to each fix in review).
 
 **2026-11-28 — step 3, apartments group 2 (e2f, out) done:** typos ("nie topen", "AuEr"), clock inscription, vuilstortkoker, grammar.
+
+**2026-11-28 — step 3, stage_apart_w1f done (all apartment files done):** Angela scene: "Het is makkelijker om te vluchten", subtitle lines shortened, hesitations kept; clock poem now rhymes (Ulysses/Mildred/Scott).
