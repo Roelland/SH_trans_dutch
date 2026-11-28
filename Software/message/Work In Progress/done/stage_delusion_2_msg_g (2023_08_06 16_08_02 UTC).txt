@@ -1,37 +1,36 @@
 ﻿--------------- strings=5 language=german
 ---------------
-Een zwart gat en 
-	ik zie niks.
+Het gat is donker en ik zie
+	niets.
 
-Wil je naar beneden springen?<SELECT-YES-OR-NO>
+Spring je naar beneden?<SELECT-YES-OR-NO>
 ---------------
-Er ligt een of 
+Er ligt een of
 	ander document hier.
 
-<COLOR-BLUE>11 September, 1820
-	Gevangene nummer: C-221
+<COLOR-BLUE>11 september 1820
+	Gevangenennummer: C-221
 
 Ik kan de rest niet lezen.
-	Wat is dit...?<SEPARATORB>
+	Wat is dit?<SEPARATORB>
 ---------------
 Hier hangt een foto.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Gevangenkamp Toluca
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Gebouwd tijdens de Burgeroorlog.
-	Dit werd later Toluca-gevangenis. 
-	<SEPARATORB>
+	Dit werd later Toluca-gevangenis.<SEPARATORB>
 ---------------
 Hier hangt een foto.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Spiesendood
+<CENTER-PARAGRAPH><COLOR-BLUE>Dood Door Spietsen
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Een executie in de gevangenis.
-	Dood door spiesen of wurging.
-	Het kiezen van zijn dood is het
-	laatste stukje vrijheid voor de gevangene.<SEPARATORB>
+	Dood door spietsen of wurging.
+	Zijn dood kiezen is het laatste
+	beetje vrijheid van de gevangene.<SEPARATORB>
 ---------------
 Hier hangt een schilderij.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Bloedrood en Wit banket
+<CENTER-PARAGRAPH><COLOR-BLUE>Bloedrood en Wit Banket
 	voor de Goden<SEPARATORB>

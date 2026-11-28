@@ -24,10 +24,10 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 | 16 | stage_apart_out_msg | 427 |  | - | ok | ok | - |  |
 | 17 | stage_apart_stair_msg | 44 |  | - | ok | ok | - |  |
 | 18 | stage_apart_w2f_msg | 222 |  | - | ok | ok | - |  |
-| 19 | stage_bowling_msg | 254 |  | - | ok | - | - |  |
-| 20 | stage_delusion_2_msg | 96 |  | - | ok | - | - |  |
-| 21 | stage_delusion_3_msg | 109 |  | - | ok | - | - |  |
-| 22 | stage_eddie_boss_msg | 365 |  | - | ok | - | - |  |
+| 19 | stage_bowling_msg | 254 |  | - | ok | ok | - |  |
+| 20 | stage_delusion_2_msg | 96 |  | - | ok | ok | - |  |
+| 21 | stage_delusion_3_msg | 109 |  | - | ok | ok | - |  |
+| 22 | stage_eddie_boss_msg | 365 |  | - | ok | ok | - |  |
 | 23 | stage_end_dog_msg | 8 |  | - | ok | ok | - |  |
 | 24 | stage_end_maria_msg | 144 |  | - | ok | ok | - |  |
 | 25 | stage_end_rebirth_msg | 105 |  | - | ok | ok | - |  |
@@ -39,8 +39,8 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 | 31 | stage_hospital_1fe_b_msg | 120 |  | - | ok | ok | - |  |
 | 32 | stage_hospital_1fw_b_msg | 141 |  | - | ok | ok | - |  |
 | 33 | stage_hospital_2f_b_msg | 249 |  | - | ok | ok | - |  |
-| 34 | stage_hotel_fire_msg | 170 |  | - | ok | - | - |  |
-| 35 | stage_labyrinth_w_msg | 282 |  | - | ok | - | - |  |
+| 34 | stage_hotel_fire_msg | 170 |  | - | ok | ok | - |  |
+| 35 | stage_labyrinth_w_msg | 282 |  | - | ok | ok | - |  |
 
 ## Not reviewed (on purpose)
 
@@ -95,3 +95,5 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 **2026-11-28 — step 3, hospital group done (1fe_b, 1f_f, 1fw_b, 2f_b):** Laura scenes: reversed line "Dan doe ik hem maar niet open", "Jij scheetkop!" (child insult), incomplete sentences fixed. Kept by Roel: 1f_f #30 pause "Maar vorig jaar... Mary was al...", #2 "kaart" is a real card.
 
 **2026-11-28 — step 3, endings done (maria, rebirth, recovery, suicide, dog):** "Ik zal je jouw Mary nooit teruggeven!" (was ungrammatical/reversed), natural word order, "Ik zei toch…" synced in recovery + suicide.
+
+**2026-11-28 — step 3, hotel/labyrinth/Eddie group done (hotel_fire, labyrinth_w, eddie_boss, delusion_2, delusion_3, bowling):** Eddie "ik heb een... een mens gedood..." (verb was missing), "Het is hier zo heet als de hel.", spiral key "gebruikt" restored, "Dood Door Spietsen", long lines wrapped.

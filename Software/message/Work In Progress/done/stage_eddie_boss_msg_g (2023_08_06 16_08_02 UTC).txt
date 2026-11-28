@@ -1,23 +1,23 @@
 ﻿--------------- strings=46 language=german
 ---------------
-De deur wilt niet open!<SEPARATORB>
+De deur wil niet open!<SEPARATORB>
 ---------------
 Eddie! Wat ben je aan het doen!?
 ---------------
-Waar lijkt het op?
+Wat denk je zelf?
 ---------------
-Hoe moest altijd mij hebben.
+Hij moest mij altijd hebben.
 ---------------
 "Jij dik, walgelijk stuk stront!
 	Je maakt me ziek!"
 ---------------
-"Vetzak, je bent een verspilling
-	van huid!"
+"Vetzak, je bent zonde
+	van de zuurstof!"
 ---------------
-"Je bent zo lelijk, zelfs 
-	je moeder houd niet van je!"
+"Je bent zo lelijk, zelfs
+	je moeder houdt niet van je!"
 ---------------
-Maar misschien had hij gelijk. 
+Nou, misschien had hij gelijk.
 ---------------
 Misschien ben ik niets anders dan 
 	een dik, walgelijk stuk stront.
@@ -33,13 +33,13 @@ En een lijk kan niet lachen.
 Van nu af aan, 
 	als iemand mij uitlacht,
 ---------------
-Vermoord ik hem! Simpel!
+dan vermoord ik ze! Zomaar.
 ---------------
 Eddie, ben je gek geworden?
 ---------------
 Ik wist het. Jij ook...
 ---------------
-Je bent net als hen, James.
+Je bent net als zij, James.
 ---------------
 Hé, ik bedoelde er niets mee...
 ---------------
@@ -52,7 +52,7 @@ Sinds onze eerste ontmoeting.
 ---------------
 Ik vermoord je, James!
 ---------------
-Realiseer je wat het met je doet,
+Weet je wat dat met je doet,
 	James?
 ---------------
 Als je wordt gehaat, gepest...
@@ -63,25 +63,28 @@ Als je wordt uitgelachen
 	je hele verdomde leven?
 ---------------
 Daarom ben ik weggelopen, nadat
-	ik heb de hond vermoord.
+	ik de hond had gedood.
 ---------------
 Ik rende weg als een bang, klein meisje.
 ---------------
 Ja, ik heb die hond gedood.
 	Dat was leuk.
 ---------------
-Hij probeerde zelfs op zijn eigen ingewanden te kauwen!
-	Uiteindelijk stierf hij helemaal opgerolt in een balletje.
+Hij probeerde zijn eigen ingewanden
+	eruit te kauwen! Uiteindelijk ging hij
+	opgerold als een bal dood.
 ---------------
 Toen kwam "hij" achter me aan.
-	Ik schoot hem ook neer. Recht in zijn been.
+	Ik schoot hem ook. Recht in zijn been.
 ---------------
 Hij huilde harder dan de hond!
 ---------------
-Hij gaat het wel zwaar krijgen om football 
-	te spelen, met die kapotte knie.
+Hij gaat het moeilijk krijgen met
+	football spelen, met wat er van
+	die knie over is.
 ---------------
-Denk je dat het goed is om mensen te vermoorden?
+Denk je dat het oké is
+	om mensen te vermoorden?
 ---------------
 Je hebt hulp nodig, Eddie!
 ---------------
@@ -89,23 +92,23 @@ Doe niet zo heilig, James.
 ---------------
 Deze stad heeft jou ook geroepen.
 ---------------
-Jij en ik zijn hetzelfde. 
-	We zijn niet zoals alle andere.
+Jij en ik zijn hetzelfde.
+	We zijn niet zoals andere mensen.
 ---------------
 Weet je dat dan niet?
 ---------------
-Let's Party!
+Laten we feesten!
 ---------------
 Eddie?
 ---------------
 Eddie!
 ---------------
-I... Ik heb een...
-	een mens...
+Ik... ik heb een...
+	een mens gedood...
 ---------------
 Een mens...
 ---------------
-Mary... Ben je echt gestorven
-	drie jaar geleden?
+Mary... Ben je echt drie jaar
+	geleden gestorven?
 ---------------
 Eddie...
