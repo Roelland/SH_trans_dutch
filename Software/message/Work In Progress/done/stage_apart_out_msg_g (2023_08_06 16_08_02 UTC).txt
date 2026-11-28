@@ -73,23 +73,23 @@ Wat is dit...?
 	"Nu ik er zo over nadenk... er zat
 	toch wel een steekje bij hem los."<SEPARATORB>
 ---------------
-De deur gaat nie topen.
+De deur gaat niet open.
 
-EHet voelt alsof er iets op drukt
-	van de andere kant.<SEPARATORB>
+Het voelt alsof er iets van de andere
+	kant tegenaan duwt.<SEPARATORB>
 ---------------
 Afval.
-	Ik heb geen nut voor dat.<SEPARATORB>
+	Daar heb ik niets aan.<SEPARATORB>
 ---------------
 Er zit geen brandtrap achter
 	deze deur.
 
-Misschien hebben ze het weggehaald toen
-	ze het gebouw ernaast bouwde?
+Misschien hebben ze hem weggehaald toen
+	ze het gebouw ernaast bouwden?
 
-Ik denk dat ik in gebouw kan 
-	komen als ik door het
-	raam voor me spring.<SEPARATORB>
+Ik denk dat ik het gebouw hiernaast in
+	kan als ik door het
+	raam voor me ga.<SEPARATORB>
 ---------------
 Ik heb een <COLOR-GREEN>munt [Slang]<COLOR-WHITE>.<SEPARATORB>
 ---------------

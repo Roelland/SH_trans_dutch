@@ -1,18 +1,18 @@
 ﻿--------------- strings=42 language=german
 ---------------
 Wat was dat!?
-	Het geluid komt ten noorden van hier...<SEPARATORB>
+	Een of ander geluid, ten noorden van hier...<SEPARATORB>
 ---------------
 Hij is dood.
 	Wie kan dit gedaan hebben!?<SEPARATORB>
 ---------------
-Het is te donker om het zeker te weten, maar ik
-	denk dat er iets is aan de
-	andere kant van het gat zit.
+Het is te donker om het zeker te weten,
+	maar ik denk dat er iets aan de andere
+	kant van het gat zit.
 
 Wil je het onderzoeken?<SELECT-YES-OR-NO>
 ---------------
-Er is niets meer in het gat.<SEPARATORB>
+Er zit niets meer in het gat.<SEPARATORB>
 ---------------
 Dit briefje? Het moet zijn van
 	de persoon die hier woonde.<SEPARATORB>
@@ -25,13 +25,13 @@ Dit briefje? Het moet zijn van
 	Scott rust niet op drie,
 	maar op vijftien.<SEPARATORB>
 ---------------
-Er staat iets geschreven 
+Er staat iets geschreven
 	op de klok.
 
-<COLOR-BLUE>De littekens uit het verleden zullen
-	de spijker verwijderen die de Tijd stopt<SEPARATORB>
+<COLOR-BLUE>Littekens uit het verleden verwijderen
+	de spijker die de Tijd stilzet.<SEPARATORB>
 ---------------
-Wat is dit...?<SEPARATORB>
+Wat is dit?<SEPARATORB>
 ---------------
 <CENTER-PER-LINE><COLOR-BLUE>Ulysses
 	Mildred
@@ -65,21 +65,21 @@ Er zijn krassen op de vloer
 Wil je de klok duwen?<SELECT-YES-OR-NO>
 ---------------
 Hoe hard ik ook duw,
-	het beweegt niet.
-	Het is alsof het aan de grond vastzit.<SEPARATORB>
+	hij beweegt niet.
+	Het is alsof hij aan de grond vastzit.<SEPARATORB>
 ---------------
-Dit is een vuilnis stortkoker.
+Dit is een vuilstortkoker.
 
 Er zit een soort vreemd
-	afval vast in het gat<SEPARATORB>
+	afval vast in het gat.<SEPARATORB>
 ---------------
 Misschien als ik iets zwaars
 	van boven laat vallen...<SEPARATORB>
 ---------------
-Het lijkt erop dat het afval dat vastzat
-	in de vuilnis stortkoker is gevallen.<SEPARATORB>
+Het lijkt erop dat het afval in de
+	vuilstortkoker naar beneden is gevallen.<SEPARATORB>
 ---------------
-AuEr liggen armen en benen verspreid
+Er liggen armen en benen verspreid
 	over de bank.
 
 Gelukkig komen ze van
@@ -106,8 +106,8 @@ Er zit een notitie vast aan een
 Er staat een titel op de voorkant
 	geschreven.
 
-<COLOR-BLUE>"Op zoek naar een andere
-	conclusie"<SEPARATORB>
+<COLOR-BLUE>"Op Zoek Naar Een Andere
+	Conclusie"<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>"De Weg Naar Morgen"
 
@@ -192,16 +192,16 @@ Er ligt een krant op de grond.
 	in geschreven.<SEPARATORB>
 ---------------
 Een grote klok.
-	Het is te donker om het goed te zien.<SEPARATORB>
+	Het is te donker om hem goed te zien.<SEPARATORB>
 ---------------
 Er is hier een krant.
-	Het lijkt erg oud te zijn.<SEPARATORB>
+	Hij lijkt erg oud te zijn.<SEPARATORB>
 ---------------
 Een televisie.
 	Er is niets ongewoons aan.<SEPARATORB>
 ---------------
-Een etalagepop.
-	Maar die kleding...<SEPARATORB>
+Gewoon een etalagepop.
+	Maar die kleren...<SEPARATORB>
 ---------------
 Een naaimachine.
 	Er is niets speciaals aan.<SEPARATORB>
@@ -212,7 +212,7 @@ Er liggen dode vlinders op het
 	bed en de grond. Er is hier niets
 	anders interessants.<SEPARATORB>
 ---------------
-Er is niets binnen in de kooi.<SEPARATORB>
+Er zit niets in de kooi.<SEPARATORB>
 ---------------
 Gewoon een normale wasmachine.
 	Er is niets interessants aan.<SEPARATORB>

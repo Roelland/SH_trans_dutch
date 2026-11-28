@@ -13,7 +13,7 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 | 5 | m_card_x_msg | 1076 | **high** — save-screen colours + 11/27-char limits | - | ok | ok | - |  |
 | 6 | memo_x_msg | 4127 | **high** — riddles/memos, shared text | - | ok | ok | - | coin riddles synced with stage_apart_w1f 2026-11-28 |
 | 7 | option_msg | 786 | **high** — full-width headers, 3D/2D strings, 4:3 | - | ok | ok | - |  |
-| 8 | stage_apart_e2f_msg | 820 | **high** — apartment riddle, also in memo_x | - | ok | - | - |  |
+| 8 | stage_apart_e2f_msg | 820 | **high** — apartment riddle, also in memo_x | - | ok | ok | - |  |
 | 9 | stage_apart_w1f_msg | 863 | **high** — coin riddle (fixed 2026-11-28) | - | ok | - | - | riddles + cutscene SEPARATORB fixed 2026-11-28 |
 | 10 | common_msg | 180 |  | - | ok | - | - |  |
 | 11 | config_pc_msg | 118 |  | - | ok | - | - |  |
@@ -21,7 +21,7 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 | 13 | stage_apart_e1f_msg | 422 |  | - | ok | ok | - | Dutch was saved as _e; moved to _g in step 0 |
 | 14 | stage_apart_e3fe_msg | 77 |  | - | ok | ok | - | Dutch was saved as _e; moved to _g in step 0 |
 | 15 | stage_apart_e3fw_msg | 88 |  | - | ok | ok | - | Dutch was saved in e3fe_g; moved + header fixed in step 0 |
-| 16 | stage_apart_out_msg | 427 |  | - | ok | - | - |  |
+| 16 | stage_apart_out_msg | 427 |  | - | ok | ok | - |  |
 | 17 | stage_apart_stair_msg | 44 |  | - | ok | ok | - |  |
 | 18 | stage_apart_w2f_msg | 222 |  | - | ok | ok | - |  |
 | 19 | stage_bowling_msg | 254 |  | - | ok | - | - |  |
@@ -87,3 +87,5 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 **2026-11-28 — step 3, option_msg done:** "Strage" = uitwijken (was "opslaan"), language entry German → "Nederlands", full-width headers translated (OPTIES, SPELOPTIES, EXTRA OPTIES, FILMMENU — check width in game), 3D/2D control names made equal, Cycle Target shortened, scenario names Dutch everywhere, descriptions in one form. All high-risk files are now reviewed.
 
 **2026-11-28 — step 3, apartments group 1 (e1f, e3fe, e3fw, stair, w2f) done:** grammar/wording fixes (EN shown next to each fix in review).
+
+**2026-11-28 — step 3, apartments group 2 (e2f, out) done:** typos ("nie topen", "AuEr"), clock inscription, vuilstortkoker, grammar.
