@@ -9,12 +9,13 @@ Ik heb de <COLOR-GREEN>sleutel van de ziekenhuislobby<COLOR-WHITE> gekregen.<SEP
 ---------------
 Ik heb ze op mijn kaart gekopieerd.<SEPARATORB>
 ---------------
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Hij die niet moedig genoeg is 
-	om vanuit de afgrond aangestaard te worden, is niet moedig
-	genoeg om in zichzelf te staren.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Wie niet moedig genoeg is
+	om vanuit de afgrond aangestaard
+	te worden, is niet moedig genoeg
+	om er zelf in te staren.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De waarheid kan alleen worden 
-	geleerd	door verder te gaan.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De waarheid kan alleen worden
+	geleerd door verder te gaan.
 
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Volg de kaart.
 	Er is een brief en een moersleutel.<SEPARATORB>

@@ -31,6 +31,10 @@ All decisions below were made by Roel and applied on 2026-11-28.
 | Lakeview Hotel, Brookhaven Hospital, Rosewater Park, Wood Side Apartments, Blue Creek Apartments, Neely's Bar, Pete's Bowl-O-Rama | **keep the English name**; translate only the generic word when it stands alone (het hotel, het ziekenhuis, het park) |
 | Purgatory | vagevuur |
 
+### Floors
+
+**Follow the game's (US) floor numbers literally**, so text matches the maps and elevator buttons: 1st floor / 1F = **1e verdieping**, 2F = 2e verdieping, 3F = 3e verdieping, basement = kelder. Never convert to "begane grond". Write **1e / 2e / 3e verdieping** (not "1ste", "derde"); save names use **1E / 2E / 3E**.
+
 ## 3. Items — inventory name / in a sentence (green)
 
 | English | Inventory (`item_x`) | Green, in a sentence |

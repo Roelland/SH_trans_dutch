@@ -282,7 +282,7 @@
 	David achtergelaten. (Je weet
 	waar hij woont, toch? De sleutel
 	ligt in de kamer bij de trap op
-	de begane grond.)
+	de eerste verdieping.)
 	Ik ben zo snel mogelijk terug, dus
 	pas alsjeblieft op het huis
 	terwijl ik weg ben.<SEPARATORB>
@@ -725,7 +725,7 @@ Er zijn veel pagina's uitgescheurd.
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Ik wil niet sterven.
 	Maar morgen zal ik
-	de dertien stappen beklimmen.
+	de dertien treden beklimmen.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Alsjeblieft, iemand, antwoord mij:
 	Waarom moet ik morgen sterven?
@@ -738,8 +738,9 @@ Er zijn veel pagina's uitgescheurd.
 	waarom ik naar ze uithaalde,"
 	mompelde hij.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>De man die gisteren werd geëxecuteerd,
-	die had gezegd dat zijn werk was om dromen te verkopen,
+<CENTER-PARAGRAPH><COLOR-BLUE>De man die gisteren werd
+	geëxecuteerd, die had gezegd dat
+	zijn werk was om dromen te verkopen,
 	zei dat het niet waar was.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Maar de man die overmorgen zal worden
@@ -747,28 +748,29 @@ Er zijn veel pagina's uitgescheurd.
 	kinderen schreeuwde terug dat het
 	waar was.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>De man die vandaag is opgehangen
-	gaf geen antwoord. "Ze zullen me
-	toch doden," zei hij. Hij was
-	betrapt op het verduisteren van publiek geld,
+<CENTER-PARAGRAPH><COLOR-BLUE>De man die vandaag is opgehangen gaf
+	geen antwoord. "Ze zullen me toch
+	doden," zei hij. Hij was betrapt op
+	het verduisteren van publiek geld,
 	dus hij heeft geen hoop op genade.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>De man die altijd rustig
 	naar zichzelf glimlacht zei: "Ik ben
 	blij, want ik zal snel bij haar zijn."
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Ik wil niet sterven.
-	Ik verlang er alleen naar om naar huis te gaan.
-	Maar ik weet dat het niet zo zal zijn.
-	Hoewel ik niets heb gedaan, is deze
-	misdaad mij opgedrongen.
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik wil niet sterven. Ik verlang er
+	alleen naar om naar huis te gaan.
+	Maar ik weet dat het niet zo zal
+	zijn. Hoewel ik niets heb gedaan, is
+	deze misdaad mij opgedrongen.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Iemand red me. Dit is geen
 	oordeel. Ze zijn bloeddorstig
 	en ik ben hun offerlam!<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>We kunnen de dood brengen over het hoofd
-	van de zondaar, maar wat heeft het voor zin?
+<CENTER-PARAGRAPH><COLOR-BLUE>We kunnen de dood brengen over het
+	hoofd van de zondaar, maar wat heeft
+	het voor zin?
 
 <CENTER-PARAGRAPH><COLOR-BLUE>In naam van vergelding,
 	namen we vandaag deel aan een bittere
@@ -809,7 +811,7 @@ Er zijn veel pagina's uitgescheurd.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Alleen draaiend aan het
 	einde van een touw,
-	het niets minder dan
+	is het niets minder dan
 	een schande voor ons allen.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Dhr. James Sunderland,
@@ -820,51 +822,51 @@ Er zijn veel pagina's uitgescheurd.
 <COLOR-BLUE>"Mistige dag,
 	 overblijfselen van het Oordeel"<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>3e verdieping patiëntenvleugel hal - 7335<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Gang patiëntenvleugel 3e verd. - 7335<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Ik ga alles opschrijven wat
-	ik tot nu toe heb geleerd. Misschien zal dat
-	jou op de een of andere manier helpen.
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik ga alles opschrijven wat ik tot
+	nu toe heb geleerd. Misschien zal
+	dat jou op de een of andere manier
+	helpen.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Als je dit leest,
 	betekent het waarschijnlijk dat ik
 	al dood ben.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Ik zag die demonen. Ze waren
-	er, dat weet ik zeker. Maar mijn vriend
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik zag die demonen. Ze waren er,
+	dat weet ik zeker. Maar mijn vriend
 	zegt dat hij niets heeft gezien.
 	Als dat waar is, betekent dit dan
 	dat wat ik zag een illusie was?
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Maar at die demon die
-	mensen daadwerkelijk, of 
-	was het slechts een soort
-	hallucinatie die mijn geest
-	heeft verzonnen, één ding weet ik
-	heel zeker, en dat is dat ik alle
-	hoop verloren heb.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Maar of die demon die mensen at nu
+	echt was, of slechts een soort
+	hallucinatie die mijn geest heeft
+	verzonnen: één ding weet ik zeker,
+	ik ben alle hoop voorbij.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Het lijkt erop dat ze worden aangetrokken door
-	licht. Daarom zijn mensen die licht nodig hebben
-	hun natuurlijke prooi. Ze reageren ook sterk op geluid.
+<CENTER-PARAGRAPH><COLOR-BLUE>Het lijkt erop dat ze worden
+	aangetrokken door licht. Daarom zijn
+	mensen die licht nodig hebben hun
+	natuurlijke prooi. Ze reageren ook
+	sterk op geluid.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Als je wilt blijven leven,
-	kun je beter gewoon in het donker gaan zitten
-	en stil blijven.
-	Maar zelfs dat zal je waarschijnlijk
-	niet redden.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Als je wilt blijven leven, kun je
+	beter gewoon in het donker gaan
+	zitten en stil blijven. Maar zelfs
+	dat zal je waarschijnlijk niet
+	redden.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Als je ze wilt aanvallen,
-	is het belangrijkste om rustig te blijven.
-	Het is gevaarlijk om een geweer af te vuren,
-	terwijl	je helemaal gek wordt van angst.
+<CENTER-PARAGRAPH><COLOR-BLUE>Als je ze wilt bevechten, is het
+	belangrijkste dat je rustig blijft.
+	Het is gevaarlijk om een wapen af
+	te vuren als je gek bent van angst.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Richt goed en haal dan
-	de trekker over. En vergeet niet om
-	ze af te maken. Ik denk dat de meeste
-	van die wezens kunt doden,
-	ook al zijn ze sterker dan
-	mensen.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Richt goed en haal dan de trekker
+	over. En vergeet niet ze af te
+	maken. Ik denk dat je de meeste van
+	die wezens kunt doden, ook al zijn
+	ze taaier dan mensen.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Ren weg.<SEPARATORB>
 ---------------
@@ -873,24 +875,25 @@ Er zijn veel pagina's uitgescheurd.
 	Ren weg! Ren weg! Ren weg! <SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Als je Mary echt wilt zien,
-	kun je beter sterven.
+	kun je maar beter doodgaan.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Maar James, je zou waarschijnlijk naar
-	een andere plek gaan dan Mary.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Maar James, misschien ga je wel
+	naar een andere plek dan Mary.<SEPARATORB>
 ---------------
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Hier was een GAT.
 	En nu is het weg.<SEPARATORB>
 ---------------
-<CENTER-PER-LINE>"Een brief en een sleutel."
+<CENTER-PER-LINE>"Er is een brief en een moersleutel."
 ---------------
 <CENTER-PER-LINE>"De sleutel is in het park."
 ---------------
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Hij die niet moedig genoeg is 
-	om vanuit de afgrond aangestaard te worden, is niet moedig
-	genoeg om in zichzelf te staren.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Wie niet moedig genoeg is
+	om vanuit de afgrond aangestaard
+	te worden, is niet moedig genoeg
+	om er zelf in te staren.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De waarheid kan alleen worden 
-	geleerd	door verder te gaan.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De waarheid kan alleen worden
+	geleerd door verder te gaan.
 
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Volg de kaart.
 	Er is een brief en een moersleutel.<SEPARATORB>
@@ -898,33 +901,34 @@ Er zijn veel pagina's uitgescheurd.
 <CENTER-PARAGRAPH><COLOR-BLUE>Of misschien ben je een dwaas.
 	De waarheid verraadt mensen meestal.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Een deel van die afgrond bevindt zich
-	in de oude samenleving.
+<CENTER-PARAGRAPH><COLOR-BLUE>Een deel van die afgrond ligt in
+	het oude Genootschap.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>De sleutel tot de samenleving
-	is in het park.
+<CENTER-PARAGRAPH><COLOR-BLUE>De sleutel van het Genootschap
+	ligt in het park.
 	Aan de voet van de biddende
 	vrouw, in de grond,
-	in een doos.
-	Om het te openen, heb ik een sleutel nodig.
+	in een kist.
+	Om die te openen heb ik een
+	moersleutel nodig.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Mijn patiënt heeft het daar begraven.
-	Ik wist het, maar deed niets.
-	Het maakte me ongemakkelijk om
-	zoiets dichtbij te hebben.
+<CENTER-PARAGRAPH><COLOR-BLUE>Mijn patiënt heeft het daar
+	begraven. Ik wist het, maar deed
+	niets. Het maakte me onrustig om
+	zoiets in de buurt te hebben.
 	Ik zocht niet naar de waarheid,
 	ik zocht naar rust.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Ik zag dat ding ook.
 	Ik vluchtte, maar het museum
 	was ook verzegeld.
-	Nu durft niemand dat
-	plaats te benaderen.
+	Nu durft niemand nog in de buurt
+	van die plek te komen.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Als je nog steeds niet wilt stoppen,
-	James,
-	Ik bid tot de Heer om
-	genade te hebben voor je eeuwige ziel.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Als je nog steeds niet wilt
+	stoppen, James,
+	dan bid ik tot de Heer om genade
+	voor je eeuwige ziel.<SEPARATORB>
 ---------------
 <CENTER-PER-LINE>"De kelder van de kelder."
 ---------------
@@ -934,13 +938,13 @@ Er zijn veel pagina's uitgescheurd.
 	en ik was zo bang.
 	Ik liet mijn kostbare ring vallen.
 	Maar ik zal nooit,
-	ooit meer terug gaan.<SEPARATORB>
+	ooit meer teruggaan.<SEPARATORB>
 ---------------
-<CENTER-PER-LINE>Schilderij 1, vanuit cel.
+<CENTER-PER-LINE>Schilderij 1, uit de cel.
 ---------------
-<CENTER-PER-LINE>Schilderij 2, vanuit cel.
+<CENTER-PER-LINE>Schilderij 2, uit de cel.
 ---------------
-<CENTER-PER-LINE>Schilderij 3, vanuit cel.
+<CENTER-PER-LINE>Schilderij 3, uit de cel.
 ---------------
 <COLOR-BLUE>Brandende Man<SEPARATORB>
 ---------------
@@ -948,26 +952,27 @@ Er zijn veel pagina's uitgescheurd.
 ---------------
 <COLOR-BLUE>436 Mensen bij een Recital<SEPARATORB>
 ---------------
-<CENTER-PER-LINE>Kaart gevonden op bar
+<CENTER-PER-LINE>Kaart gevonden op de bar
 ---------------
-<CENTER-PER-LINE>Kaart gevonden bij brug
+<CENTER-PER-LINE>Kaart gevonden bij de brug
 ---------------
 <CENTER-PER-LINE>Dagboek van een gevangenisbewaker
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Gevangenen voelen geen berouw.
-	In feite beschouwen ze zichzelf
-	niet eens als schurken. Zelfs de
-	meest ongeschoolde bruut zal de
-	weinige woorden die hij kent gebruiken om
+<CENTER-PARAGRAPH><COLOR-BLUE>Gevangenen voelen geen berouw. In
+	feite beschouwen ze zichzelf niet
+	eens als schurken. Zelfs de meest
+	ongeschoolde bruut zal de weinige
+	woorden die hij kent gebruiken om
 	zichzelf te rechtvaardigen.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>En zulke nietige dromen hebben ze,
-	zelfs in het donker bloeiend. Gevangenen
-	zijn daarop geen uitzondering.
+	zelfs in het donker bloeiend.
+	Gevangenen zijn daarop geen
+	uitzondering.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Hoe vuil of weerzinwekkend
-	het eigen leven en bestaan ook moge zijn,
-	de menselijke aard is blijvend. <SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Hoe vuil of weerzinwekkend het eigen
+	leven en bestaan ook moge zijn, de
+	menselijke aard is blijvend.<SEPARATORB>
 ---------------
 <CENTER-PER-LINE>Binnenste Tuin Grafsteen
 ---------------
@@ -976,50 +981,57 @@ Er zijn veel pagina's uitgescheurd.
 <CENTER-PER-LINE>"Verloren Herinneringen"
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Met jou stierf de vreugde.
-	Alleen wanhoop en een
-	toekomst van zinloze morgens blijven over.
+	Alleen wanhoop en een toekomst
+	van zinloze morgens blijven over.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Maar ik zal nooit opgeven.
-	Eén, om je mooie glimlach weer te zien.
-	Eén, om de zegeningen van de goden te smeken.
+	Eén, om je mooie glimlach
+	weer te zien.
+	Eén, om de zegen van
+	de goden af te smeken.
 	Ik wacht op die dag.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Als de planken alles bedekken,
+<CENTER-PARAGRAPH><COLOR-BLUE>Als de borden alles bedekken,
 	Zal ook alle droefheid bedekt zijn
 	Maar tot mijn dromen
 	terugkeren naar de werkelijkheid,
-	Zal ik alle pijn moeten slikken.<SEPARATORB>
+	Zal ik alle pijn
+	moeten slikken.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Acacia
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Een geslacht van groenblijvende bomen van de
-	mimosastam van de vlinderbloemenfamilie.
-	Zijn kleine bloemen zijn geel of wit
-	en groeien in trossen. Veelvoorkomende
-	soorten zijn onder andere de "gomboom."
+<CENTER-PARAGRAPH><COLOR-BLUE>Een geslacht van groenblijvende
+	bomen van de mimosastam van de
+	vlinderbloemenfamilie. Zijn kleine
+	bloemen zijn geel of wit en groeien
+	in trossen. Veelvoorkomende soorten
+	zijn onder andere de "gomboom."
 
-<CENTER-PARAGRAPH><COLOR-BLUE>De Acaciaboom is een krachtig symbool
-	in vele religies over de hele wereld.
-	In het christendom staat het voor eeuwig
-	leven en moraliteit.
+<CENTER-PARAGRAPH><COLOR-BLUE>De Acaciaboom is een krachtig
+	symbool in vele religies over de
+	hele wereld. In het christendom
+	staat het voor eeuwig leven en
+	moraliteit.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>In het oude Egypte stond het voor
-	zuiverheid en wedergeboorte, terwijl het in het
-	oude Babylonië werd beschouwd als de
-	boom van de Godin Ishtar en het was
-	een symbool van leven.
+	zuiverheid en wedergeboorte, terwijl
+	het in het oude Babylonië werd
+	beschouwd als de boom van de Godin
+	Ishtar en het was een symbool van
+	leven.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Het was ook een heilige boom voor de
-	oude Joden, die de heilige
-	Ark des Verbonds ervan bouwden en
-	voor wie het een vreedzame
-	dood en een verlossing van verdriet betekende.<SEPARATORB>
+	oude Joden, die de heilige Ark des
+	Verbonds ervan bouwden en voor wie
+	het een vreedzame dood en een
+	verlossing van verdriet betekende.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>"Verloren Herinneringen"
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb het sterkste vertrouwen - je mag
-	het zelfs geloof noemen - in het wonder
-	genamed "Opstanding van de Doden."
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb het sterkste vertrouwen - je
+	mag het zelfs geloof noemen - in het
+	wonder genaamd "Opstanding van de
+	Doden."
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Op de heuvel waar
 	het licht neerdaalde,
@@ -1029,20 +1041,22 @@ Er zijn veel pagina's uitgescheurd.
 	het vat van de nacht,
 	werd het graf een open veld.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>De mensen huilden van angst en vreugde
-	bij de hereniging, maar mijn geloof in de
-	redding van Xuchilpaba wankelde niet.
+<CENTER-PARAGRAPH><COLOR-BLUE>De mensen huilden van angst en
+	vreugde bij de hereniging, maar mijn
+	geloof in de redding van Xuchilpaba
+	wankelde niet.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Het wordt ook gesproken in de oude
-	legendes. De oorspronkelijke aanbidders
-	geloofden niet dat de dood het
-	einde was, maar dat het simpelweg het pad was
-	waarlangs de overledene terugkeerde naar
-	de natuur. Ze geloofden ook dat het
+<CENTER-PARAGRAPH><COLOR-BLUE>Er wordt ook over gesproken in de
+	oude legendes. De oorspronkelijke
+	aanbidders geloofden niet dat de
+	dood het einde was, maar dat het
+	simpelweg het pad was waarlangs de
+	overledene terugkeerde naar de
+	natuur. Ze geloofden ook dat het
 	proces omkeerbaar was.
 
-Er is iets afgedrukt
-	aan de onderkant van de pagina.
+Onderaan de pagina staat iets
+	gedrukt.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Bloed = Rood,
 	Mist = Wit,
