@@ -54,7 +54,8 @@ Het is niet lang genoeg.<SEPARATORB>
 Er zit een kap over de
 	liftknop.
 
-Hij zit op slot en ik krijg hem niet open.<SEPARATORB>
+Hij zit op slot en ik krijg hem
+	niet open.<SEPARATORB>
 ---------------
 Ik heb wat <COLOR-GREEN>haar<COLOR-WHITE>.<SEPARATORB>
 ---------------
