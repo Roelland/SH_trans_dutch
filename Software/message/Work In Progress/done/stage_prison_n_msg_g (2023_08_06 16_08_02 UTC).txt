@@ -74,7 +74,8 @@ Ik heb een <COLOR-GREEN>aansteker<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Iemand vermoorden is niks bijzonders.
 ---------------
-Gewoon het pistool tegen z'n hoofd... pang!
+Gewoon het pistool tegen z'n
+	hoofd... pang!
 ---------------
 Jij... heb jij hem vermoord?
 ---------------
