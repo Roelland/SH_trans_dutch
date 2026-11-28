@@ -47,6 +47,20 @@ All decisions below were made by Roel and applied on 2026-11-28.
 
 Used in m_card_x (save names "Einde - …"), result_msg and option_msg (movie menu "… - Einde").
 
+### Scenarios
+
+| English | Dutch |
+|---|---|
+| Letter From Silent Heaven | **Brief Uit Silent Heaven** (main menu in capitals: BRIEF UIT SILENT HEAVEN) |
+| Born From A Wish | **Geboren Uit Een Wens** |
+
+### Options menu (option_msg)
+
+- The German slot is Dutch now: the language entry "German" = **Nederlands**.
+- Same function = same name in 3D and 2D control lists (Actie/Bevestigen, Wapen gereed, Zoekweergave). Strafe = **uitwijken**, Guard = **afweren**, Use Health = **Herstelitem gebruiken**, Cycle Target = **Vorig/Volgend doelwit**.
+- Descriptions end in a verb: "… instellen", "… inschakelen", "… aanpassen".
+- Full-width headers (A–Z only) with `<XOFFSET-03>` around Ｉ: ＯＰＴＩＥＳ, ＳＰＥＬＯＰＴＩＥＳ, ＥＸＴＲＡ　ＯＰＴＩＥＳ, ＦＩＬＭＭＥＮＵ.
+
 ### Save names (m_card_x)
 
 "Place + part/floor", no commas, capital per word, never longer than the English: "Hotel Alt. 3E Gang", "Appartementen West 1E", "Maria: Villa Woonkamer". Tab string max 11 chars ("Bestanden"), delete string max 27 chars.

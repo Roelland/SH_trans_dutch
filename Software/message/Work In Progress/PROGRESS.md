@@ -12,7 +12,7 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 | 4 | letter_w2_msg | 10 | **high** — TEXT-POS, keep in sync | - | ok | ok | - |  |
 | 5 | m_card_x_msg | 1076 | **high** — save-screen colours + 11/27-char limits | - | ok | ok | - |  |
 | 6 | memo_x_msg | 4127 | **high** — riddles/memos, shared text | - | ok | ok | - | coin riddles synced with stage_apart_w1f 2026-11-28 |
-| 7 | option_msg | 786 | **high** — full-width headers, 3D/2D strings, 4:3 | - | ok | - | - |  |
+| 7 | option_msg | 786 | **high** — full-width headers, 3D/2D strings, 4:3 | - | ok | ok | - |  |
 | 8 | stage_apart_e2f_msg | 820 | **high** — apartment riddle, also in memo_x | - | ok | - | - |  |
 | 9 | stage_apart_w1f_msg | 863 | **high** — coin riddle (fixed 2026-11-28) | - | ok | - | - | riddles + cutscene SEPARATORB fixed 2026-11-28 |
 | 10 | common_msg | 180 |  | - | ok | - | - |  |
@@ -83,3 +83,5 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 **2026-11-28 — step 3, letters done (letter_msg, letter_w1, letter_w2):** every string has the same number of lines as the English (max 37 chars), so the English TEXT-POS values are used in all three files (letter_w1 had German values). Translation fixes #3, 6, 7, 9, 14, 16, 17, 19, 21, 22, 26, 29–31, 33, 35. In-game: test text crawl vs Mary's voice in the In Water ending and one other ending.
 
 **2026-11-28 — step 3, m_card_x done:** missing COLOR-RED (#55) restored, 7 English strings translated, typos (Appartment, Ziekenuis, Woonmaker, Labyrinth…), save names in one fixed form, tab string "Bestanden" (≤11), ending names choice B (Dutch) applied to m_card_x + option_msg movie menu. Also: `<COLOR-GROEN>` → `<COLOR-GREEN>` in stage_apart_out #6, missing COLOR-BLUE in stage_apart_w2f #4. Checker now also compares COLOR codes.
+
+**2026-11-28 — step 3, option_msg done:** "Strage" = uitwijken (was "opslaan"), language entry German → "Nederlands", full-width headers translated (OPTIES, SPELOPTIES, EXTRA OPTIES, FILMMENU — check width in game), 3D/2D control names made equal, Cycle Target shortened, scenario names Dutch everywhere, descriptions in one form. All high-risk files are now reviewed.

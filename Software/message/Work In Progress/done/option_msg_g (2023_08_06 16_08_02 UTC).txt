@@ -8,8 +8,8 @@ Helderheidsniveau
 ---------------
 Schermhelderheid aanpassen
 ---------------
-      Aanpassen tot verticale lijnen vaag verschijnen.
-                         (Standaardniveau: 3)
+    Pas aan tot de lijnen vaag zichtbaar zijn.
+	                     (Standaardniveau: 3)
 ---------------
 Ｌ<XOFFSET-02>ｅ<XOFFSET-04>ｖ<XOFFSET-04>ｅ<XOFFSET-06>ｌ<XOFFSET-04>　<VARIABLE-01>
 ---------------
@@ -33,13 +33,13 @@ Richten
 ---------------
 Licht
 ---------------
-Rennen/Beschermen
+Rennen/Afweren
 ---------------
 Zoekweergave
 ---------------
-Links opslaan
+Links uitwijken
 ---------------
-Rechts opslaan
+Rechts uitwijken
 ---------------
 Pauze
 ---------------
@@ -65,9 +65,9 @@ Zacht
 ---------------
 Hard
 ---------------
-Auto Laden
+Automatisch laden
 ---------------
-Auto-laden instellen bij opstarten
+Automatisch laden bij opstarten
 ---------------
 Luidsprekerconfig.
 ---------------
@@ -81,21 +81,21 @@ Stereo/Koptelefoon
 ---------------
 Mono
 ---------------
-BGM Volume
+Muziekvolume
 ---------------
-Achtergrondmuziek volume aanpassen
+Volume achtergrondmuziek aanpassen
 ---------------
-SFX Volume
+Effectvolume
 ---------------
 Volume geluidseffecten aanpassen
 ---------------
 Wapen gereed
 ---------------
-Stel gedrag in om wapen gereed te maken
+Gedrag bij wapen gereed houden instellen
 ---------------
-Drukken
+Vasthouden
 ---------------
-Schakelen
+Omschakelen
 ---------------
 Bloedkleur
 ---------------
@@ -109,23 +109,23 @@ Zwart
 ---------------
 Zoekweergave
 ---------------
-Stel gedrag in om zoekweergave te gebruiken
+Gedrag van zoekweergave instellen
 ---------------
-Terugtocht Draaien
+Achteruit draaien
 ---------------
-Stel draairichting in voor terugtocht
+Draairichting bij terugtrekken instellen
 ---------------
 Beweging
 ---------------
-Stel standaard bewegingssnelheid in
+Standaard bewegingssnelheid instellen
 ---------------
-Automatisch Richten
+Automatisch richten
 ---------------
-Stel automatisch richten aan/uit in
+Automatisch richten aan/uit
 ---------------
 Weergavemodus
 ---------------
-Stel zoekweergave knopeffect in
+Werking van zoekweergaveknop instellen
 ---------------
 Zoeken
 ---------------
@@ -133,7 +133,7 @@ Zelfweergave
 ---------------
 Munitie Aanpassen
 ---------------
-Aanpassen vermenigvuldiger voor munitie pickups
+Vermenigvuldiger voor gevonden munitie
 ---------------
 x <VARIABLE-01>
 ---------------
@@ -145,9 +145,9 @@ Normaal
 ---------------
 Omgekeerd
 ---------------
-ＯＰＴ<XOFFSET-03>Ｉ<XOFFSET-03>ＯＮＳ
+ＯＰＴ<XOFFSET-03>Ｉ<XOFFSET-03>ＥＳ
 ---------------
-ＧＡＭＥ　ＯＰＴ<XOFFSET-03>Ｉ<XOFFSET-03>ＯＮＳ
+ＳＰＥＬＯＰＴ<XOFFSET-03>Ｉ<XOFFSET-03>ＥＳ
 ---------------
 Ondertitels
 ---------------
@@ -155,13 +155,13 @@ Ondertitels inschakelen
 ---------------
 Taal
 ---------------
-Selecteer spel taal
+Speltaal kiezen
 ---------------
 Japans
 ---------------
 Engels
 ---------------
-Duits
+Nederlands
 ---------------
 Frans
 ---------------
@@ -175,7 +175,7 @@ Roterend (3D)
 ---------------
 Directioneel (2D)
 ---------------
-Stel karakterbewegingsstijl in
+Bewegingsstijl van personage instellen
 ---------------
 Herstellen
 ---------------
@@ -195,11 +195,11 @@ Ingezoomd
 ---------------
 Uitgezoomd
 ---------------
-Ruis Effect
+Ruiseffect
 ---------------
 Ruisfilter inschakelen
 ---------------
-Stel standaard weergavegrootte in voor kaarten
+Standaardformaat van de kaart instellen
 ---------------
 Rechts richten
 ---------------
@@ -211,15 +211,15 @@ Rennen
 ---------------
 Analoog
 ---------------
-Stel geluidskwaliteit in
+Geluidskwaliteit instellen
 ---------------
 Geluidskwaliteit
 ---------------
 Goed
 ---------------
-Draai Links:
+Links draaien:
 ---------------
-Draai Rechts:
+Rechts draaien:
 ---------------
 Voorwaarts bewegen:
 ---------------
@@ -235,17 +235,17 @@ Annuleren:
 ---------------
 Overslaan/Pauzeren:
 ---------------
-Rennen/Beschermen:
+Rennen/Afweren:
 ---------------
 Zoekweergave:
 ---------------
 Inventaris:
 ---------------
-Licht Aan/Uit:
+Licht aan/uit:
 ---------------
 Kaart:
 ---------------
-Gezondheid Gebruiken:
+Herstelitem gebruiken:
 ---------------
 Wapen gereed:
 ---------------
@@ -255,7 +255,7 @@ Vorig wapen:
 ---------------
 Herladen:
 ---------------
-Wapen deactiveren:
+Wapen afleggen:
 ---------------
 Snel opslaan:
 ---------------
@@ -269,19 +269,19 @@ Voorwaarts bewegen:
 ---------------
 Achterwaarts bewegen:
 ---------------
-Doelwit links wisselen:
+Vorig doelwit:
 ---------------
-Doelwit rechts wisselen:
+Volgend doelwit:
 ---------------
-Actie:
+Actie/Bevestigen:
 ---------------
 Annuleren:
 ---------------
 Overslaan / Pauzeren:
 ---------------
-Rennen / Beschermen:
+Rennen / Afweren:
 ---------------
-Zoekmodus:
+Zoekweergave:
 ---------------
 Inventaris:
 ---------------
@@ -289,9 +289,9 @@ Licht Aan / Uit:
 ---------------
 Kaart:
 ---------------
-Gezondheid gebruiken:
+Herstelitem gebruiken:
 ---------------
-Richtvergrendeling:
+Wapen gereed:
 ---------------
 Volgend wapen:
 ---------------
@@ -299,7 +299,7 @@ Vorig wapen:
 ---------------
 Herladen:
 ---------------
-Wapen deactiveren:
+Wapen afleggen:
 ---------------
 Snel opslaan:
 ---------------
@@ -331,11 +331,11 @@ Knop
 ---------------
 Terug
 ---------------
-Gedaan
+Klaar
 ---------------
 Geavanceerde Opties
 ---------------
-ＡＤＶＡＮＣＥＤ　ＯＰＴ<XOFFSET-03>Ｉ<XOFFSET-03>ＯＮＳ
+ＥＸＴＲＡ　ＯＰＴ<XOFFSET-03>Ｉ<XOFFSET-03>ＥＳ
 ---------------
 Resolutie
 ---------------
@@ -379,11 +379,11 @@ Dolby Digital 5.1
 ---------------
 Niet Beschikbaar
 ---------------
-Spel Opties
+Spelopties
 ---------------
-Bekijk extra gameplay opties
+Extra spelopties bekijken
 ---------------
-Bekijk grafische en geluidsopties
+Grafische en geluidsopties bekijken
 ---------------
 Lens Flare
 ---------------
@@ -407,31 +407,31 @@ Direct
 ---------------
 Schermresolutie aanpassen
 ---------------
-Dynamische schaduwen
+Dynamische schaduwen inschakelen
 ---------------
-Stel mistcomplexiteit in
+Mistcomplexiteit instellen
 ---------------
-Schakel nabewerkingseffecten in
+Nabewerkingseffecten inschakelen
 ---------------
-Stel software 3D-geluidskwaliteit in
+Kwaliteit van software-3D-geluid instellen
 ---------------
-Schakel Dolby Digital 5.1-geluid in
+Dolby Digital 5.1-geluid inschakelen
 ---------------
-Schakel lensflare-effecten in
+Lensflare-effecten inschakelen
 ---------------
-Schakel hoge resolutie texturen in
+Texturen met hoge resolutie inschakelen
 ---------------
-Film Menu
+Filmmenu
 ---------------
-ＭＯＶ<XOFFSET-03>Ｉ<XOFFSET-03>Ｅ　ＭＥＮＵ
+Ｆ<XOFFSET-03>Ｉ<XOFFSET-03>ＬＭＭＥＮＵ
 ---------------
-Bekijk de in-game FMV's
+In-game filmpjes bekijken
 ---------------
 Kies een film om te bekijken
 ---------------
-Introductie Collage
+Introductiecollage
 ---------------
-Introductie Collage - Gesproken Versie
+Introductiecollage - gesproken versie
 ---------------
 James in het toilet
 ---------------
@@ -449,7 +449,7 @@ Hotel flashback
 ---------------
 Maria en James in het ziekenhuis
 ---------------
-Maria achter tralies
+Maria achter de tralies
 ---------------
 Eddie op de vloer
 ---------------
@@ -465,7 +465,7 @@ Van Koele Meren - Einde
 ---------------
 Verlossing - Einde
 ---------------
-Born From a Wish - Einde
+Geboren Uit Een Wens - Einde
 ---------------
 Hond - Einde
 ---------------
@@ -501,10 +501,10 @@ MOEILIJK
 ---------------
 NORMAAL
 ---------------
-GEMAKKELIJK
+MAKKELIJK
 ---------------
 BEGINNER
 ---------------
-HOOFDSCENARIO: Letter From Silent Heaven
+HOOFDSCENARIO: Brief Uit Silent Heaven
 ---------------
-SUBSCENARIO: Born From A Wish
+SUBSCENARIO: Geboren Uit Een Wens
