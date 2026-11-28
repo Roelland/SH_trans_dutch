@@ -89,16 +89,16 @@ Ik heb de <COLOR-GREEN>kloksleutel<COLOR-WHITE> gekregen.<SEPARATORB>
 ---------------
 Ik heb een <COLOR-GREEN>zaklamp<COLOR-WHITE> gekregen.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel voor kamer 202<COLOR-WHITE> gekregen.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel van kamer 202<COLOR-WHITE> gekregen.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>kloksleutel<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel voor kamer 202<COLOR-WHITE> gebruikt.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel van kamer 202<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel voor de brandtrap<COLOR-WHITE> gebruikt.<SEPARATORB>
+Ik heb de <COLOR-GREEN>brandtrapsleutel<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
 Oh mijn God...
-	Wie zou...!?<SEPARATORB>
+	Wie zou...!?
 ---------------
 Er zit een notitie vast aan een
 	uitgeknipt tijdschriftartikel.
@@ -130,7 +130,7 @@ Er staat een titel op de voorkant
 	en spelen in de frisse lucht, in plaats van alleen maar
 	binnen zitten en moeilijke boeken lezen.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>"Hoe een Gelukkig Paar te zijn"
+<CENTER-PARAGRAPH><COLOR-BLUE>"Hoe Blijf Je Een Gelukkig Stel"
 
 <CENTER-PARAGRAPH><COLOR-BLUE>  Hou je echt van haar?
 	In ziekte en gezondheid?
@@ -151,7 +151,7 @@ Er staat een titel op de voorkant
 	geluk, zal alles op het
 	einde goed komen.<SEPARATORB>
 ---------------
-CENTER-PARAGRAPH><COLOR-BLUE>"De Gekozen Dood"
+<CENTER-PARAGRAPH><COLOR-BLUE>"De Gekozen Dood"
 
 <CENTER-PARAGRAPH><COLOR-BLUE>  Wanneer het leven gevuld is met niets
 	dan wanhoop, kiezen sommige mensen
@@ -200,8 +200,7 @@ Een etalagepop.
 Een naaimachine.
 	Er is niets speciaals aan.<SEPARATORB>
 ---------------
-Er is niets dat
-	nuttig lijkt te zijn.<SEPARATORB>
+Er lijkt niets nuttigs te zijn.<SEPARATORB>
 ---------------
 Er liggen dode vlinders op het
 	bed en de grond. Er is hier niets
@@ -209,5 +208,5 @@ Er liggen dode vlinders op het
 ---------------
 Er is niets binnen in de kooi.<SEPARATORB>
 ---------------
-Een normale wasmachine.
-	Er is niets interessants.<SEPARATORB>
+Gewoon een normale wasmachine.
+	Er is niets interessants aan.<SEPARATORB>

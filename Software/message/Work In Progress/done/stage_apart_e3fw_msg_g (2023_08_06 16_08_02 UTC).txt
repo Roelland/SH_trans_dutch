@@ -1,6 +1,6 @@
 ﻿--------------- strings=10 language=german
 ---------------
-Ik heb een <COLOR-GREEN>handpistool<COLOR-WHITE> gekregen.<SEPARATORB>
+Ik heb een <COLOR-GREEN>pistool<COLOR-WHITE> gekregen.<SEPARATORB>
 ---------------
 De muur is bezaaid met kogelgaten.<SEPARATORB>
 ---------------

@@ -6,41 +6,41 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 
 | # | File | Words | Priority / risk | 1. Auto-check | 2. Glossary & sync | 3. Language review | 4. In-game test | Notes |
 |---|------|------:|-----------------|:---:|:---:|:---:|:---:|-------|
-| 1 | item_x_msg | 2474 | **high** — Put on shelf (small font), item names = glossary | - | - | - | - | string 20 'Put on shelf' was missing; inserted 'Op de plank leggen' — test in game |
-| 2 | letter_msg | 460 | **high** — TEXT-POS, keep in sync with w1/w2 | - | - | - | - |  |
-| 3 | letter_w1_msg | 457 | **high** — TEXT-POS, keep in sync | - | - | - | - |  |
-| 4 | letter_w2_msg | 10 | **high** — TEXT-POS, keep in sync | - | - | - | - |  |
-| 5 | m_card_x_msg | 1076 | **high** — save-screen colours + 11/27-char limits | - | - | - | - |  |
-| 6 | memo_x_msg | 4127 | **high** — riddles/memos, shared text | - | - | - | - | coin riddles synced with stage_apart_w1f 2026-11-28 |
-| 7 | option_msg | 786 | **high** — full-width headers, 3D/2D strings, 4:3 | - | - | - | - |  |
-| 8 | stage_apart_e2f_msg | 820 | **high** — apartment riddle, also in memo_x | - | - | - | - |  |
-| 9 | stage_apart_w1f_msg | 863 | **high** — coin riddle (fixed 2026-11-28) | - | - | - | - | riddles + cutscene SEPARATORB fixed 2026-11-28 |
-| 10 | common_msg | 180 |  | - | - | - | - |  |
-| 11 | config_pc_msg | 118 |  | - | - | - | - |  |
-| 12 | result_msg | 85 |  | - | - | - | - |  |
-| 13 | stage_apart_e1f_msg | 422 |  | - | - | - | - | Dutch was saved as _e; moved to _g in step 0 |
-| 14 | stage_apart_e3fe_msg | 77 |  | - | - | - | - | Dutch was saved as _e; moved to _g in step 0 |
-| 15 | stage_apart_e3fw_msg | 88 |  | - | - | - | - | Dutch was saved in e3fe_g; moved + header fixed in step 0 |
-| 16 | stage_apart_out_msg | 427 |  | - | - | - | - |  |
-| 17 | stage_apart_stair_msg | 44 |  | - | - | - | - |  |
-| 18 | stage_apart_w2f_msg | 222 |  | - | - | - | - |  |
-| 19 | stage_bowling_msg | 254 |  | - | - | - | - |  |
-| 20 | stage_delusion_2_msg | 96 |  | - | - | - | - |  |
-| 21 | stage_delusion_3_msg | 109 |  | - | - | - | - |  |
-| 22 | stage_eddie_boss_msg | 365 |  | - | - | - | - |  |
-| 23 | stage_end_dog_msg | 8 |  | - | - | - | - |  |
-| 24 | stage_end_maria_msg | 144 |  | - | - | - | - |  |
-| 25 | stage_end_rebirth_msg | 105 |  | - | - | - | - |  |
-| 26 | stage_end_recovery_msg | 234 |  | - | - | - | - |  |
-| 27 | stage_end_suicide_msg | 234 |  | - | - | - | - | Dutch was saved as _e; moved to _g in step 0 |
-| 28 | stage_forest_msg | 356 |  | - | - | - | - | Dutch was saved as _e; moved to _g in step 0 |
-| 29 | stage_heaven_night_msg | 129 |  | - | - | - | - |  |
-| 30 | stage_hospital_1f_f_msg | 709 |  | - | - | - | - |  |
-| 31 | stage_hospital_1fe_b_msg | 120 |  | - | - | - | - |  |
-| 32 | stage_hospital_1fw_b_msg | 141 |  | - | - | - | - |  |
-| 33 | stage_hospital_2f_b_msg | 249 |  | - | - | - | - |  |
-| 34 | stage_hotel_fire_msg | 170 |  | - | - | - | - |  |
-| 35 | stage_labyrinth_w_msg | 282 |  | - | - | - | - |  |
+| 1 | item_x_msg | 2474 | **high** — Put on shelf (small font), item names = glossary | - | ok | - | - | string 20 'Put on shelf' was missing; inserted 'Op de plank leggen' — test in game |
+| 2 | letter_msg | 460 | **high** — TEXT-POS, keep in sync with w1/w2 | - | ok | - | - |  |
+| 3 | letter_w1_msg | 457 | **high** — TEXT-POS, keep in sync | - | ok | - | - |  |
+| 4 | letter_w2_msg | 10 | **high** — TEXT-POS, keep in sync | - | ok | - | - |  |
+| 5 | m_card_x_msg | 1076 | **high** — save-screen colours + 11/27-char limits | - | ok | - | - |  |
+| 6 | memo_x_msg | 4127 | **high** — riddles/memos, shared text | - | ok | part 1/3 | - | coin riddles synced with stage_apart_w1f 2026-11-28 |
+| 7 | option_msg | 786 | **high** — full-width headers, 3D/2D strings, 4:3 | - | ok | - | - |  |
+| 8 | stage_apart_e2f_msg | 820 | **high** — apartment riddle, also in memo_x | - | ok | - | - |  |
+| 9 | stage_apart_w1f_msg | 863 | **high** — coin riddle (fixed 2026-11-28) | - | ok | - | - | riddles + cutscene SEPARATORB fixed 2026-11-28 |
+| 10 | common_msg | 180 |  | - | ok | - | - |  |
+| 11 | config_pc_msg | 118 |  | - | ok | - | - |  |
+| 12 | result_msg | 85 |  | - | ok | - | - |  |
+| 13 | stage_apart_e1f_msg | 422 |  | - | ok | - | - | Dutch was saved as _e; moved to _g in step 0 |
+| 14 | stage_apart_e3fe_msg | 77 |  | - | ok | - | - | Dutch was saved as _e; moved to _g in step 0 |
+| 15 | stage_apart_e3fw_msg | 88 |  | - | ok | - | - | Dutch was saved in e3fe_g; moved + header fixed in step 0 |
+| 16 | stage_apart_out_msg | 427 |  | - | ok | - | - |  |
+| 17 | stage_apart_stair_msg | 44 |  | - | ok | - | - |  |
+| 18 | stage_apart_w2f_msg | 222 |  | - | ok | - | - |  |
+| 19 | stage_bowling_msg | 254 |  | - | ok | - | - |  |
+| 20 | stage_delusion_2_msg | 96 |  | - | ok | - | - |  |
+| 21 | stage_delusion_3_msg | 109 |  | - | ok | - | - |  |
+| 22 | stage_eddie_boss_msg | 365 |  | - | ok | - | - |  |
+| 23 | stage_end_dog_msg | 8 |  | - | ok | - | - |  |
+| 24 | stage_end_maria_msg | 144 |  | - | ok | - | - |  |
+| 25 | stage_end_rebirth_msg | 105 |  | - | ok | - | - |  |
+| 26 | stage_end_recovery_msg | 234 |  | - | ok | - | - |  |
+| 27 | stage_end_suicide_msg | 234 |  | - | ok | - | - | Dutch was saved as _e; moved to _g in step 0 |
+| 28 | stage_forest_msg | 356 |  | - | ok | - | - | Dutch was saved as _e; moved to _g in step 0 |
+| 29 | stage_heaven_night_msg | 129 |  | - | ok | - | - |  |
+| 30 | stage_hospital_1f_f_msg | 709 |  | - | ok | - | - |  |
+| 31 | stage_hospital_1fe_b_msg | 120 |  | - | ok | - | - |  |
+| 32 | stage_hospital_1fw_b_msg | 141 |  | - | ok | - | - |  |
+| 33 | stage_hospital_2f_b_msg | 249 |  | - | ok | - | - |  |
+| 34 | stage_hotel_fire_msg | 170 |  | - | ok | - | - |  |
+| 35 | stage_labyrinth_w_msg | 282 |  | - | ok | - | - |  |
 
 ## Not reviewed (on purpose)
 
@@ -51,3 +51,23 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 - `done/` — Dutch `_g` + English `_e` partner for every file.
 - `old/` — superseded versions and German originals of files that are already translated. Nothing here is used.
 - `Work In Progress/` (root) — untranslated files, after the done folder is finished.
+
+## Log
+
+**2026-11-28 — step 0:** cleanup, swapped files fixed (e1f, e3fe, e3fw, forest, end_suicide), item_x "Put on shelf" restored.
+
+**2026-11-28 — step 2 (structural fixes found while syncing):**
+- letter_msg_g: stray separator line (empty string 1) removed.
+- letter_w1_msg_g: strings 13–15 were German / shifted → Dutch from letter_msg (own TEXT-POS kept).
+- memo_x_msg_g: misplaced "Er ligt hier een kaart." removed; your translation of #82 (glued to #81) split back out; SEPARATORB restored in #56/#64/#72; **VARIABLE-01 (box code) restored in #68**.
+- stage_apart_out: SEPARATORB restored in #3, #9. stage_apart_e2f: extra SEPARATORB removed from cutscene line #26.
+- stage_hospital_2f_b: translated control code `<SELECTEER-JA-OF-NEE>` → `<SELECT-YES-OR-NO>`.
+- 8 broken tags fixed (`CENTER-PARAGRAPH>` without `<`, double `<<`) in memo_x, item_x, e2f, delusion_3.
+- Result: all 35 files match the English in string count and SEPARATOR/SELECT/VARIABLE codes.
+- Open: wording decisions in GLOSSARY.md §1–5; letter_w1 uses German TEXT-POS values (letter_msg uses English ones) — decide in letter review.
+
+**2026-11-28 — step 2 applied:** glossary approved and applied (names, places, titles, ~40 item names, green text, 15 shared-text groups incl. m_card #146/#147/#150 translated). Check after: 0 structural problems, 0 differing shared texts, green item names consistent. Column "2. Glossary & sync" = ok for all files.
+
+**2026-11-28 — your glossary edits:** titles keep a capital on every word (my sentence-case change undone; your original wording restored, except typo "Overblijfsels" and "Piramidekop Schilderij"); Lyne key = "Sleutel van Lyne's huis". Re-check: 0 structural problems, 0 differing shared texts.
+
+**2026-11-28 — step 3, memo_x part 1 (strings 1–40, memo list titles):** 8 titles synced with their memo, 4 typos, 7 wording fixes; memo #75 "Landschap aan het water".

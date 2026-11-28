@@ -68,7 +68,7 @@ Wat is dit...?
 De deur gaat nie topen.
 
 EHet voelt alsof er iets op drukt
-	van de andere kant.
+	van de andere kant.<SEPARATORB>
 ---------------
 Afval.
 	Ik heb geen nut voor dat.<SEPARATORB>
@@ -88,7 +88,7 @@ Ik heb een <COLOR-GROEN>Munt [Slang]<COLOR-WHITE>.<SEPARATORB>
 De vuilniszak is gescheurd en de
 	inhoud ligt overal verspreid.<SEPARATORB>
 ---------------
-Ik heb een <COLOR-GREEN>Munt [Oude Man]<COLOR-WHITE>.<SEPARATORB>
+Ik heb een <COLOR-GREEN>munt [Oude Man]<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Ik denk dat ik nog even wat rondkijk.
-	Er klopt hier iets niet.
+	Er klopt hier iets niet.<SEPARATORB>

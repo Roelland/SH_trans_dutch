@@ -36,15 +36,14 @@ In mijn slapeloze dromen,
 	en het enige waar ik aan kan denken
 	is hoe oneerlijk het is...
 ---------------
-<TEXT-POS-161>Der Arzt kam heute. Er sagte, dass
-	ich für kurze Zeit nach Hause
-	gehen könnte.
----------------
-<TEXT-POS-032>De dokter kwam vandaag.
+<TEXT-POS-161>De dokter kwam vandaag.
 	Hij vertelde me dat ik naar huis
 	kon, voor een kort verblijf.
 ---------------
-<TEXT-POS-049>Het is waarschijnlijk mijn laatste kans om...
+<TEXT-POS-032>Het is niet dat ik beter word.
+	Het is waarschijnlijk mijn laatste kans om...
+---------------
+<TEXT-POS-049>Ik denk dat je weet wat ik bedoel...
 ---------------
 <TEXT-POS-090>Vooralsnog, ik ben blij om 
 	thuis te komen. Ik heb je vreselijk gemist.
@@ -79,7 +78,8 @@ In mijn slapeloze dromen,
 ---------------
 <TEXT-POS-113>Ondanks dat ons leven zo moest
 	eindigen, zou ik het niet ruilen voor wat 
-	dan ook. We hadden prachtige jaren samen.
+	dan ook in de wereld. 
+	We hadden prachtige jaren samen.
 ---------------
 <TEXT-POS-101>Tsja, deze brief is erg lang geworden,
 	dus ik zal afscheid van je nemen.
@@ -88,7 +88,7 @@ In mijn slapeloze dromen,
 	gevraagd om dit	aan je te geven 
 	als ik er niet meer ben.
 ---------------
-<TEXT-POS-034>Dat betekent, dat als je dit leest,
+<TEXT-POS-034>Dat betekent dat als je dit leest,
 	ik dood ben.
 ---------------
 <TEXT-POS-073>Ik kan je niet vragen 
@@ -104,6 +104,6 @@ In mijn slapeloze dromen,
 <TEXT-POS-090>Je hebt mij zoveel gegeven, en
 	ik kon niets terugdoen.  
 ---------------
-<TEXT-POS-085>Daarom wil ik dat je nu verder gaat met je leven.
-	Ga verder met je leven. Doe wat het beste
-	het beste voor je is, James.
+<TEXT-POS-085>Daarom wil ik dat je 
+	je eigen leven gaat leiden. 
+	Doe wat het beste voor jou is, James.

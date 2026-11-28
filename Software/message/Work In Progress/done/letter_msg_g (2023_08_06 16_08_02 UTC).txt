@@ -1,6 +1,5 @@
 ﻿--------------- strings=35 language=german
 ---------------
----------------
 In mijn slapeloze dromen,
 	zie ik die stad.
 ---------------

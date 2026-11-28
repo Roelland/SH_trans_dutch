@@ -10,35 +10,35 @@
 ---------------
 <CENTER-PER-LINE>Muurkrassen
 ---------------
-<CENTER-PER-LINE>Drie wijzers staan op drie verschillende hoogtes.
+<CENTER-PER-LINE>Drie wijzers van drie verschillende lengtes.
 ---------------
 <CENTER-PER-LINE>"Drie verschillende maten, de tijd is op de vlucht."
 ---------------
-<CENTER-PER-LINE>Artikel over het moordincident
+<CENTER-PER-LINE>Artikel over een moordzaak
 ---------------
-<CENTER-PER-LINE>Bezienswaardigheden brochure
+<CENTER-PER-LINE>Toeristenbrochure
 ---------------
-<CENTER-PER-LINE>Portomonee in wc
+<CENTER-PER-LINE>Portemonnee in de wc-pot
 ---------------
 <CENTER-PER-LINE>Verscheurde foto
 ---------------
-<CENTER-PER-LINE>"Beste Tim"
+<CENTER-PER-LINE>"Lieve Tim"
 ---------------
-<CENTER-PER-LINE>"Drie klinkende munten in vijf gaten"
+<CENTER-PER-LINE>"Drie blinkende munten in vijf gaten"
 ---------------
-<CENTER-PER-LINE>"De eerst ligt de zetel van Hem"
+<CENTER-PER-LINE>"Eerste is van hem"
 ---------------
-<CENTER-PER-LINE>"Als munten in de wazige aether gegooid"
+<CENTER-PER-LINE>"Als munten in de nevelige ether geworpen"
 ---------------
-<CENTER-PER-LINE>"Rechts ligt de dame."
+<CENTER-PER-LINE>"Rechts staat de dame."
 ---------------
 <CENTER-PER-LINE>Patiëntendossier
 ---------------
 <CENTER-PER-LINE>Doktersdagboek
 ---------------
-<CENTER-PER-LINE>Whiteboard kanttekeningen
+<CENTER-PER-LINE>Gekrabbel op het whiteboard
 ---------------
-<CENTER-PER-LINE>Afrduk op doorslagpapier
+<CENTER-PER-LINE>Afdruk op doorslagpapier
 ---------------
 <CENTER-PER-LINE>Dagboek op het dak
 ---------------
@@ -48,21 +48,21 @@
 ---------------
 <CENTER-PER-LINE>"Ze is een engel"
 ---------------
-<CENTER-PER-LINE>"Ik nam de sleutel van de direckters"
+<CENTER-PER-LINE>"Ik heb de sleutel van de direkteur"
 ---------------
-<CENTER-PER-LINE>"Trick or Treat"
+<CENTER-PER-LINE>"Snoep of je leven"
 ---------------
 <CENTER-PER-LINE>"Landschap aan het water"
 ---------------
-<CENTER-PER-LINE>Pyramide Head schilderij
+<CENTER-PER-LINE>Piramidekop Schilderij
 ---------------
 <CENTER-PER-LINE>Inscriptie op de galg
 ---------------
-<CENTER-PER-LINE>Legende van het meer
+<CENTER-PER-LINE>Legende van het Meer
 ---------------
-<CENTER-PER-LINE>Bloed doordrenkte krant
+<CENTER-PER-LINE>Bloeddoordrenkte krant
 ---------------
-<CENTER-PER-LINE>"Alsjeblieft. Iemand. Red me."
+<CENTER-PER-LINE>"Alsjeblieft, iemand, red me"
 ---------------
 <CENTER-PER-LINE>"Dode mannen, dode mannen"
 ---------------
@@ -72,9 +72,9 @@
 ---------------
 <CENTER-PER-LINE>Notitie van de receptioniste
 ---------------
-<CENTER-PER-LINE>Foto van een kofferbak
+<CENTER-PER-LINE>Foto's van een kofferbak
 ---------------
-<CENTER-PER-LINE>"Ik ken weet ik weet het nummer van de kist"
+<CENTER-PER-LINE>"ik weet het ik weet het nummer van de kist"
 ---------------
 <CENTER-PER-LINE>Notitie naast lijk 1
 ---------------
@@ -98,7 +98,7 @@
 ---------------
 <CENTER-PER-LINE>Op het whiteboard staat een nummer.
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Overblijfels van <HIDDEN-TEXT>XXXX<HIDDEN-TEXT> Moeras
+<CENTER-PARAGRAPH><COLOR-BLUE>Overblijfsels van <HIDDEN-TEXT>XXXX<HIDDEN-TEXT> Moeras
 
 <CENTER-PARAGRAPH><COLOR-BLUE>De <HIDDEN-TEXT>x met<HIDDEN-TEXT>er grond rondom 
 	dit monume<HIDDEN-TEXT>nt<HIDDEN-TEXT> was oorspronkelijk een moeras, 
@@ -113,7 +113,7 @@
 	d<HIDDEN-TEXT>at veel mensen hier ge<HIDDEN-TEXT>esten wa<HIDDEN-TEXT>ren 
 	te zien in rondom dit gebied.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>"De weg naar morgen"
+<CENTER-PARAGRAPH><COLOR-BLUE>"De Weg Naar Morgen"
 
 <CENTER-PARAGRAPH><COLOR-BLUE> De eerste stap naar een gezond
 	leven is ziekte vermijden. Dat
@@ -136,8 +136,6 @@
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>"Hoe Blijf Je Een Gelukkig Stel"
 
-<CENTER-PARAGRAPH><COLOR-BLUE>"Hoe een Gelukkig Paar te zijn"
-
 <CENTER-PARAGRAPH><COLOR-BLUE>  Hou je echt van haar?
 	In ziekte en gezondheid?
 	  Als je echt van haar houdt, dan moet je
@@ -157,7 +155,7 @@
 	geluk, zal alles op het
 	einde goed komen.<SEPARATORB>
 ---------------
-CENTER-PARAGRAPH><COLOR-BLUE>"De Gekozen Dood"
+<CENTER-PARAGRAPH><COLOR-BLUE>"De Gekozen Dood"
 
 <CENTER-PARAGRAPH><COLOR-BLUE>  Wanneer het leven gevuld is met niets
 	dan wanhoop, kiezen sommige mensen
@@ -202,7 +200,7 @@ CENTER-PARAGRAPH><COLOR-BLUE>"De Gekozen Dood"
 	Ulysses is klein en
 	heel, heel langzaam,
 	Scott kan niet stoppen,
-	hij is altijd onderweg.
+	hij is altijd onderweg.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE> De politie maakt vandaag bekend dat
 	Walter Sullivan, die de 18de van deze maand 
@@ -224,7 +222,7 @@ CENTER-PARAGRAPH><COLOR-BLUE>"De Gekozen Dood"
 	over Walter	Sullivan's: "Hij leek niet echt
 	het type die kinderen vermoord.
 
-<CENTER-PARAGRAPH><COLOR-BLUE> "Wat ik wel herinner net
+<CENTER-PARAGRAPH><COLOR-BLUE> "Wat ik wel herinner, vlak
 	voor zijn arrestatie, was dat hij vreemde dingen zei 
 	zoals: 'Hij probeert me te vermoorden. 
 	Hij probeert mij te straffen. Het monster... 
@@ -237,7 +235,7 @@ CENTER-PARAGRAPH><COLOR-BLUE>"De Gekozen Dood"
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Welkom in Silent Hill!
 
-CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill, een aan het meer 
+<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill, een aan het meer 
 	gelegen	vakantieoord. We zijn blij dat je er bent. 
 	Neemt wat tijd uit je drukke schema's en geniet
 	van een mooie, rustgevende vakantie.
@@ -367,9 +365,7 @@ CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill, een aan het meer
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Nu zijn er nog maar twee plaatsen over,
 	Maar vrees niet nu,
 	De puzzel is klaar.
-	De puzzel is klaar.
----------------
-Er ligt hier een kaart.<SEPARATORB>
+	De puzzel is klaar.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>[Jack Davis]
 
@@ -401,7 +397,7 @@ Er ligt hier een kaart.<SEPARATORB>
 	om dingen op te lossen door geweld. Extreme
 	voorzichtigheid noodzakelijk.<SEPARATORB>
 ---------------
-<<CENTER-PARAGRAPH><COLOR-BLUE>De potentie voor deze ziekte
+<CENTER-PARAGRAPH><COLOR-BLUE>De potentie voor deze ziekte
 	zit in alle mensen, en onder
 	de juiste omstandigheden zou
 	elke man of vrouw, net zoals hij,
@@ -434,7 +430,7 @@ Er ligt hier een kaart.<SEPARATORB>
 	moeten we hem hardhandig terughalen in
 	onze wereld - in onze realiteit?
 
-Er is nog iets met de hand geschreven.
+Er staat nog iets met de hand geschreven.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Joseph heeft mij de sleutel gegeven. 
 	Het is waarschijnlijk de sleutel voor die kist. <SEPARATORB>
@@ -456,7 +452,7 @@ Er is nog iets met de hand geschreven.
 	mijn instrument hij moet mijn bevelen 
 	opvolgen ja, de kist is nutteloos
 
-<CENTER-PARAGRAPH><COLOR-BLUE>nu mag ik het	niet vergeten 
+<CENTER-PARAGRAPH><COLOR-BLUE>nu mag ik het niet vergeten <VARIABLE-01>
 	dat is mooi hij is nu op het 
 	laagste punt ook ik	zal vrij 
 	zijn en hij zal mij dienen
@@ -520,7 +516,7 @@ Er is nog iets met de hand geschreven.
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Louise
 	Ik zal altijd voor je zorgen.
-	Dat is mijn lot!
+	Dat is mijn lot!<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Ze is een engel die niemand kent alleen
 	ik kan de vrouw van de deur zien
@@ -539,7 +535,7 @@ Er is nog iets met de hand geschreven.
 	weg ginge voor een uitje. Ik heb het gepakt
 	maar niet gestoolen. Ik ben geen diev.<SEPARATORB>
 ---------------
-CENTER-PARAGRAPH><COLOR-BLUE>"Landschap aan de kust".
+<CENTER-PARAGRAPH><COLOR-BLUE>"Landschap aan het water".
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Allen Smith (geboorte en
 	overlijdensdata onbekend)
@@ -554,7 +550,7 @@ CENTER-PARAGRAPH><COLOR-BLUE>"Landschap aan de kust".
 <CENTER-PARAGRAPH><COLOR-BLUE>Ik geef u bloed als teken
 	van mijn verzoening voor de drie zonden.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Toluca Meer, de belangrijkste toeristische 
+<CENTER-PARAGRAPH><COLOR-BLUE>Toluca Lake, de belangrijkste toeristische 
 	attractie van de stad.
 	Dit heldere, prachtige meer heeft
 	echter ook een andere kant.
@@ -697,7 +693,7 @@ Veel pagina's zijn er uitgescheurd.
 	Rond hun nek
 	is de strop gebonden<SEPARATORB>
 ---------------
-<<CENTER-PARAGRAPH><COLOR-BLUE>Ik wil niet sterven.
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik wil niet sterven.
 	Maar morgen zal ik
 	de dertien stappen beklimmen.
 
@@ -740,6 +736,7 @@ Veel pagina's zijn er uitgescheurd.
 <CENTER-PARAGRAPH><COLOR-BLUE>Iemand red me. Dit is geen
 	oordeel. Ze zijn bloeddorstig
 	en ik ben hun offerlam!<SEPARATORB>
+---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>We kunnen de dood brengen over het hoofd
 	van de zondaar, maar wat heeft het voor zin?
 
@@ -858,16 +855,15 @@ Veel pagina's zijn er uitgescheurd.
 ---------------
 <CENTER-PER-LINE>"De sleutel is in het park."
 ---------------
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Hij die niet moedig  is 
-	om vanuit de diepte aangestaard te worden, 
-	is niet moedig genoeg 
-	om in zichzelf te staren.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Hij die niet moedig genoeg is 
+	om vanuit de afgrond aangestaard te worden, is niet moedig
+	genoeg om in zichzelf te staren.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De waarheid kan alleen worden geleerd
-	door voorwaarts te marcheren.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De waarheid kan alleen worden 
+	geleerd	door verder te gaan.
 
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Volg de kaart.
-	Er is een brief en een sleutel.<SEPARATORB>
+	Er is een brief en een moersleutel.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Of misschien ben je een dwaas.
 	De waarheid verraadt mensen meestal.
@@ -902,13 +898,13 @@ Veel pagina's zijn er uitgescheurd.
 ---------------
 <CENTER-PER-LINE>"De kelder van de kelder."
 ---------------
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Ik was opgesloten in
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Ik zat opgesloten in
 	de kelder van de kelder.
 	Het was zo klein en donker
 	en ik was zo bang.
 	Ik liet mijn kostbare ring vallen.
-	Maar ik zal daar nimmer
-	meer terug gaan.<SEPARATORB>
+	Maar ik zal nooit,
+	ooit meer terug gaan.<SEPARATORB>
 ---------------
 <CENTER-PER-LINE>Schilderij 1, vanuit cel.
 ---------------

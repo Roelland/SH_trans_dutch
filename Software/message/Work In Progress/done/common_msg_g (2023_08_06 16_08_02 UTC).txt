@@ -27,17 +27,17 @@ Als ik hier naar kijk
 
 Het geeft me een vreemd gevoel.<SEPARATORB>
 ---------------
-Ik heb <COLOR-GREEN>pistool munitie<COLOR-WHITE>.<SEPARATORB>
+Ik heb <COLOR-GREEN>pistoolmunitie<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb <COLOR-GREEN>shotgun munitie <COLOR-WHITE>.<SEPARATORB>
+Ik heb <COLOR-GREEN>shotgunmunitie<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb <COLOR-GREEN>jachtgeweer munitie<COLOR-WHITE>.<SEPARATORB>
+Ik heb <COLOR-GREEN>jachtgeweermunitie<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb een <COLOR-GREEN>gezondsheid-drankje<COLOR-WHITE>.<SEPARATORB>
+Ik heb een <COLOR-GREEN>gezondheidsdrankje<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Ik heb een <COLOR-GREEN>EHBO-koffer<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb een <COLOR-GREEN>Ampul<COLOR-WHITE>.<SEPARATORB>
+Ik heb een <COLOR-GREEN>ampul<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Ik druk op de knop, 
 	maar er gebeurd niks.<SEPARATORB>
@@ -57,7 +57,7 @@ Schijf/DVD controleren
 ---------------
 Verkeerde Schijf/DVD
 ---------------
-Ik pak <COLOR-GREEN>Revolver Patronen<COLOR-WHITE>.<SEPARATORB>
+Ik pak <COLOR-GREEN>revolverpatronen<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Verbind opnieuw de controller aan 
 	Controller Port <VARIABLE-01>

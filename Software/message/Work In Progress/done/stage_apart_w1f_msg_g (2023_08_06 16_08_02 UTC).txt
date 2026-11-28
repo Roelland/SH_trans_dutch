@@ -106,7 +106,7 @@ Welke munt neem je eruit?<SEPARATORB>
 ---------------
 Ik heb een <COLOR-GREEN>munt [Gevangene]<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van het Lyne huis<COLOR-WHITE>.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel van Lyne's huis<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Ik heb het <COLOR-GREEN>witte chrisma<COLOR-WHITE>.<SEPARATORB>
 ---------------
@@ -223,13 +223,13 @@ Nee!!
 Het spijt me... Ik ben stout geweest...
 	Alsjeblieft, niet doen...
 ---------------
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Aan de rechterkant is de dame.
-	Aan de linkerkant is de oude.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE> Rechts staat de dame.
+	Links is de oude.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>In het midden kruipt de ander.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>In het midden kruipt de andere.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Nu blijven er slechts twee plaatsen over,
-	Maar wees niet bang voor nu,
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Nu zijn er nog maar twee plaatsen over,
+	Maar vrees niet nu,
 	De puzzel is klaar.
 	De puzzel is klaar.<SEPARATORB>
 ---------------
@@ -258,7 +258,6 @@ Er liggen tijdschriften op de vloer.
 Het lijkt er niet op dat hier iets
 	nuttigs is.<SEPARATORB>
 ---------------
-Er is niets dat er nuttig uitziet.<SEPARATORB>
+Er lijkt niets nuttigs te zijn.<SEPARATORB>
 ---------------
-Er is niets dat lijkt
-	van enig nut te zijn.<SEPARATORB>
+Er lijkt niets nuttigs te zijn.<SEPARATORB>

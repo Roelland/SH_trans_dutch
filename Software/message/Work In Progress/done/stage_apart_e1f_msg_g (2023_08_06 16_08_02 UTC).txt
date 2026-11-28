@@ -2,23 +2,23 @@
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Welkom in Silent Hill!
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill, een rustig klein stadje aan het meer.
-	resortstadje. We zijn blij dat je er bent.
-	Neem wat tijd uit je drukke schema en geniet van een fijne,
-	rustige vakantie hier.
+<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill, een aan het meer 
+	gelegen	vakantieoord. We zijn blij dat je er bent. 
+	Neemt wat tijd uit je drukke schema's en geniet
+	van een mooie, rustgevende vakantie.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Rij na rij van schilderachtige oude huizen,
-	een prachtig berglandschap,
-	en een meer dat verschillende kanten van zijn schoonheid laat zien met de
-	verloop van de dag van zonsopgang,
-	tot de late middag, tot zonsondergang.
+<CENTER-PARAGRAPH><COLOR-BLUE>Rij na rij aan idyllische huizen,
+	een prachtig berglandschap,	en 
+	een meer dat zijn schoonheid veelvuldig 
+	weergeeft gedurende de dag. Van zonsopgang,
+	tot late namiddag, en zonsondergang.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill zal je raken en vullen
-	met een gevoel van diepe vrede.
-	Ik hoop dat je tijd hier aangenaam zal zijn en je herinneringen zullen
-	voor altijd blijven.
+<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill zal je ontroeren en vervullen
+	met een gevoel van innerlijke vrede.
+	Ik hoop dat je een aangename tijd zult hebben en
+	dat je herinneringen voor altijd hier achterblijven. 
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Redacteur: Roger Widmark<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Editor: Roger Widmark<SEPARATORB>
 ---------------
 Een toeristische brochure voor de
 	stad ligt hier.<SEPARATORB>
@@ -115,5 +115,4 @@ Het kan me niets schelen
 Er zit niets in.<SEPARATORB>
 ---------------
 Er hangt hier een schilderij.
-	Er is niets van bijzonder
-	interest.<SEPARATORB>
+	Er is niets bijzonders aan.<SEPARATORB>

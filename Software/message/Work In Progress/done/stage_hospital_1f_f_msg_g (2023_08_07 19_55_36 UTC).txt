@@ -93,7 +93,7 @@ Er staat nog iets met de hand geschreven.
 Ik druk op de knoppen, maar de
 	lift beweegt niet.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>"Paarse Stier" sleutel<COLOR-WHITE>.<SEPARATORB>
+Ik heb de <COLOR-GREEN>"Paarse Stier"-sleutel<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Ik gebruikte de <COLOR-GREEN>sleutel van de onderzoekskamer<COLOR-WHITE>.<SEPARATORB>
 ---------------

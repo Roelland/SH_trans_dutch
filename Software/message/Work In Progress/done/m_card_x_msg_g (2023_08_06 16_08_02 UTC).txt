@@ -122,9 +122,8 @@ Om op te slaan, moet je schijfruimte op
 Je kunt het spel niet opslaan.
 	Wil je alsnog toch beginnen?
 ---------------
-Vervang het alsjeblieft met een
-	 MEMORY CARD(PS2) van 94 KB
-	of meer schijfruimte beschikbaar. 
+Vervang voor een MEMORY CARD (PS2)
+	met 94 KB of meer vrije ruimte.
 ---------------
 Niet voldoende ruimte
 ---------------
@@ -247,9 +246,9 @@ Druk op START.
 Verbind de controller 
 	en druk op START om verder te gaan. 
 ---------------
-<VARIABLE-01> KB nodig voor een extra gamesave. 
+<VARIABLE-01> KB nodig voor een extra gamesave 
 ---------------
-<VARIABLE-01> KB nodig voor een nieuwe gamesave.   
+<VARIABLE-01> KB nodig voor een nieuwe gamesave 
 ---------------
 Memory Unit niet gevonden. 
 ---------------
@@ -332,9 +331,9 @@ Press START to continue.
 The Xbox memory unit <VARIABLE-01>
 	was removed during use.
 ---------------
-<VARIABLE-01> KB needed for additional save
+<VARIABLE-01> KB nodig voor een extra gamesave 
 ---------------
-<VARIABLE-01> KB needed for new game save
+<VARIABLE-01> KB nodig voor een nieuwe gamesave 
 ---------------
 Free space: <VARIABLE-01> KB
 ---------------
@@ -342,12 +341,13 @@ Insufficient space on the Hard Disk.
 	Reserve <VARIABLE-01> block from the
 	Xbox Dashboard.<SEPARATORB>
 ---------------
-To save your game data, at least 6
-	blocks on the Hard Disk or 13 blocks
-	on the Memory Unit are needed.
+Om je spelgegevens op te slaan,
+	moeten er minstens 6 blokken 
+	op de harde schijf of 13 blokken
+	op de Memory Unit nodig.
 
-You cannot save during the game.
-	Do you wish to begin anyway?
+Je kunt het spel niet opslaan.
+	Wil je alsnog toch beginnen?
 ---------------
 Is het echt mogelijk dit te verwijderen?
 ---------------
@@ -469,7 +469,7 @@ Level Null
 ---------------
 <COLOR-WHITE>Einde - Hond
 ---------------
-<COLOR-WHITE>Maria: Een Hemelse Nacht
+<COLOR-WHITE>Maria: Heaven's Night
 ---------------
 <COLOR-WHITE>Maria: Stad
 ---------------

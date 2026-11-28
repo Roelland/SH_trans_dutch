@@ -37,11 +37,11 @@ Het is een kleine kluis.
 ---------------
 Er ziet niets in de kluis.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van de appartementstrap<COLOR-WHITE> gekregen.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel van het trappenhuis<COLOR-WHITE> gekregen.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van het Lyne huis<COLOR-WHITE> gebruikt.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel van Lyne's huis<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van de appartementtrap<COLOR-WHITE> gebruikt.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel van het trappenhuis<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
 Er ligt een krantenpagina
 	op de grond.

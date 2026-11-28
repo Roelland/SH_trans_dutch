@@ -19,7 +19,7 @@ Hier hangt een foto.
 <CENTER-PARAGRAPH><COLOR-BLUE>Gevangenkamp Toluca
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Gebouwd tijdens de Burgeroorlog.
-	Dit werd later Toluca Gevangenis. 
+	Dit werd later Toluca-gevangenis. 
 	<SEPARATORB>
 ---------------
 Hier hangt een foto.

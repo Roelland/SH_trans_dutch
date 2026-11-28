@@ -4,7 +4,7 @@ Gebruik
 ---------------
 Herladen
 ---------------
-Volume Aanpassen
+Volume aanpassen
 ---------------
 Knop
 ---------------
@@ -40,7 +40,7 @@ Deze combinatie is niet logisch.<SEPARATORB>
 ---------------
 O<XOFFSET-01>p <XOFFSET-03>d<XOFFSET-01>e <XOFFSET-03>p<XOFFSET-01>l<XOFFSET-01>a<XOFFSET-01>n<XOFFSET-01>k <XOFFSET-03>l<XOFFSET-01>e<XOFFSET-01>g<XOFFSET-01>g<XOFFSET-01>e<XOFFSET-01>n
 ---------------
-Gezondheids-drankje
+Gezondheidsdrankje(s)
 ---------------
 Herstelt energie door voeding. 
 	Milde herstelling.
@@ -50,7 +50,7 @@ EHBO-koffer
 Herstelt energie door wondverzorging.
 	Gemiddelde herstelling.
 ---------------
-Ampulle(n)
+Ampul(len)
 ---------------
 Herstelt energy door pijnmedicatie
 	Sterke herstelling. 
@@ -61,7 +61,7 @@ Een vol magazijn houd 10 kogels.
 	Licht handpistool, weinig tegenslag
 	en gemakkelijk te gebruiken.
 ---------------
-Pistool munitie. 
+Pistoolmunitie
 ---------------
 Kogels voor een pistool.
 ---------------
@@ -71,7 +71,7 @@ Max. 6 patronen. Zwaar in de hand,
 	maar schiet op meerdere vijanden
 	tegelijkertijd. 
 ---------------
-Shotgun munitie
+Shotgunmunitie
 ---------------
 Hagelpatronen voor een shotgun.
 ---------------
@@ -80,7 +80,7 @@ Jachtgeweer
 Max. 4 patronen. Veel tussentijd tussen 
 	de schoten, maar is zeer krachtig. 
 ---------------
-Jachtgeweer munitie
+Jachtgeweermunitie
 ---------------
 Patronen voor jachtgeweer. 
 ---------------
@@ -89,7 +89,7 @@ Revolver
 Max. 10 patronen. 
 	Gemakkelijk te gebruiken, maar niet krachtig. 
 ---------------
-Revolverpatrone(n) 
+Revolverpatronen
 ---------------
 Patronen voor de revolver.
 ---------------
@@ -108,7 +108,7 @@ Stalen pijp
 Een pijp van één meter lang. 
 	Niet erg destructief, maar met een brede reikwijdte.
 ---------------
-Groot Mes
+Groot mes
 ---------------
 Een enorm wapen, gedragen door Pyramid Head. 
 	Lastig om te gebruik, maar zeer dodelijk.
@@ -160,7 +160,7 @@ Hondensleutel
 Gevonden in een hondenhuis.
 	Geen idee waar ik het kan gebruiken.
 ---------------
-Appartement sleutel
+Sleutel van het appartementshek
 ---------------
 Een oude sleutel die ik heb gevonden op straat.
 ---------------
@@ -169,73 +169,73 @@ Sleutel van kamer 202
 "202" staat geschreven op de sleutel.
 	Gevonden in kamer 208.
 ---------------
-Klok sleutel
+Kloksleutel
 ---------------
 Er zit een kleine klok op het uiteinde van de sleutel.
 	Het zat in een gat van de muur in kamer 202.
 ---------------
-Binnenplaats sleutel
+Sleutel van de binnenplaats
 ---------------
 Deursleutel die leid naar de westzijde-trap
 	van de binnenplaats. 
 ---------------
-Brandtrap Sleutel
+Brandtrapsleutel
 ---------------
 Deze sleutel opent de deur naar de brandtrap
 	in de gang. Gevonden op de derde verdieping.
 ---------------
-Lyne's Huisleutel
+Sleutel van Lyne's huis
 ---------------
 Gevonden in het muntenpuzzel bureau. 
 	Op het label staat "Lyne."
 ---------------
-Trappenhuis sleutel
+Sleutel van het trappenhuis
 ---------------
 De sleutel voor de deur naar het westelijke  
 	trappenhuis van het appartement.
 ---------------
-Onderzoekskamer sleutel
+Sleutel van de onderzoekskamer
 ---------------
 "Onderzoekskamer" staat op het label.
 	Gevonden in de dokters jaszak 
 	in de mannen kleedkamer.
 ---------------
-Dak sleutel
+Daksleutel
 ---------------
 Sleutel voor toegang tot het dak.
 	Gevonden op de 3e verdieping waar Maria ligt te rusten.
 ---------------
-"Paarse Stier" sleutel
+"Paarse Stier"-sleutel
 ---------------
 Op de sleutel staat een paarse stier getekend. 
 	Gevonden op het bureau van documenatiekamer. 
 ---------------
-"Lapis-Oog" Sleutel
+"Lapis-Oog"-sleutel
 ---------------
 Een oog is uitgesneden aan de bovenkant van de sleutel. 
 	De iris is gemaakt van een lapis lazuli.
 ---------------
-Lift sleutel
+Liftsleutel
 ---------------
 "Lift voor Patiëntenafdeling" staat op het label. 
 	Gevonden in het afvoerputje.
 ---------------
-Kelder opslagruimte sleutel
+Sleutel van de kelderberging
 ---------------
 Het zat in de muur met dat vreemde schilderij. 
 	Het is de keldersleutel van het ziekenhuis opslagruimte.
 ---------------
-Entree balie sleutel
+Sleutel van de ziekenhuislobby
 ---------------
 Gevonden in het bureau van de directie.
 	Sleutels van de ziekenhuis balie.
 ---------------
-Oude bronze sleutel
+Oude bronzen sleutel
 ---------------
-Antieke bronze sleutel. Het lag verborgen
+Antieke bronzen sleutel. Het lag verborgen
 	achter een standbeeld in het park.
 ---------------
-Spiraaltekst sleutel
+Sleutel met spiraaltekst
 ---------------
 Sleutel met een slanke, 8 cm lange cilinder eraan vast.
 	De cilinder is gegraveerd met een spiraalvormig schrift.
@@ -245,38 +245,38 @@ Sleutel van de Vervolgden
 Sleutel achtergelaten door een gevangene die 
 	ten onrechte is geëxecuteerd.
 ---------------
-Sleutel van Hotelkamer 312
+Sleutel van hotelkamer 312
 ---------------
 De sleutel van kamer 312 in het hotel.
 	Het lag achter de balie van de receptie.
 ---------------
-Sleutel van Hotelkamer 204
+Sleutel van hotelkamer 204
 ---------------
 Sleutel van kamer 204
 	Gevonden in de koffer bij de garderobe.
 ---------------
-Personeelslift sleutel
+Sleutel van de personeelslift
 ---------------
 Een label met daarop "Personeelslift."
 	Gevonden in kamer 204.
 ---------------
-Bar sleutel
+Barsleutel
 ---------------
 Sleutel de ondergrondse hotelbar die naar de lang leidt. 
 	Gevonden in de stookruimte. 
 ---------------
-"Vis" Sleutel
+"Vis"-sleutel
 ---------------
 Sleutel met vis-vormige sleutelhanger. 
 	Het lag op een tafel in het restaurant. 
 ---------------
-Hotel trappenhuis sleutel 
+Sleutel van het hoteltrappenhuis
 ---------------
 Deursleutel van de trap naar 
 	de hal op de 3e verdieping. 
 	Het was verborgen in de grote muziekdoos in de lobby.
 ---------------
-Sixpack Frisdrank
+Sixpack frisdrank
 ---------------
 Zware sixpack met bedorven frisdrank.  
 	Het lag in de gang van de 1ste verdieping. 
@@ -301,7 +301,7 @@ Haar
 Een lange, bruine haar.
 	Het zat in de "Kist"
 ---------------
-Gebogen naald. 
+Gebogen naald
 ---------------
 Roestige, gebogen naald. Verstopt in de 
 	knuffeldier bij de kleedkamer.
@@ -365,19 +365,19 @@ Verdunner
 Klein blikje gevuld met verdunner.
 	Het lag in de lift.
 ---------------
-"De Kleine Zeemeermin" muziekdoos
+"De Kleine Zeemeermin"-muziekdoos
 ---------------
 Muziekdoos met een figuur uit het
 	sprookje "De Kleine Zeemeermin".
 	Gevonden bij de tuinfontein. 
 ---------------
-"Assepoester" muziekdoos
+"Assepoester"-muziekdoos
 ---------------
 Muziekdoos met een figuur uit het
 	sprookje "Assepoester".
 	Gevonden in de koffer in kamer 202.
 ---------------
-"Sneeuwwitje" muziekdoosje
+"Sneeuwwitje"-muziekdoos
 ---------------
 Muziekdoos met een figuur uit het
 	sprookje "Sneeuwwitje".
@@ -443,7 +443,7 @@ Rode metalen plank met vierkante gaten
 	erin gestanst. Gevonden in de tuin
 	van de 2e verdieping.
 ---------------
-Acacia sleutel
+Acaciasleutel
 ---------------
 Gegraveerd met een Acacia bloem.
 	Gevonden in een stenen plaat.
@@ -509,7 +509,7 @@ Dit is de videoband
 ---------------
 In de steel is een slang gekerfd.
 ---------------
-<<CENTER-PARAGRAPH><COLOR-BLUE>In mijn slapeloze dromen,
+<CENTER-PARAGRAPH><COLOR-BLUE>In mijn slapeloze dromen,
 	zie ik die stad.
 	Silent Hill.
 
@@ -629,25 +629,25 @@ Zit dit ding zonder batterijen?
 Is dit het kapot?
 	Er gebeurd niets als ik op de schakelaar druk. 
 ---------------
-Ik heb het <COLOR-GREEN>Gezondheids-drankje<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb het <COLOR-GREEN>gezondheidsdrankje<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>EHBO-koffer<COLOR-WHITE>	op de plank gelegd.<SEPARATORB>
 ---------------
-ik heb de <COLOR-GREEN>Ampulle<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+ik heb de <COLOR-GREEN>ampul<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
 Ik heb het <COLOR-GREEN>pistool<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
-ik heb de <COLOR-GREEN>pistool munitie<COLOR-WHITE>	op de plank gelegd.<SEPARATORB>
+ik heb de <COLOR-GREEN>pistoolmunitie<COLOR-WHITE>	op de plank gelegd.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>shotgun<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>shotgun munitie <COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>shotgunmunitie<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
 Ik heb het <COLOR-GREEN>jachtgeweer<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>jachtgeweer munitie<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>jachtgeweermunitie<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>hyper spuitbus<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>hyper-spuitbus<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>plank<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
@@ -669,17 +669,17 @@ Ik heb <COLOR-GREEN>Laura's brief<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
 Ik heb <COLOR-GREEN>Angela's mes<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>onderzoekskamer sleutel<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel van de onderzoekskamer<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>sleutel van hotelkamer 312<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>verdunner<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>"De Kleine Zeemeermin" muziekdoos<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>"De Kleine Zeemeermin"-muziekdoos<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>"Assepoester" muziekdoos<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>"Assepoester"-muziekdoos<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
-Ik heb het <COLOR-GREEN>"Verloren Herinneringen" boek<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb het <COLOR-GREEN>boek "Verloren Herinneringen"<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
 Ik heb het <COLOR-GREEN>witte chrisma<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
 ---------------
@@ -717,7 +717,7 @@ Op de achterkant staat een nest met eieren.
 	GELUKKIGE VERJAARDAG!
 	VAN AMY BALDWIN<SEPARATORB>
 ---------------
-Optie
+Opties
 ---------------
 Ik heb de <COLOR-GREEN>blauwe edelsteen<COLOR-WHITE>
 	op de plank gelegd.<SEPARATORB>

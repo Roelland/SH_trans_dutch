@@ -3,7 +3,7 @@
 Het is gewoon een muur.
 
 Het zou onmogelijk zijn om omhoog
-	te klimmen.<<SEPARATORB>
+	te klimmen.<SEPARATORB>
 ---------------
 Het is gewoon een muur.
 

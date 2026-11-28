@@ -4,7 +4,7 @@ Verdomme!
 ---------------
 Ik heb een <COLOR-GREEN>sleutel van de binnenplaats<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>vluchtroute sleutel<COLOR-WHITE>.<SEPARATORB>
+Ik heb de <COLOR-GREEN>brandtrapsleutel<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Gewoon een normale wasmachine.
 	Er is niets interessants aan.<SEPARATORB>

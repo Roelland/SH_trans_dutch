@@ -3,7 +3,7 @@
 Er is iets dat lijkt op
 	een koelkast.
 
-Wil je het openen?<SELECTEER-JA-OF-NEE>
+Wil je het openen?<SELECT-YES-OR-NO>
 ---------------
 Er zit niets in de koelkast.
 	Er komt een afschuwelijke geur
@@ -12,11 +12,11 @@ Er zit niets in de koelkast.
 Het lukt niet. De deur is te
 	zwaar om zelf te openen.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>droge cel batterij<COLOR-WHITE> gekregen.<SEPARATORB>
+Ik heb de <COLOR-GREEN>batterij<COLOR-WHITE> gekregen.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van de kelder<COLOR-WHITE> gekregen.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel van de kelderberging<COLOR-WHITE> gekregen.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>looden ring<COLOR-WHITE> gekregen.<SEPARATORB>
+Ik heb de <COLOR-GREEN>loden ring<COLOR-WHITE> gekregen.<SEPARATORB>
 ---------------
 Kun je het niet eens openen?
 ---------------
@@ -61,8 +61,8 @@ Er ligt een stuk papier op het bed.
 	Het was zo klein en donker
 	en ik was zo bang.
 	Ik liet mijn kostbare ring vallen.
-	Maar ik zal daar nimmer
-	meer terug gaan.<SEPARATORB>
+	Maar ik zal nooit,
+	ooit meer terug gaan.<SEPARATORB>
 ---------------
 Er ligt een stuk papier op het bed.
 

@@ -1,7 +1,7 @@
 ﻿--------------- strings=39 language=german
 ---------------
-Ik druk op de knoppen maar de
-	lift komt niet.<SEPARATORB>
+Ik druk op de knoppen, maar de
+	lift beweegt niet.<SEPARATORB>
 ---------------
 Waar zou dit voor gebruikt worden?
 	Ik wil er niet eens 
@@ -63,7 +63,7 @@ Hoe weet je dat!?
 ---------------
 Ben jij niet Maria?
 ---------------
-Ik ben niet jouw Maria...
+Ik ben niet jouw Mary...
 ---------------
 Dus jij bent Maria?
 ---------------
