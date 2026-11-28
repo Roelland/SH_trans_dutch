@@ -1,60 +1,60 @@
 ﻿--------------- strings=46 language=german
 ---------------
-Links Bewegen
+Links bewegen
 ---------------
-Rechts Bewegen
+Rechts bewegen
 ---------------
-Links Draaien
+Links draaien
 ---------------
-Rechts Draaien
+Rechts draaien
 ---------------
-Voorwaarts 
+Voorwaarts bewegen
 ---------------
-Achteruit
+Achterwaarts bewegen
 ---------------
-Zijstap Links
+Links uitwijken
 ---------------
-Zijstap Rechts
+Rechts uitwijken
 ---------------
-Links Richten
+Links richten
 ---------------
-Rechts Richten
+Rechts richten
 ---------------
 Actie
 ---------------
 Annuleren
 ---------------
-Overslaan / Pauze
+Overslaan / Pauzeren
 ---------------
-Uitvoeren / Bewaken
+Rennen / Afweren
 ---------------
-Zoekmodus
+Zoekweergave
 ---------------
 Inventaris
 ---------------
 Licht aan / uit
 ---------------
-Richt-vergrendeling
+Wapen gereed
 ---------------
 Kaart
 ---------------
-Afsluiten
+Escape
 ---------------
-Terug
+Return
 ---------------
 Backspace
 ---------------
 Spatie
 ---------------
-Links-Schift
+Linker Shift
 ---------------
-Rechts-Schift
+Rechter Shift
 ---------------
-Links-Ctrl
+Linker Ctrl
 ---------------
-Rechts-Ctrl
+Rechter Ctrl
 ---------------
-Links-Alt
+Linker Alt
 ---------------
 Tab
 ---------------
@@ -78,7 +78,7 @@ Cursor omlaag
 ---------------
 Cursor omhoog
 ---------------
-(Toetsenbord)
+(Numpad)
 ---------------
 Enter
 ---------------

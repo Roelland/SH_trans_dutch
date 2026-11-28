@@ -15,9 +15,9 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 | 7 | option_msg | 786 | **high** — full-width headers, 3D/2D strings, 4:3 | - | ok | ok | - |  |
 | 8 | stage_apart_e2f_msg | 820 | **high** — apartment riddle, also in memo_x | - | ok | ok | - |  |
 | 9 | stage_apart_w1f_msg | 863 | **high** — coin riddle (fixed 2026-11-28) | - | ok | ok | - | riddles + cutscene SEPARATORB fixed 2026-11-28 |
-| 10 | common_msg | 180 |  | - | ok | - | - |  |
-| 11 | config_pc_msg | 118 |  | - | ok | - | - |  |
-| 12 | result_msg | 85 |  | - | ok | - | - |  |
+| 10 | common_msg | 180 |  | - | ok | ok | - |  |
+| 11 | config_pc_msg | 118 |  | - | ok | ok | - |  |
+| 12 | result_msg | 85 |  | - | ok | ok | - |  |
 | 13 | stage_apart_e1f_msg | 422 |  | - | ok | ok | - | Dutch was saved as _e; moved to _g in step 0 |
 | 14 | stage_apart_e3fe_msg | 77 |  | - | ok | ok | - | Dutch was saved as _e; moved to _g in step 0 |
 | 15 | stage_apart_e3fw_msg | 88 |  | - | ok | ok | - | Dutch was saved in e3fe_g; moved + header fixed in step 0 |
@@ -33,8 +33,8 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 | 25 | stage_end_rebirth_msg | 105 |  | - | ok | ok | - |  |
 | 26 | stage_end_recovery_msg | 234 |  | - | ok | ok | - |  |
 | 27 | stage_end_suicide_msg | 234 |  | - | ok | ok | - | Dutch was saved as _e; moved to _g in step 0 |
-| 28 | stage_forest_msg | 356 |  | - | ok | - | - | Dutch was saved as _e; moved to _g in step 0 |
-| 29 | stage_heaven_night_msg | 129 |  | - | ok | - | - |  |
+| 28 | stage_forest_msg | 356 |  | - | ok | ok | - | Dutch was saved as _e; moved to _g in step 0 |
+| 29 | stage_heaven_night_msg | 129 |  | - | ok | ok | - |  |
 | 30 | stage_hospital_1f_f_msg | 709 |  | - | ok | ok | - |  |
 | 31 | stage_hospital_1fe_b_msg | 120 |  | - | ok | ok | - |  |
 | 32 | stage_hospital_1fw_b_msg | 141 |  | - | ok | ok | - |  |
@@ -97,3 +97,5 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 **2026-11-28 — step 3, endings done (maria, rebirth, recovery, suicide, dog):** "Ik zal je jouw Mary nooit teruggeven!" (was ungrammatical/reversed), natural word order, "Ik zei toch…" synced in recovery + suicide.
 
 **2026-11-28 — step 3, hotel/labyrinth/Eddie group done (hotel_fire, labyrinth_w, eddie_boss, delusion_2, delusion_3, bowling):** Eddie "ik heb een... een mens gedood..." (verb was missing), "Het is hier zo heet als de hel.", spiral key "gebruikt" restored, "Dood Door Spietsen", long lines wrapped.
+
+**2026-11-28 — step 3, last group done (forest, heaven_night, common, config_pc, result) → language review of the done folder COMPLETE (35/35):** result_msg header was German ("SPIEL-ERGEBNIS" → ＳＰＥＬＲＥＳＵＬＴＡＡＴ), config_pc "Run/Guard" was "Uitvoeren/Bewaken", key names Escape/Return restored, "skull" line synced between forest and common. Next: step 4 (in-game test), then the untranslated files.

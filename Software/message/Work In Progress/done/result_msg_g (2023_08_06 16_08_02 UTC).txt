@@ -1,16 +1,16 @@
 ﻿--------------- strings=29 language=german
 ---------------
-ＳＰ<XOFFSET-03>Ｉ<XOFFSET-03>ＥＬ－ＥＲＧＥＢＮ<XOFFSET-03>Ｉ<XOFFSET-03>Ｓ
+ＳＰＥＬＲＥＳＵＬＴＡＡＴ
 ---------------
-Actie-niveau
+Actieniveau
 ---------------
-Raadsel-niveau
+Raadselniveau
 ---------------
-Makkelijk
+MAKKELIJK
 ---------------
-Normaal
+NORMAAL
 ---------------
-Moeilijk
+MOEILIJK
 ---------------
 Einde
 ---------------
@@ -26,7 +26,7 @@ Hond
 ---------------
 Einde bereikt
 ---------------
-Spelvoortgang
+Keer Opgeslagen
 ---------------
 Totale tijd
 ---------------
@@ -34,15 +34,15 @@ Loopafstand
 ---------------
 Renafstand
 ---------------
-Objecten
+Voorwerpen
 ---------------
-Vijand Verslagen Door te Schieten
+Vijanden Neergeschoten
 ---------------
-Vijand Verslagen Door te Vechten
+Vijanden Neergeslagen
 ---------------
 Tijdsduur Roeiboot
 ---------------
-Roeiboot Max. Snelheid
+Max. Snelheid Roeiboot
 ---------------
 Totale Schade
 ---------------
@@ -52,8 +52,8 @@ EXTRA
 ---------------
 BEGINNER
 ---------------
-Eindgegevens worden opgeslagen.
+Eindgegevens opslaan.
 ---------------
-UFO 
+UFO
 ---------------
 Druk op Return om verder te gaan.

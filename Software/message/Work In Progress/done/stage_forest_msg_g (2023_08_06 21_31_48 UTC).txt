@@ -4,15 +4,16 @@ Er zit iets in de put.
 
 Wat is dat?
 
-Als ik er naar kijk, heb ik het gevoel dat
-	iemand mijn schedel rondtast.
+Als ik hiernaar kijk, voelt het alsof
+	iemand in mijn schedel rondtast.
 
 Het geeft me een raar gevoel...<SEPARATORB>
 ---------------
-Een normale grafsteen.
+Gewoon een normale grafsteen.
 	Het heeft niets met mij te maken.<SEPARATORB>
 ---------------
-Dit moet de begraafplaats van Silent Hill zijn.<SEPARATORB>
+Dit moet de begraafplaats van
+	Silent Hill zijn.<SEPARATORB>
 ---------------
 Het is stil. Er is geen teken van
 	iemand anders dan wij.<SEPARATORB>
@@ -21,8 +22,8 @@ Ik heb een <COLOR-GREEN>kettingzaag<COLOR-WHITE> gevonden.<SEPARATORB>
 ---------------
 Sorry, ik...
 ---------------
-Ik, Het spijt me... ik, ik...
-	ik was gewoon...
+Het, het spijt me... Ik, ik...
+	Ik was gewoon...
 ---------------
 Nee, het is goed.
 	Ik wilde je niet laten schrikken.
@@ -34,7 +35,7 @@ Verdwaald?
 Ja, ik ben op zoek naar Silent Hill.
 	Is dit de juiste weg?
 ---------------
-Euh, ja...
+Eh, ja...
 ---------------
 Het is moeilijk te zien met deze mist,
 	maar er is maar één weg.
@@ -76,10 +77,10 @@ Ik ben op zoek naar... iemand.
 ---------------
 Wie, wie, wie is het?
 ---------------
-Iemand... heel belangrijk voor mij.
+Iemand... die heel belangrijk voor me is.
 ---------------
-Ik doe er alles om weer bij
-	haar te zijn.
+Ik zou alles doen om weer bij
+	haar te kunnen zijn.
 ---------------
 Ik ook. Ik ben op zoek naar mijn mama...
 	Ik bedoel: mijn moeder.
@@ -100,9 +101,9 @@ Ja, jij ook.
 Wat is er?
 ---------------
 Oh, niets...
-	Het is hier stil, hè?
+	Het is hier wel stil, hè?
 ---------------
-Dat denk ik...
+Ja, wel...
 ---------------
 Ben je niet op zoek naar iemand?
 ---------------
