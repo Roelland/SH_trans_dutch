@@ -2,23 +2,29 @@
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Welkom in Silent Hill!
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill, een aan het meer 
-	gelegen	vakantieoord. We zijn blij dat je er bent. 
-	Neemt wat tijd uit je drukke schema's en geniet
-	van een mooie, rustgevende vakantie.
+<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill, een rustig
+	vakantiestadje aan het meer. We
+	zijn blij dat je er bent. Neem wat
+	tijd vrij van je drukke schema en
+	geniet van een fijne, ontspannen
+	vakantie.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Rij na rij aan idyllische huizen,
-	een prachtig berglandschap,	en 
-	een meer dat zijn schoonheid veelvuldig 
-	weergeeft gedurende de dag. Van zonsopgang,
-	tot late namiddag, en zonsondergang.
+<CENTER-PARAGRAPH><COLOR-BLUE>Rij na rij schilderachtige oude
+	huizen, een prachtig berglandschap
+	en een meer dat in de loop van de
+	dag steeds een andere kant van zijn
+	schoonheid laat zien, van
+	zonsopgang tot late middag en
+	zonsondergang.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill zal je ontroeren en vervullen
-	met een gevoel van innerlijke vrede.
-	Ik hoop dat je een aangename tijd zult hebben en
-	dat je herinneringen voor altijd hier achterblijven. 
+<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill zal je ontroeren en je
+	vervullen met een gevoel van diepe
+	vrede. Ik hoop dat je een
+	aangename tijd hebt en dat de
+	herinneringen eraan voor altijd
+	blijven.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Editor: Roger Widmark<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Redactie: Roger Widmark<SEPARATORB>
 ---------------
 Een toeristische brochure voor de
 	stad ligt hier.<SEPARATORB>

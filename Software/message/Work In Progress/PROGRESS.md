@@ -11,7 +11,7 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 | 3 | letter_w1_msg | 457 | **high** — TEXT-POS, keep in sync | - | ok | - | - |  |
 | 4 | letter_w2_msg | 10 | **high** — TEXT-POS, keep in sync | - | ok | - | - |  |
 | 5 | m_card_x_msg | 1076 | **high** — save-screen colours + 11/27-char limits | - | ok | - | - |  |
-| 6 | memo_x_msg | 4127 | **high** — riddles/memos, shared text | - | ok | part 1/3 | - | coin riddles synced with stage_apart_w1f 2026-11-28 |
+| 6 | memo_x_msg | 4127 | **high** — riddles/memos, shared text | - | ok | part 2/3 | - | coin riddles synced with stage_apart_w1f 2026-11-28 |
 | 7 | option_msg | 786 | **high** — full-width headers, 3D/2D strings, 4:3 | - | ok | - | - |  |
 | 8 | stage_apart_e2f_msg | 820 | **high** — apartment riddle, also in memo_x | - | ok | - | - |  |
 | 9 | stage_apart_w1f_msg | 863 | **high** — coin riddle (fixed 2026-11-28) | - | ok | - | - | riddles + cutscene SEPARATORB fixed 2026-11-28 |
@@ -71,3 +71,5 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 **2026-11-28 — your glossary edits:** titles keep a capital on every word (my sentence-case change undone; your original wording restored, except typo "Overblijfsels" and "Piramidekop Schilderij"); Lyne key = "Sleutel van Lyne's huis". Re-check: 0 structural problems, 0 differing shared texts.
 
 **2026-11-28 — step 3, memo_x part 1 (strings 1–40, memo list titles):** 8 titles synced with their memo, 4 typos, 7 wording fixes; memo #75 "Landschap aan het water".
+
+**2026-11-28 — step 3, memo_x part 2 (strings 41–80):** puzzle text fixed (#80 counterfeiter = "biljetten namaken", #55 lengtes, #68/#69 box-code notes, #73 Vrouwe van de Deur / Brug van Draad), #60 "begane grond" (US first floor — check in game), stray '.' after SEPARATORB in #75 removed, HIDDEN-TEXT re-paired in #50/#78, long lines rewrapped to ≤38 chars; synced to e1f, e2f, w2f, apart_out, hospital_1f_f.

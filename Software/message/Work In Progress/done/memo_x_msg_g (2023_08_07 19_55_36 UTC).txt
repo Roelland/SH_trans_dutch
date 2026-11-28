@@ -68,7 +68,7 @@
 ---------------
 <CENTER-PER-LINE>Dagboek van de veroordeelde man
 ---------------
-<CENTER-PER-LINE>"Straf de zondaar met de dood"
+<CENTER-PER-LINE>"De dood over het hoofd van de zondaar"
 ---------------
 <CENTER-PER-LINE>Notitie van de receptioniste
 ---------------
@@ -92,101 +92,110 @@
 ---------------
 <CENTER-PER-LINE>"Het vermiste kind was nergens"
 ---------------
-<CENTER-PER-LINE>"Straf de zondaar met de dood"
+<CENTER-PER-LINE>"De dood over het hoofd van de zondaar"
 ---------------
-<CENTER-PER-LINE>Op de muur staat een woord.
+<CENTER-PER-LINE>Woorden op de muur
 ---------------
-<CENTER-PER-LINE>Op het whiteboard staat een nummer.
+<CENTER-PER-LINE>Nummer op het whiteboard
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Overblijfsels van <HIDDEN-TEXT>XXXX<HIDDEN-TEXT> Moeras
 
-<CENTER-PARAGRAPH><COLOR-BLUE>De <HIDDEN-TEXT>x met<HIDDEN-TEXT>er grond rondom 
-	dit monume<HIDDEN-TEXT>nt<HIDDEN-TEXT> was oorspronkelijk een moeras, 
-	maar werd later ged<HIDDEN-TEXT>emp<HIDDEN-TEXT>t. 
-	
-<CENTER-PARAGRAPH><COLOR-BLUE>Van oud<HIDDEN-TEXT>sher ha<HIDDEN-TEXT>d h<HIDDEN-TEXT>et moera<HIDDEN-TEXT>s 
-	de bijnaam Bloedmoeras, omdat de 
-	<HIDDEN-TEXT>beul<HIDDEN-TEXT>en dit water geb<HIDDEN-TEXT>ruikt<HIDDEN-TEXT>en om 
-	ex<HIDDEN-TEXT>ecutiewerkt<HIDDEN-TEXT>uigen te wassen.
+<CENTER-PARAGRAPH><COLOR-BLUE>De <HIDDEN-TEXT>x met<HIDDEN-TEXT>er grond rondom
+	dit monume<HIDDEN-TEXT>nt<HIDDEN-TEXT> was oorspronkelijk
+	een moeras, maar werd later
+	ged<HIDDEN-TEXT>emp<HIDDEN-TEXT>t.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>Van oud<HIDDEN-TEXT>sher ha<HIDDEN-TEXT>d h<HIDDEN-TEXT>et moera<HIDDEN-TEXT>s de
+	bijnaam Bloedmoeras, omdat de
+	<HIDDEN-TEXT>beul<HIDDEN-TEXT>en het water waarmee ze hun
+	ex<HIDDEN-TEXT>ecutiewerkt<HIDDEN-TEXT>uigen wasten
+	hierin loosden.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Misschien is het o<HIDDEN-TEXT>m die reden
-	d<HIDDEN-TEXT>at veel mensen hier ge<HIDDEN-TEXT>esten wa<HIDDEN-TEXT>ren 
-	te zien in rondom dit gebied.<SEPARATORB>
+	d<HIDDEN-TEXT>at veel mensen beweren in de
+	om<HIDDEN-TEXT>geving<HIDDEN-TEXT> geesten te h<HIDDEN-TEXT>ebben<HIDDEN-TEXT>
+	gezien.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>"De Weg Naar Morgen"
 
-<CENTER-PARAGRAPH><COLOR-BLUE> De eerste stap naar een gezond
+<CENTER-PARAGRAPH><COLOR-BLUE>  De eerste stap naar een gezond
 	leven is ziekte vermijden. Dat
-	klinkt misschien vanzelfsprekend, maar het is
-	ook erg belangrijk.
+	klinkt misschien vanzelfsprekend,
+	maar het is ook erg belangrijk.
 	  In plaats van jezelf te genezen
-	nadat je ziek bent geworden, 
-	is het beter om niet ziek te worden
-	in de eerste plaats.
+	nadat je ziek bent geworden, kun
+	je beter voorkomen dat je ziek
+	wordt.
 
-<CENTER-PARAGRAPH><COLOR-BLUE> Ook moet je een
-	positieve, optimistische kijk op
-	het leven hebben. Het heeft geen zin om je zorgen te maken over
-	dingen die in het
-	verleden zijn gebeurd.
+<CENTER-PARAGRAPH><COLOR-BLUE>  Ook moet je een positieve,
+	optimistische kijk op het leven
+	houden. Het heeft geen zin om je
+	zorgen te maken over dingen die
+	in het verleden zijn gebeurd.
 
-<CENTER-PARAGRAPH><COLOR-BLUE> Je moet af en toe naar buiten
-	en spelen in de frisse lucht, in plaats van alleen maar
-	binnen zitten en moeilijke boeken lezen.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>  Je moet af en toe naar buiten
+	om in de frisse lucht te spelen,
+	in plaats van alleen maar binnen
+	moeilijke boeken te lezen.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>"Hoe Blijf Je Een Gelukkig Stel"
 
 <CENTER-PARAGRAPH><COLOR-BLUE>  Hou je echt van haar?
 	In ziekte en gezondheid?
-	  Als je echt van haar houdt, dan moet je
-	handelen. Alles hangt af van hoe
-	sterk je voor haar vecht.
+	  Als je echt van haar houdt, dan
+	moet je handelen. Alles hangt af
+	van hoe hard je voor haar vecht.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>  Geef nooit op. Probeer altijd nog
-	een keer. Hoewel er misschien
-	moeilijke tijden zijn, wend je nooit tot
-	een andere vrouw.
+<CENTER-PARAGRAPH><COLOR-BLUE>  Wat er ook gebeurt, geef niet
+	op. Probeer het altijd nog één
+	keer. Ook al zijn er moeilijke
+	tijden, wend je nooit tot een
+	andere vrouw.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>  En als het erop aankomt, moet je
-	bereid zijn haar te beschermen met je
-	eigen leven. Per slot van rekening betekent echte liefde een bereidheid om op te offeren.
+	bereid zijn haar met je eigen
+	leven te beschermen. Ware liefde
+	betekent immers bereid zijn om je
+	op te offeren.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>  Wees trouw aan je hart en, met
-	geluk, zal alles op het
-	einde goed komen.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>  Wees trouw aan je hart en met
+	wat geluk komt alles uiteindelijk
+	goed.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>"De Gekozen Dood"
 
-<CENTER-PARAGRAPH><COLOR-BLUE>  Wanneer het leven gevuld is met niets
-	dan wanhoop, kiezen sommige mensen
-	ervoor om er een einde aan te maken.
+<CENTER-PARAGRAPH><COLOR-BLUE>  Wanneer het leven gevuld is met
+	niets dan wanhoop, kiezen sommige
+	mensen ervoor er een einde aan te
+	maken.
 	  Ook ik heb ooit dat pad voor
-	mezelf gekozen. Op dat moment voelde
-	ik dat ik geen andere keuzes had.
+	mezelf gekozen. Op dat moment had
+	ik het gevoel dat ik geen andere
+	keus had.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>  Nadat ik mijn beslissing had gemaakt,
-	werd het het enige dat me aan deze
-	wereld bond.
-	  Soms huilde ik in mezelf
-	terwijl ik aan het verleden dacht, maar
-	meestal was ik gewoon aan het plannen
-	over en over opnieuw hoe en wanneer ik
-	mezelf ging doden.
+<CENTER-PARAGRAPH><COLOR-BLUE>  Nadat ik mijn beslissing had
+	genomen, werd het het enige dat
+	me nog aan deze wereld bond.
+	  Soms huilde ik in stilte als ik
+	aan het verleden dacht, maar
+	meestal plande ik telkens opnieuw
+	hoe en wanneer ik mezelf zou
+	doden.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>  Ik deed domme, gevaarlijke dingen.
-	Ik dacht dat het niet uitmaakte aangezien ik
-	toch ging sterven, dus ik zocht het onheil
-	op.
-	  Ik stopte met praten met mensen en
-	het deerde me niet eens wanneer
+<CENTER-PARAGRAPH><COLOR-BLUE>  Ik deed domme, gevaarlijke
+	dingen. Ik dacht dat het niet
+	uitmaakte, ik zou toch sterven,
+	dus zocht ik het onheil op.
+	  Ik praatte niet meer met mensen
+	en het deerde me niet eens toen
 	vriendschappen verwaterden.<SEPARATORB>
 ---------------
 <CENTER-PER-LINE><COLOR-BLUE>Ulysses
 	Mildred
 	Scott<SEPARATORB>
 ---------------
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Drie wijzers staan van
-	drie verschillende hoogtes.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Drie wijzers, van
+	drie verschillende lengtes.
 	De dikke, de lange en de dunne.
 	Van langzaam naar snel
 	bewegen ze naar rechts.
@@ -202,56 +211,66 @@
 	Scott kan niet stoppen,
 	hij is altijd onderweg.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE> De politie maakt vandaag bekend dat
-	Walter Sullivan, die de 18de van deze maand 
-	werd gearresteerd voor de moord op 
-	Billy Locane en	zijn zus Miriam, zelfmoord 
-	heeft gepleegd in zijn cel op de 
-	vroege ochtend van de 22ste.
+<CENTER-PARAGRAPH><COLOR-BLUE>  De politie maakte vandaag bekend
+	dat Walter Sullivan, die op de
+	18e van deze maand werd opgepakt
+	voor de wrede moord op Billy
+	Locane en zijn zus Miriam, in de
+	vroege ochtend van de 22e in zijn
+	cel zelfmoord heeft gepleegd.
 
-<CENTER-PARAGRAPH><COLOR-BLUE> Volgens een politieverklaring, 
-	gebruikte Sullivan een soeplepel om zijn 
-	halslagader open te scheuren.
-	Tegen de tijd dat de bewakers hem vonden
-	was Sullivan overleden door bloedverlies.
-	Zijn lepel was vijf centimeter 
-	diep in zijn nek doorboort.
+<CENTER-PARAGRAPH><COLOR-BLUE>  Volgens de politieverklaring
+	stak Sullivan zichzelf met een
+	soeplepel in de hals, waarbij hij
+	zijn halsslagader doorsneed.
+	  Toen de bewaker hem vond, was
+	Sullivan al overleden door
+	bloedverlies. De lepel zat vijf
+	centimeter diep in zijn nek.
 
-<CENTER-PARAGRAPH><COLOR-BLUE> Een oude schoolvriend, uit 
-	zijn woonplaats	Pleasant River, zei het volgende 
-	over Walter	Sullivan's: "Hij leek niet echt
-	het type die kinderen vermoord.
+<CENTER-PARAGRAPH><COLOR-BLUE>  Een oude schoolvriend van Walter
+	Sullivan uit zijn geboorteplaats
+	Pleasant River zei: "Hij leek me
+	niet het type dat kinderen
+	vermoordt.
 
-<CENTER-PARAGRAPH><COLOR-BLUE> "Wat ik wel herinner, vlak
-	voor zijn arrestatie, was dat hij vreemde dingen zei 
-	zoals: 'Hij probeert me te vermoorden. 
-	Hij probeert mij te straffen. Het monster... 
-	de rode duivel. Vergeef me. Ik heb het gedaan, 
-	maar ik was het niet!'"
+<CENTER-PARAGRAPH><COLOR-BLUE>  "Maar ik weet nog wel dat hij vlak
+	voor zijn arrestatie allerlei rare
+	dingen riep, zoals: 'Hij probeert
+	me te vermoorden. Hij probeert me
+	te straffen. Het monster... de
+	rode duivel. Vergeef me. Ik heb het
+	gedaan, maar ik was het niet!'"
 
-<CENTER-PARAGRAPH><COLOR-BLUE> De schoolvriend voegde eraan toe,
-	"Nu ik er zo over nadenk... Er zat  
-	toch wel een steekje bij hem los."<SEPARATORB> 
+<CENTER-PARAGRAPH><COLOR-BLUE>  De schoolvriend voegde eraan toe:
+	"Nu ik er zo over nadenk... er zat
+	toch wel een steekje bij hem los."<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Welkom in Silent Hill!
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill, een aan het meer 
-	gelegen	vakantieoord. We zijn blij dat je er bent. 
-	Neemt wat tijd uit je drukke schema's en geniet
-	van een mooie, rustgevende vakantie.
+<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill, een rustig
+	vakantiestadje aan het meer. We
+	zijn blij dat je er bent. Neem wat
+	tijd vrij van je drukke schema en
+	geniet van een fijne, ontspannen
+	vakantie.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Rij na rij aan idyllische huizen,
-	een prachtig berglandschap,	en 
-	een meer dat zijn schoonheid veelvuldig 
-	weergeeft gedurende de dag. Van zonsopgang,
-	tot late namiddag, en zonsondergang.
+<CENTER-PARAGRAPH><COLOR-BLUE>Rij na rij schilderachtige oude
+	huizen, een prachtig berglandschap
+	en een meer dat in de loop van de
+	dag steeds een andere kant van zijn
+	schoonheid laat zien, van
+	zonsopgang tot late middag en
+	zonsondergang.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill zal je ontroeren en vervullen
-	met een gevoel van innerlijke vrede.
-	Ik hoop dat je een aangename tijd zult hebben en
-	dat je herinneringen voor altijd hier achterblijven. 
+<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill zal je ontroeren en je
+	vervullen met een gevoel van diepe
+	vrede. Ik hoop dat je een
+	aangename tijd hebt en dat de
+	herinneringen eraan voor altijd
+	blijven.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Editor: Roger Widmark<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Redactie: Roger Widmark<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE><VARIABLE-01> >> <VARIABLE-02> << <VARIABLE-03> >> <VARIABLE-04><SEPARATORB>
 ---------------
@@ -259,13 +278,14 @@
 	Ik moet een boodschap doen, dus
 	ik ga even weg.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb de huissleutel bij Oom
-	David achtergelaten. (Je weet waar hij woont,
-	toch? De sleutel ligt in de kamer
-	bij de trap op de eerste verdieping.)
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb de huissleutel bij oom
+	David achtergelaten. (Je weet
+	waar hij woont, toch? De sleutel
+	ligt in de kamer bij de trap op
+	de begane grond.)
 	Ik ben zo snel mogelijk terug, dus
-	pas alsjeblieft op het huis terwijl ik
-	weg ben.<SEPARATORB>
+	pas alsjeblieft op het huis
+	terwijl ik weg ben.<SEPARATORB>
 ---------------
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Drie blinkende munten in vijf gaten.
 
@@ -369,144 +389,149 @@
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>[Jack Davis]
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Hij heeft in het verleden drie keer
-	zelfmoord geprobeerd te plegen om
-	onbekende redenen. Hoewel hij normaal
-	gesproken een voorbeeldpatiënt is die
-	de bevelen van de dokter en de verpleegkundigen
-	opvolgt, moet hij nauwlettend in de gaten
-	worden gehouden vanwege zijn vroegere patroon
-	van plotselinge en gewelddadige zelfmoordpogingen.
+<CENTER-PARAGRAPH><COLOR-BLUE>Heeft om onbekende redenen al drie
+	keer geprobeerd zelfmoord te
+	plegen. Hoewel hij meestal een
+	modelpatiënt is die doet wat
+	artsen en verpleging zeggen, moet
+	hij scherp in de gaten worden
+	gehouden vanwege zijn plotselinge,
+	gewelddadige zelfmoordpogingen.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>[Joseph Barkin]
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Zijn ziekte lijkt geworteld te zijn in
-	het feit dat hij gelooft dat hij schuldig
-	is aan de dood van zijn dochter. Zijn
-	symptomen duiden op een psychotische
-	breuk en paranoïde wanen. Normaal kalm,
-	maar heeft de neiging tot geweld wanneer
-	opgewonden.
+<CENTER-PARAGRAPH><COLOR-BLUE>Zijn ziekte lijkt te wortelen in
+	zijn overtuiging dat hij schuldig
+	is aan de dood van zijn dochter.
+	Zijn symptomen wijzen op een
+	psychose en paranoïde wanen.
+	Normaal kalm, maar neigt tot
+	geweld als hij opgewonden raakt.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>[Joshua Lewis]
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Geschiedenis van ziekenhuisopname en
-	ook talrijke aanvallen, mishandelingen en
-	andere gewelddadige overtredingen. Hij heeft
-	een sterk vervolgingscomplex en de neiging
-	om dingen op te lossen door geweld. Extreme
-	voorzichtigheid noodzakelijk.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Eerdere opnames en een lange lijst
+	van mishandeling, geweldpleging
+	en andere geweldsdelicten. Hij heeft
+	een sterk vervolgingscomplex en
+	lost dingen graag op met geweld.
+	Uiterste voorzichtigheid geboden.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>De potentie voor deze ziekte
-	zit in alle mensen, en onder
-	de juiste omstandigheden zou
-	elke man of vrouw, net zoals hij,
-	naar "de andere kant" worden gedreven.
+<CENTER-PARAGRAPH><COLOR-BLUE>De aanleg voor deze ziekte zit in
+	ieder mens, en onder de juiste
+	omstandigheden zou elke man of
+	vrouw, net als hij, naar "de
+	andere kant" gedreven worden.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>"De andere kant" is misschien
-	niet de beste term. Er is tenslotte 
-	geen muur tussen hier en daar. 
-	Het ligt op grens waar 
-	realiteit en onwerkelijkheid
-	elkaar kruisen. Het is een plaats 
-	die zowel dichtbij als ver weg is.
+<CENTER-PARAGRAPH><COLOR-BLUE>"De andere kant" is misschien niet
+	de beste omschrijving. Er staat
+	tenslotte geen muur tussen hier en
+	daar. Het ligt op de grens waar
+	werkelijkheid en onwerkelijkheid
+	elkaar kruisen. Een plek die zowel
+	dichtbij als ver weg is.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Sommigen zeggen dat het niet eens
-	een ziekte is. Ik kan het niet
-	met hen eens zijn. Ik ben een
-	arts, geen filosoof of
-	psychiater.
+	een ziekte is. Daar ben ik het niet
+	mee eens. Ik ben arts, geen
+	filosoof of zelfs psychiater.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Maar soms moet ik mezelf deze
-	vraag stellen. Het is waar dat,
-	voor ons, zijn inbeeldingen
-	niets anders zijn dan de uitvindingen
-	van een drukke geest. Maar voor hem
-	is er geen andere realiteit.
-	Bovendien is hij daar gelukkig.
+	vraag stellen. Het is waar dat zijn
+	fantasieën voor ons niets anders
+	zijn dan verzinsels van een
+	rusteloze geest. Maar voor hem is
+	er simpelweg geen andere
+	werkelijkheid. Bovendien is hij
+	daar gelukkig.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Ik vraag me af...
-	Waarom, in de naam der genezing,
-	moeten we hem hardhandig terughalen in
-	onze wereld - in onze realiteit?
+<CENTER-PARAGRAPH><COLOR-BLUE>Dus waarom, vraag ik mezelf af,
+	waarom moeten we hem in naam van
+	zijn genezing pijnlijk terugslepen
+	in onze eigen werkelijkheid?
 
-Er staat nog iets met de hand geschreven.
+Er is nog iets bijgeschreven.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Joseph heeft mij de sleutel gegeven. 
-	Het is waarschijnlijk de sleutel voor die kist. <SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb de sleutel van Joseph
+	gekregen. Het is waarschijnlijk de
+	sleutel van die kist.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE> De pincode van deze maand is
-	"T." Vorige maand was het "X,"
-	en daarvoor was het "Z."
-	Maar wat gaan ze volgende maand
-	verzinnen? Dat is zo'n beetje alles wat 
-	ze kunnen uitdrukken met 4 cijfers.
+<CENTER-PARAGRAPH><COLOR-BLUE>De pincode van deze maand is "T."
+	Vorige maand was het "X," en
+	daarvoor was het "Z." Maar wat gaan
+	ze volgende maand verzinnen? Dat is
+	zo'n beetje alles wat ze kunnen
+	uitdrukken met 4 cijfers.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Hoe dan ook, moet de deurcode naar 
 	de Patiëntenafdeling echt zo vaak
 	worden veranderd?<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>ik ken het geheim ik geef
-	hen iets om deze demon te bestrijden
-	bescherming zoeken is zinloos hij is 
-	mijn instrument hij moet mijn bevelen 
-	opvolgen ja, de kist is nutteloos
+<CENTER-PARAGRAPH><COLOR-BLUE>ik ken het geheim ik geef hen
+	iets om deze demon te bestrijden
+	bescherming zoeken is zinloos hij
+	is mijn instrument hij moet mijn
+	bevelen opvolgen ja, de kist is
+	nutteloos
 
 <CENTER-PARAGRAPH><COLOR-BLUE>nu mag ik het niet vergeten <VARIABLE-01>
-	dat is mooi hij is nu op het 
-	laagste punt ook ik	zal vrij 
-	zijn en hij zal mij dienen
-	ik ben een genie geen die mij
-	kan stoppen een die mij kan stoppen
-	geen kan stoppen kan stoppen kan stoppen 
-	geen geen .<SEPARATORB>
+	dat is mooi hij is nu het laagst
+	ook ik zal vrij zijn en hij zal mij
+	dienen ik ben een genie niemand
+	kan mij stoppen kan mij stoppen
+	niemand kan mij stoppen kan
+	stoppen kan stoppen nee nee<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>ik weet het ik weet het numer van 
-	de kist <VARIABLE-01> het kan hem niet helpen
-	ik ben niet bang voor de knop sleutel 
-	het maakt me niet bang dus
-	niemand kan veranderen wie
-	ik ben ik weet niet wie ik ben
-	wie ik ben die ik ben die ik ben<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>ik weet het ik weet het nummer van
+	de kist <VARIABLE-01> het kan hem niet
+	meer helpen de knopsleutel maakt
+	me niet bang dus niemand kan
+	stoppen wie ik ben ik weet niet
+	wie ik ben is wie ik ben is wie
+	ik ben is<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>9 Mei
+<CENTER-PARAGRAPH><COLOR-BLUE>9 mei
 	  Regen.
 	  De hele dag uit het raam gestaard.
 	  Vredig hier - niets te doen.
 	  Mag nog steeds niet naar buiten.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>10 Mei
+<CENTER-PARAGRAPH><COLOR-BLUE>10 mei
 	  Het regent nog steeds.
 	  Een beetje met de dokter gepraat.
 	  Zouden ze me gered hebben als
-	  Ik had geen gezin had om te voeden?
+	  ik geen gezin had om te voeden?
 	  Ik weet dat ik zielig ben, zwak.
 	  Niet iedereen kan sterk zijn.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>11 Mei 
+<CENTER-PARAGRAPH><COLOR-BLUE>11 mei
 	  Weer regen.
-	  De medicijnen maakten me ziek vandaag.
-	  Als ik alleen beter kan worden als ik
+	  De medicijnen maakten me vandaag
+	  misselijk.
+	  Als ik alleen beter ben als ik
 	  gedrogeerd ben, wie ben ik dan?
 
-<CENTER-PARAGRAPH><COLOR-BLUE>12 Mei 
+<CENTER-PARAGRAPH><COLOR-BLUE>12 mei
 	  Regen zoals gewoonlijk.
-	  Ik wil geen problemen voor iemand zijn, 
-	  maar ik ben een last hoe dan ook.
+	  Ik wil niemand nog meer tot last
+	  zijn, maar ik ben hoe dan ook
+	  een last.
 	  Kan het echt zo'n zonde zijn om
-	  te vluchten in plaats van te vechten?
+	  te vluchten in plaats van vechten?
 
-<CENTER-PARAGRAPH><COLOR-BLUE> Sommige mensen zeggen dat, maar ze
-	  hoeven niet in mijn schoenen te staan.
-	  Het is misschien egoïstisch, maar het is 
-	  wat ik wil.
-	  Het is zwaar zo.
-	  Het is te zwaar....
+<CENTER-PARAGRAPH><COLOR-BLUE>  Sommigen zeggen dat misschien,
+	  maar zij hoeven niet in mijn
+	  schoenen te staan.
+	  Het is misschien egoïstisch, maar
+	  het is wat ik wil.
+	  Het is zo te zwaar.
+	  Het is gewoon te zwaar....
 
-<CENTER-PARAGRAPH><COLOR-BLUE>13 Mei
+<CENTER-PARAGRAPH><COLOR-BLUE>13 mei
 	  Het is opgeklaard.
 	  De dokters hebben me verteld dat ik
-	  mag gaan - Ik moet naar huis.
+	  ontslagen ben - dat ik naar huis
+	  moet.
 	  Ik<LONG-LINE-PATIENTS-DIARY><SEPARATORB>
 ---------------
 <CENTER-PER-LINE><COLOR-BLUE><GLOBALYOFFSET-TERNNUMBERS>Draai draai draai de nummers
@@ -515,103 +540,108 @@ Er staat nog iets met de hand geschreven.
 	De andere, mijn geheime naam<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Louise
-	Ik zal altijd voor je zorgen.
+	Ik zal voor altijt voor je zorgen.
 	Dat is mijn lot!<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Ze is een engel die niemand kent alleen
-	ik kan de vrouw van de deur zien
-	ze kunnen niet over haar brug van 
-	draden lopen ze vallen bij het gewicht
-	van hun misdaden.
+<CENTER-PARAGRAPH><COLOR-BLUE>Ze is een engel die niemand kent
+	alleen ik kan de Vrouwe van de Deur
+	zien ze kunnen niet over haar Brug
+	van Draad lopen ze vallen door het
+	gewicht van hun misdaden.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Als opgeblazen en lelijke 
-	lijken verslindt ze hen 
-	als	zonde en zondaars ze red 
+<CENTER-PARAGRAPH><COLOR-BLUE>Als opgezwollen en lelijke lijken
+	verslindt ze hun zonden
+	zonde en zondaar allebei ze redt
 	me ze is een engel.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb de sleutel van 
-	de direkteur - van het moeseum. Ik heb het
-	agter de biddende vrouw ferstopt toen we 
-	weg ginge voor een uitje. Ik heb het gepakt
-	maar niet gestoolen. Ik ben geen diev.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb de sleutel van de direkteur -
+	van het moeseum. Ik heb het agter de
+	biddende vrouw ferstopt toen we weg
+	ginge voor een uitje. Ik heb het
+	gepakt maar niet gestoolen. Ik ben
+	geen diev.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>"Landschap aan het water".
+<CENTER-PARAGRAPH><COLOR-BLUE>"Landschap aan het water"
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Allen Smith (geboorte en
-	overlijdensdata onbekend)
+<CENTER-PARAGRAPH><COLOR-BLUE>Allen Smith
+	(geboorte- en sterfdatum onbekend)
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Een scène uit dit gebied
-	van lang geleden. De stijl suggereert dat het 
-	is gemaakt rond	c. 1820.
+<CENTER-PARAGRAPH><COLOR-BLUE>Een tafereel van deze omgeving van
+	lang geleden. Te oordelen naar de
+	stijl is het rond 1820 gemaakt.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Het is duidelijk dat er destijds minder mensen woonden,
-	en alleen maar een handvol aan gebouwen waren. <SEPARATORB>.
+<CENTER-PARAGRAPH><COLOR-BLUE>Er woonden toen veel minder mensen,
+	en er stonden maar een handvol
+	gebouwen.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Ik geef u bloed als teken
-	van mijn verzoening voor de drie zonden.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik geef u bloed om boete te doen
+	voor de Drie Zonden.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Toluca Lake, de belangrijkste toeristische 
-	attractie van de stad.
+<CENTER-PARAGRAPH><COLOR-BLUE>Toluca Lake, de belangrijkste
+	toeristische attractie van de stad.
 	Dit heldere, prachtige meer heeft
 	echter ook een andere kant.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Het lijkt misschien een typisch
-	spookverhaal, dat je in veel 
-	oude stadjes in het hele land vind
-	Maar in dit geval is de legende	waar.
+	spookverhaal, zoals je dat in veel
+	oude stadjes in het hele land
+	vindt. Maar in dit geval is de
+	legende waar.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Op een mistige novemberdag.
-	in 1918, de Little Baroness, 
-	een schip vol toeristen,
-	keerde niet terug naar de haven.
+<CENTER-PARAGRAPH><COLOR-BLUE>Op een mistige novemberdag in
+	1918 keerde de Little Baroness,
+	een schip vol toeristen, niet
+	terug naar de haven.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>In een krantenartikel van de
-	van die tijd staat eenvoudigweg:
-	"het is hoogstwaarschijn dat ze zonk." 
-	Ondanks een	zoekactie, waren er geen delen 
-	van het	noch delen van de 14 lichamen van passagiers of
-	bemanning geborgen. 
+<CENTER-PARAGRAPH><COLOR-BLUE>Een krantenartikel van destijds
+	meldt alleen: "Het schip is om de
+	een of andere reden waarschijnlijk
+	gezonken." Ondanks een uitgebreide
+	zoektocht door de politie is tot
+	op heden geen enkel wrakstuk
+	gevonden, noch een van de 14
+	lichamen van passagiers of
+	bemanning.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>In 1939 vond er een nog 
-	vreemder incident plaats.
+<CENTER-PARAGRAPH><COLOR-BLUE>In 1939 vond er een nog vreemder
+	incident plaats.
 
-Veel pagina's zijn er uitgescheurd.
+Er zijn veel pagina's uitgescheurd.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Vele lichamen liggen op de 
-	bodem van dit meer.
-	Hun knokige handen strekken 
-	zich uit naar de schepen
-	die over hen heen varen. 
-	Misschien reiken ze naar hun kameraden.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Vele lijken rusten op de bodem van
+	dit meer. Hun benige handen
+	reiken naar de boten die over hen
+	heen varen. Misschien reiken ze
+	naar hun kameraden.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Het li<HIDDEN-TEXT>chaam van een man later geïdentificeerd
-	als Thomas Oro<HIDDEN-TEXT>sco (<HIDDEN-TEXT>Houthakker,
-	le<HIDDEN-TEXT>eftijd <HIDDEN-TEXT>39) werd ontdekt in het
-	<HIDDEN-TEXT>midden van zijn ka<HIDDEN-TEXT>mer, liggend met zijn ge<HIDDEN-TEXT>zicht omhoog.<HIDDEN-TEXT>
+<CENTER-PARAGRAPH><COLOR-BLUE>Het li<HIDDEN-TEXT>ch<HIDDEN-TEXT>aam va<HIDDEN-TEXT>n<HIDDEN-TEXT> een man, later
+	geïdentificeerd als Thomas Oro<HIDDEN-TEXT>sc<HIDDEN-TEXT>o
+	(<HIDDEN-TEXT>hou<HIDDEN-TEXT>thakker, leeftijd <HIDDEN-TEXT>3<HIDDEN-TEXT>9), werd
+	<HIDDEN-TEXT>mid<HIDDEN-TEXT>den in zijn ka<HIDDEN-TEXT>mer<HIDDEN-TEXT> gevonden, op
+	zijn rug lig<HIDDEN-TEXT>gend<HIDDEN-TEXT>.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>De waarschijnlijke doodsoorzaak wa<HIDDEN-TEXT>ren
+<CENTER-PARAGRAPH><COLOR-BLUE>De waarschijnlijke doodsoor<HIDDEN-TEXT>zaak w<HIDDEN-TEXT>aren
 	meerdere steekwonden aan de voorkant
-	van de nek en de linkerkant van
-	de romp door een scherp
-	wapen. De geschatte<HIDDEN-TEXT> tijd va<HIDDEN-TEXT>n
-	de dood was ergens tussen
-	23:00 u.<HIDDEN-TEXT>r. e<HIDDEN-TEXT>n 00:30 middernacht.
+	van de hals en de linkerkant van de
+	romp, toegebracht met een scherp
+	wapen. Het geschatte tijd<HIDDEN-TEXT>stip v<HIDDEN-TEXT>an
+	overlijden ligt tussen 23.00 <HIDDEN-TEXT>uur e<HIDDEN-TEXT>n
+	half één 's nachts.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Vanwege tekenen van strijd in de
-	kamer en het ontbreken van een moord
-	wapen, beschouwt de politie dit<HIDDEN-TEXT> al<HIDDEN-TEXT>s
-	een moord en hebben
-	ze een moordonderzoek geopend.
+<CENTER-PARAGRAPH><COLOR-BLUE>Vanwege sporen van een worsteling
+	in de kamer en het ontbreken van een
+	moordwapen, be<HIDDEN-TEXT>sch<HIDDEN-TEXT>ouwt de politie
+	dit als moord en is er een
+	moordonderzoek gestart.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Bovendien, gezien het feit dat
-	het geld in de kamer onaangeroerd was
-	en de heer Oro<HIDDEN-TEXT>sco een ge<HIDDEN-TEXT>schiedenis had
-	van dronkenschap en
-	geweld, vermoedt de politi<HIDDEN-TEXT>e da<HIDDEN-TEXT>t
-	de be<HIDDEN-TEXT>weging niet roof wa<HIDDEN-TEXT>s maar ee<HIDDEN-TEXT>n
-	<HIDDEN-TEXT>soort mis<HIDDEN-TEXT>drijf uit hart<HIDDEN-TEXT>stocht. <SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Gezien het feit dat het geld in de
+	kamer onaangeroerd was en de heer
+	Oro<HIDDEN-TEXT>sco e<HIDDEN-TEXT>en verleden van dronkenschap
+	en geweld had, vermoedt de poli<HIDDEN-TEXT>tie d<HIDDEN-TEXT>at
+	h<HIDDEN-TEXT>et mo<HIDDEN-TEXT>tief geen roof w<HIDDEN-TEXT>as, maa<HIDDEN-TEXT>r
+	<HIDDEN-TEXT>een so<HIDDEN-TEXT>ort passiemo<HIDDEN-TEXT>ord<HIDDEN-TEXT> was. <SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Hij heeft een slecht misdrijf gepleegd.
+<CENTER-PARAGRAPH><COLOR-BLUE>Hij beging een gruwelijke misdaad.
 	Hij veranderde een gelukkig huis
 	in een hoop as.
 	Daarvoor moet hij sterven.
@@ -619,13 +649,13 @@ Veel pagina's zijn er uitgescheurd.
 <CENTER-PARAGRAPH><COLOR-BLUE>Zij hebben ook misdaden gepleegd.
 	Ze probeerden te frauderen
 	en anderen te bedriegen.
-	Dus ook hun beloning is natuurlijk.
+	Dus ook hun loon is verdiend.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Ook hij kan niet worden vergeven,
 	mijn vriend zonder zijn linkerhand.
 	En dus stoort zijn dood me niet.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>En wat met hem?
+<CENTER-PARAGRAPH><COLOR-BLUE>En hoe zit het met hem?
 	Ook hij is niet zonder zonde.
 	Er is hier slechts één
 	die onschuldig is.
@@ -637,17 +667,17 @@ Veel pagina's zijn er uitgescheurd.
 	Zijn dood was een tragedie.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Dat is alles wat ik wil zeggen.
-	Het was noch rechtvaardigheid
+	Het was noch gerechtigheid
 	noch vergelding.<SEPARATORB>
 ---------------
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Dode mannen, dode mannen
 	hangend in een boom
 	Hoeveel dode mannen
 	zie je daar?
-	Tong verkleurd en
+	Tong blauw en
 	gezicht grauw
 	Kijk naar ze als ze
-	twisten en zwaaien
+	draaien en zwaaien
 
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De eerste doodde
 	de slager
@@ -659,7 +689,7 @@ Veel pagina's zijn er uitgescheurd.
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De volgende met zijn glimlach
 	en snoepjes
 	Roofde arme kinderen van de straten
-	Aan mannen die onsmakelijk gekleed waren
+	Aan louche mannen, zo verdorven
 	Verkocht hij ze als slaven
 
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Inbrekend in een huis bij nacht
@@ -668,9 +698,9 @@ Veel pagina's zijn er uitgescheurd.
 	Werd wakker in de morgen
 	in de gevangenis
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De kunstenaar met zijn ontmoedigende vaardigheid
-	Probeerde rekeningen te schilderen
-	Maar betrapt in de regen werd hij ongedaan gemaakt
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De kunstenaar, groots in zijn kunde
+	Probeerde biljetten na te maken
+	Maar in de regen werd hij ontmaskerd
 	Toen de inkt die hij gebruikte
 	begon te lopen
 
@@ -680,7 +710,7 @@ Veel pagina's zijn er uitgescheurd.
 	Glipte stilletjes weg in de nacht
 
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Drie huizen tot as verbrand
-	De sheriff zonder plek om te gaan
+	De sheriff, die geen kant meer op kon
 	Bespeurde een vreemdeling in zijn stad
 	Sloot hem op en sloeg hem neer
 

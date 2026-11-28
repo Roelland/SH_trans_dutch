@@ -17,8 +17,8 @@ Er is niets meer in het gat.<SEPARATORB>
 Dit briefje? Het moet zijn van
 	de persoon die hier woonde.<SEPARATORB>
 ---------------
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Drie wijzers staan van
-	drie verschillende hoogtes.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Drie wijzers, van
+	drie verschillende lengtes.
 	De dikke, de lange en de dunne.
 	Van langzaam naar snel
 	bewegen ze naar rechts.
@@ -111,70 +111,76 @@ Er staat een titel op de voorkant
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>"De Weg Naar Morgen"
 
-<CENTER-PARAGRAPH><COLOR-BLUE> De eerste stap naar een gezond
+<CENTER-PARAGRAPH><COLOR-BLUE>  De eerste stap naar een gezond
 	leven is ziekte vermijden. Dat
-	klinkt misschien vanzelfsprekend, maar het is
-	ook erg belangrijk.
+	klinkt misschien vanzelfsprekend,
+	maar het is ook erg belangrijk.
 	  In plaats van jezelf te genezen
-	nadat je ziek bent geworden, 
-	is het beter om niet ziek te worden
-	in de eerste plaats.
+	nadat je ziek bent geworden, kun
+	je beter voorkomen dat je ziek
+	wordt.
 
-<CENTER-PARAGRAPH><COLOR-BLUE> Ook moet je een
-	positieve, optimistische kijk op
-	het leven hebben. Het heeft geen zin om je zorgen te maken over
-	dingen die in het
-	verleden zijn gebeurd.
+<CENTER-PARAGRAPH><COLOR-BLUE>  Ook moet je een positieve,
+	optimistische kijk op het leven
+	houden. Het heeft geen zin om je
+	zorgen te maken over dingen die
+	in het verleden zijn gebeurd.
 
-<CENTER-PARAGRAPH><COLOR-BLUE> Je moet af en toe naar buiten
-	en spelen in de frisse lucht, in plaats van alleen maar
-	binnen zitten en moeilijke boeken lezen.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>  Je moet af en toe naar buiten
+	om in de frisse lucht te spelen,
+	in plaats van alleen maar binnen
+	moeilijke boeken te lezen.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>"Hoe Blijf Je Een Gelukkig Stel"
 
 <CENTER-PARAGRAPH><COLOR-BLUE>  Hou je echt van haar?
 	In ziekte en gezondheid?
-	  Als je echt van haar houdt, dan moet je
-	handelen. Alles hangt af van hoe
-	sterk je voor haar vecht.
+	  Als je echt van haar houdt, dan
+	moet je handelen. Alles hangt af
+	van hoe hard je voor haar vecht.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>  Geef nooit op. Probeer altijd nog
-	een keer. Hoewel er misschien
-	moeilijke tijden zijn, wend je nooit tot
-	een andere vrouw.
+<CENTER-PARAGRAPH><COLOR-BLUE>  Wat er ook gebeurt, geef niet
+	op. Probeer het altijd nog één
+	keer. Ook al zijn er moeilijke
+	tijden, wend je nooit tot een
+	andere vrouw.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>  En als het erop aankomt, moet je
-	bereid zijn haar te beschermen met je
-	eigen leven. Per slot van rekening betekent echte liefde een bereidheid om op te offeren.
+	bereid zijn haar met je eigen
+	leven te beschermen. Ware liefde
+	betekent immers bereid zijn om je
+	op te offeren.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>  Wees trouw aan je hart en, met
-	geluk, zal alles op het
-	einde goed komen.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>  Wees trouw aan je hart en met
+	wat geluk komt alles uiteindelijk
+	goed.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>"De Gekozen Dood"
 
-<CENTER-PARAGRAPH><COLOR-BLUE>  Wanneer het leven gevuld is met niets
-	dan wanhoop, kiezen sommige mensen
-	ervoor om er een einde aan te maken.
+<CENTER-PARAGRAPH><COLOR-BLUE>  Wanneer het leven gevuld is met
+	niets dan wanhoop, kiezen sommige
+	mensen ervoor er een einde aan te
+	maken.
 	  Ook ik heb ooit dat pad voor
-	mezelf gekozen. Op dat moment voelde
-	ik dat ik geen andere keuzes had.
+	mezelf gekozen. Op dat moment had
+	ik het gevoel dat ik geen andere
+	keus had.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>  Nadat ik mijn beslissing had gemaakt,
-	werd het het enige dat me aan deze
-	wereld bond.
-	  Soms huilde ik in mezelf
-	terwijl ik aan het verleden dacht, maar
-	meestal was ik gewoon aan het plannen
-	over en over opnieuw hoe en wanneer ik
-	mezelf ging doden.
+<CENTER-PARAGRAPH><COLOR-BLUE>  Nadat ik mijn beslissing had
+	genomen, werd het het enige dat
+	me nog aan deze wereld bond.
+	  Soms huilde ik in stilte als ik
+	aan het verleden dacht, maar
+	meestal plande ik telkens opnieuw
+	hoe en wanneer ik mezelf zou
+	doden.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>  Ik deed domme, gevaarlijke dingen.
-	Ik dacht dat het niet uitmaakte aangezien ik
-	toch ging sterven, dus ik zocht het onheil
-	op.
-	  Ik stopte met praten met mensen en
-	het deerde me niet eens wanneer
+<CENTER-PARAGRAPH><COLOR-BLUE>  Ik deed domme, gevaarlijke
+	dingen. Ik dacht dat het niet
+	uitmaakte, ik zou toch sterven,
+	dus zocht ik het onheil op.
+	  Ik praatte niet meer met mensen
+	en het deerde me niet eens toen
 	vriendschappen verwaterden.<SEPARATORB>
 ---------------
 Hier is niets te doen.<SEPARATORB>

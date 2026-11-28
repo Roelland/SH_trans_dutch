@@ -6,13 +6,14 @@ Er zit een briefje op de deur geplakt.<SEPARATORB>
 	Ik moet een boodschap doen, dus
 	ik ga even weg.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb de huissleutel bij Oom
-	David achtergelaten. (Je weet waar hij woont,
-	toch? De sleutel ligt in de kamer
-	bij de trap op de eerste verdieping.)
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb de huissleutel bij oom
+	David achtergelaten. (Je weet
+	waar hij woont, toch? De sleutel
+	ligt in de kamer bij de trap op
+	de begane grond.)
 	Ik ben zo snel mogelijk terug, dus
-	pas alsjeblieft op het huis terwijl ik
-	weg ben.<SEPARATORB>
+	pas alsjeblieft op het huis
+	terwijl ik weg ben.<SEPARATORB>
 ---------------
 Het lijkt erop dat er iets
 	vastzit in het toilet.

@@ -3,67 +3,75 @@
 Wat is dit...?
 	Ah, een roddelblad. 
 
-<CENTER-PARAGRAPH><COLOR-BLUE> De politie maakt vandaag bekend dat
-	Walter Sullivan, die de 18de van deze maand 
-	werd gearresteerd voor de moord op 
-	Billy Locane en	zijn zus Miriam, zelfmoord 
-	heeft gepleegd in zijn cel op de 
-	vroege ochtend van de 22ste.
+<CENTER-PARAGRAPH><COLOR-BLUE>  De politie maakte vandaag bekend
+	dat Walter Sullivan, die op de
+	18e van deze maand werd opgepakt
+	voor de wrede moord op Billy
+	Locane en zijn zus Miriam, in de
+	vroege ochtend van de 22e in zijn
+	cel zelfmoord heeft gepleegd.
 
-<CENTER-PARAGRAPH><COLOR-BLUE> Volgens een politieverklaring, 
-	gebruikte Sullivan een soeplepel om zijn 
-	halslagader open te scheuren.
-	Tegen de tijd dat de bewakers hem vonden
-	was Sullivan overleden door bloedverlies.
-	Zijn lepel was vijf centimeter 
-	diep in zijn nek doorboort.
+<CENTER-PARAGRAPH><COLOR-BLUE>  Volgens de politieverklaring
+	stak Sullivan zichzelf met een
+	soeplepel in de hals, waarbij hij
+	zijn halsslagader doorsneed.
+	  Toen de bewaker hem vond, was
+	Sullivan al overleden door
+	bloedverlies. De lepel zat vijf
+	centimeter diep in zijn nek.
 
-<CENTER-PARAGRAPH><COLOR-BLUE> Een oude schoolvriend, uit 
-	zijn woonplaats	Pleasant River, zei het volgende 
-	over Walter	Sullivan's: "Hij leek niet echt
-	het type die kinderen vermoord.
+<CENTER-PARAGRAPH><COLOR-BLUE>  Een oude schoolvriend van Walter
+	Sullivan uit zijn geboorteplaats
+	Pleasant River zei: "Hij leek me
+	niet het type dat kinderen
+	vermoordt.
 
-<CENTER-PARAGRAPH><COLOR-BLUE> "Wat ik wel herinner, vlak
-	voor zijn arrestatie, was dat hij vreemde dingen zei 
-	zoals: 'Hij probeert me te vermoorden. 
-	Hij probeert mij te straffen. Het monster... 
-	de rode duivel. Vergeef me. Ik heb het gedaan, 
-	maar ik was het niet!'"
+<CENTER-PARAGRAPH><COLOR-BLUE>  "Maar ik weet nog wel dat hij vlak
+	voor zijn arrestatie allerlei rare
+	dingen riep, zoals: 'Hij probeert
+	me te vermoorden. Hij probeert me
+	te straffen. Het monster... de
+	rode duivel. Vergeef me. Ik heb het
+	gedaan, maar ik was het niet!'"
 
-<CENTER-PARAGRAPH><COLOR-BLUE> De schoolvriend voegde eraan toe,
-	"Nu ik er zo over nadenk... Er zat  
-	toch wel een steekje bij hem los."<SEPARATORB> 
+<CENTER-PARAGRAPH><COLOR-BLUE>  De schoolvriend voegde eraan toe:
+	"Nu ik er zo over nadenk... er zat
+	toch wel een steekje bij hem los."<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE> De politie maakt vandaag bekend dat
-	Walter Sullivan, die de 18de van deze maand 
-	werd gearresteerd voor de moord op 
-	Billy Locane en	zijn zus Miriam, zelfmoord 
-	heeft gepleegd in zijn cel op de 
-	vroege ochtend van de 22ste.
+<CENTER-PARAGRAPH><COLOR-BLUE>  De politie maakte vandaag bekend
+	dat Walter Sullivan, die op de
+	18e van deze maand werd opgepakt
+	voor de wrede moord op Billy
+	Locane en zijn zus Miriam, in de
+	vroege ochtend van de 22e in zijn
+	cel zelfmoord heeft gepleegd.
 
-<CENTER-PARAGRAPH><COLOR-BLUE> Volgens een politieverklaring, 
-	gebruikte Sullivan een soeplepel om zijn 
-	halslagader open te scheuren.
-	Tegen de tijd dat de bewakers hem vonden
-	was Sullivan overleden door bloedverlies.
-	Zijn lepel was vijf centimeter 
-	diep in zijn nek doorboort.
+<CENTER-PARAGRAPH><COLOR-BLUE>  Volgens de politieverklaring
+	stak Sullivan zichzelf met een
+	soeplepel in de hals, waarbij hij
+	zijn halsslagader doorsneed.
+	  Toen de bewaker hem vond, was
+	Sullivan al overleden door
+	bloedverlies. De lepel zat vijf
+	centimeter diep in zijn nek.
 
-<CENTER-PARAGRAPH><COLOR-BLUE> Een oude schoolvriend, uit 
-	zijn woonplaats	Pleasant River, zei het volgende 
-	over Walter	Sullivan's: "Hij leek niet echt
-	het type die kinderen vermoord.
+<CENTER-PARAGRAPH><COLOR-BLUE>  Een oude schoolvriend van Walter
+	Sullivan uit zijn geboorteplaats
+	Pleasant River zei: "Hij leek me
+	niet het type dat kinderen
+	vermoordt.
 
-<CENTER-PARAGRAPH><COLOR-BLUE> "Wat ik wel herinner, vlak
-	voor zijn arrestatie, was dat hij vreemde dingen zei 
-	zoals: 'Hij probeert me te vermoorden. 
-	Hij probeert mij te straffen. Het monster... 
-	de rode duivel. Vergeef me. Ik heb het gedaan, 
-	maar ik was het niet!'"
+<CENTER-PARAGRAPH><COLOR-BLUE>  "Maar ik weet nog wel dat hij vlak
+	voor zijn arrestatie allerlei rare
+	dingen riep, zoals: 'Hij probeert
+	me te vermoorden. Hij probeert me
+	te straffen. Het monster... de
+	rode duivel. Vergeef me. Ik heb het
+	gedaan, maar ik was het niet!'"
 
-<CENTER-PARAGRAPH><COLOR-BLUE> De schoolvriend voegde eraan toe,
-	"Nu ik er zo over nadenk... Er zat  
-	toch wel een steekje bij hem los."<SEPARATORB> 
+<CENTER-PARAGRAPH><COLOR-BLUE>  De schoolvriend voegde eraan toe:
+	"Nu ik er zo over nadenk... er zat
+	toch wel een steekje bij hem los."<SEPARATORB>
 ---------------
 De deur gaat nie topen.
 
