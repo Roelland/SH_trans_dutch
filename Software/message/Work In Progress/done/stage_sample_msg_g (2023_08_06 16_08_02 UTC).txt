@@ -1,0 +1,83 @@
+﻿--------------- strings=30 language=german
+---------------
+<CENTER-PARAGRAPH><COLOR-BLUE>  De politie maakte vandaag bekend
+	dat Walter Sullivan, die op de
+	18e van deze maand werd opgepakt
+	voor de wrede moord op Billy
+	Locane en zijn zus Miriam, in de
+	vroege ochtend van de 22e in zijn
+	cel zelfmoord heeft gepleegd.
+
+<CENTER-PARAGRAPH><COLOR-BLUE>  Volgens de politieverklaring
+	stak Sullivan zichzelf met een
+	soeplepel in de hals, waarbij hij
+	zijn halsslagader doorsneed.
+	  Toen de bewaker hem vond, was
+	Sullivan al overleden door
+	bloedverlies. De lepel zat vijf
+	centimeter diep in zijn nek.
+
+De deur gaat niet open.
+
+Het voelt alsof er iets van de andere
+	kant tegenaan duwt.<SEPARATORB>
+---------------
+Haal je het eruit?<SELECT-YES-OR-NO>
+---------------
+Een foto...<SEPARATORB>
+---------------
+Oh...
+---------------
+Au!!
+---------------
+Ha-ha!
+---------------
+Hé, wacht!
+---------------
+Verdomme!
+---------------
+Laura.
+---------------
+Huh?
+---------------
+Ken je mijn naam?
+---------------
+Eddie heeft het me verteld.
+---------------
+Die grote, dikke kletskous.
+---------------
+Hoe ken je Mary?
+---------------
+Wat maakt het uit?
+---------------
+Waarom kun je het me niet gewoon vertellen?
+---------------
+Ga je tegen me schreeuwen als ik het niet doe?
+---------------
+Nee... dat doe ik niet.
+---------------
+Ik was bevriend met Mary...
+---------------
+We hebben elkaar ontmoet in het ziekenhuis.
+---------------
+Het was vorig jaar...
+---------------
+Leugenaar!!
+---------------
+Laura, ik...
+---------------
+Prima! Geloof me maar niet!
+---------------
+Maar vorig jaar... Mary was al...
+---------------
+Het spijt me, Laura.
+---------------
+Dit is geen plek voor een kind.
+---------------
+Er zijn hier allerlei vreemde
+	dingen...
+---------------
+Hoe is het mogelijk dat je
+	geen schrammetje hebt.
+---------------
+Waarom zou ik?

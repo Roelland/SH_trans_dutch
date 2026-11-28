@@ -117,3 +117,5 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 **2026-11-28 — group 4 part 2: stage_hotel_2f_b, 2f_f, 3f_b, 3f_f, bf_f translated and moved to done/ → group 4 (lake + hotel) complete.** Includes UFO-ending captions (hotel_3f_f #54–61). Draft reviewed and approved by Roel.
 
 **2026-11-28 — group 5 (Born From a Wish) translated and moved to done/: stage_x_apart, x_heaven, x_mansion_1f, x_mansion_2f, x_mansion_bf, x_town.** Epitaph, "Verloren Herinneringen", Amy's card and plant encyclopedia reused; board-puzzle menu kept short; dishes = "servies" so they don't clash with the puzzle "borden". Draft reviewed and approved by Roel.
+
+**2026-11-28 — group 6: stage_sample, stage_tgs_trial translated and moved to done/. ALL 69 FILES TRANSLATED.** Final check over all files: structure, control codes, colours, headers, no mid-line tabs, HIDDEN-TEXT paired, Mary/Maria matches English everywhere, all shared texts identical. Next: in-game testing (see README).
