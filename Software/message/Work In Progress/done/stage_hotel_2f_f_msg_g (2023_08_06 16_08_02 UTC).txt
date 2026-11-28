@@ -1,0 +1,101 @@
+﻿--------------- strings=32 language=german
+---------------
+Ik heb niets nodig uit deze kast.<SEPARATORB>
+---------------
+Ik druk op de knop, maar er
+	gebeurt niets.<SEPARATORB>
+---------------
+De koffer zit op slot.<SEPARATORB>
+---------------
+Er zit niets in de koffer.<SEPARATORB>
+---------------
+Er liggen overal foto's op het bed.
+
+Wat is dit?<SEPARATORB>
+---------------
+Een deel van de foto is
+	met een stift overgekleurd.<SEPARATORB>
+---------------
+Wat is dit?
+	Er hangt een bordje boven de knoppen.
+
+<COLOR-BLUE>Maximale belasting: één persoon<SEPARATORB>
+---------------
+De plank is leeg.<SEPARATORB>
+---------------
+De plank is leeg.
+
+Ik zou mijn spullen hier kunnen
+	opbergen.
+
+Leg je een voorwerp op de plank?<SELECT-YES-OR-NO>
+---------------
+Ik heb <VARIABLE-01> op de plank gelegd.<SEPARATORB>
+---------------
+Pak je alles van de plank?<SELECT-YES-OR-NO>
+---------------
+Ik heb de <COLOR-GREEN>"Assepoester"-muziekdoos<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>sleutel van hotelkamer 204<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>sleutel van de
+	personeelslift<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>sleutel van hotelkamer 204<COLOR-WHITE>
+	gebruikt.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>sleutel van de
+	personeelslift<COLOR-WHITE> gebruikt.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>"Vis"-sleutel<COLOR-WHITE> gebruikt.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>verdunner<COLOR-WHITE> gebruikt.<SEPARATORB>
+---------------
+Er staat niets interessants
+	in het notitieboekje.<SEPARATORB>
+---------------
+Ik hoor niets uit de hoorn.
+	Zou de telefoonlijn
+	doorgesneden zijn?<SEPARATORB>
+---------------
+Er zit niets in de la.<SEPARATORB>
+---------------
+Hier liggen toeristenfolders.
+	Daar heb ik nu geen interesse in.<SEPARATORB>
+---------------
+Er ligt hier een boek.
+	Het lijkt me niet bijzonder
+	nuttig.<SEPARATORB>
+---------------
+Er ligt een open boek
+	op het bureau.
+	Het lijkt een medisch boek.
+
+Ik heb al genoeg medische
+	boeken gelezen. Geen van
+	allemaal heeft ooit geholpen.<SEPARATORB>
+---------------
+Er is hier niets wat
+	bijzonder nuttig lijkt.<SEPARATORB>
+---------------
+Er is niets interessants.<SEPARATORB>
+---------------
+Een afbeelding van dit hotel.<SEPARATORB>
+---------------
+Er staat hier een bel.
+	Ook als ik erop druk, komt er
+	vast niemand.<SEPARATORB>
+---------------
+Hier hangt het personeelsreglement.
+	Dat heeft niets
+	met mij te maken.<SEPARATORB>
+---------------
+Er hangen hier briefjes.
+	Maar er staat niets interessants op.<SEPARATORB>
+---------------
+De doos is leeg.<SEPARATORB>
+---------------
+Ik zou mijn spullen hier kunnen
+	opbergen.
+
+Leg je een voorwerp op de plank?<SELECT-YES-OR-NO>

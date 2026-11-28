@@ -1,0 +1,150 @@
+﻿--------------- strings=61 language=german
+---------------
+Ik druk op de knop, maar er
+	gebeurt niets.<SEPARATORB>
+---------------
+Er staat hier een videorecorder.
+	Die kan ik volgens mij gebruiken.<SEPARATORB>
+---------------
+Ik heb een videoband uit de
+	videorecorder gehaald.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>sleutel van het
+	hoteltrappenhuis<COLOR-WHITE> gebruikt.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>sleutel van hotelkamer 312<COLOR-WHITE>
+	gebruikt.<SEPARATORB>
+---------------
+Ben je weer aan het filmen?
+	Kom op...
+---------------
+Ik weet niet waarom, maar ik
+	vind het hier heerlijk.
+---------------
+Het is zo vredig.
+---------------
+Weet je wat ik gehoord heb?
+---------------
+Deze hele omgeving was vroeger
+	een heilige plek.
+---------------
+Ik snap wel waarom.
+---------------
+Jammer dat we weg moeten...
+---------------
+Beloof alsjeblieft dat je me er
+	nog eens mee naartoe neemt, James.
+---------------
+Mary...
+---------------
+Daar ben je, James.
+---------------
+Heb je de brief gevonden?
+	Heb je Mary gevonden?
+---------------
+Zo niet, laten we dan gaan.
+---------------
+Oké?
+---------------
+Mary is er niet meer.
+---------------
+Ze is dood.
+---------------
+Leugenaar!
+---------------
+Dat is een leugen!
+---------------
+Nee, dat is niet waar...
+---------------
+Is ze... is ze gestorven
+	omdat ze ziek was?
+---------------
+Nee.
+---------------
+Ik heb haar vermoord.
+---------------
+Moordenaar!
+---------------
+Waarom heb je dat gedaan?!
+	Ik haat je!!
+---------------
+Ik wil haar terug!
+	Geef haar aan me terug!
+---------------
+Ik wist het!
+	Ze kon je niets schelen!
+---------------
+Ik haat je, James!
+	Ik haat je! Ik haat je! Ik haat je!
+---------------
+Ze wachtte altijd op jou...
+	Waarom? Waarom...
+---------------
+Het spijt me...
+---------------
+De Mary die jij kent, is hier niet.
+---------------
+Laura, het spijt me.
+---------------
+James.
+	Waar ben je?
+---------------
+Ik wacht.
+	Ik wacht op je.
+---------------
+Kom alsjeblieft naar me toe.
+---------------
+Haat je me?
+---------------
+Kom je daarom niet?
+---------------
+Die stem...
+---------------
+Schiet alsjeblieft op...
+---------------
+Ben je verdwaald?
+---------------
+Ik ben dichtbij.
+	Ik wacht vlakbij, James.
+---------------
+Alsjeblieft...
+	Ik wil je zien, James.
+---------------
+Hoor je me niet?
+---------------
+James...
+	Alsjeblieft, James...
+---------------
+James... James... James...
+---------------
+Er staat hier een televisie.
+	Ook al zit de stekker erin,
+	ik krijg alleen sneeuw.<SEPARATORB>
+---------------
+Er is niets te zien.<SEPARATORB>
+---------------
+Ik heb de videorecorder niet meer nodig.<SEPARATORB>
+---------------
+Er staat niets interessants
+	in het notitieboekje.<SEPARATORB>
+---------------
+Er hangt een schilderij
+	aan de muur. Het lijkt op een
+	landschap van dit gebied.<SEPARATORB>
+---------------
+Sorry... Ah...
+---------------
+Wie... wie ben jij..?
+---------------
+Heb je hier een klein meisje gezien?
+---------------
+Kort, zwart haar...
+---------------
+Waar heb je het over...?
+---------------
+Hoe dan ook, luister...
+---------------
+Heb je mijn vrouw gezien...
+	ze heet Mary?
+---------------
+Aaarrgghhh!!!

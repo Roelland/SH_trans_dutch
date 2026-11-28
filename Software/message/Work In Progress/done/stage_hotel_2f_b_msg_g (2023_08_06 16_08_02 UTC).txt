@@ -1,0 +1,77 @@
+﻿--------------- strings=16 language=german
+---------------
+Ik hoor niets meer.<SEPARATORB>
+---------------
+De titel is "Bloedrode Ceremonie"
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Spreek.
+	Ik ben de Bloedrode.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De leugens en de nevel zijn
+	niet zij, maar ik.
+	Jullie weten allemaal dat ik Eén ben.
+	Ja, en de Eén ben ik.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Gelovigen, hoor mij!
+	Twintig maal twintig mannen en
+	zevenduizend beesten.
+	Luister naar mijn woorden en
+	verkondig ze aan allen, opdat ze
+	altijd gehoorzaamd worden, zelfs
+	onder het licht van de trotse
+	en genadeloze zon.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Bittere wraak zal ik over u
+	brengen en gij zult mijn
+	eeuwige toorn ondergaan.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De schoonheid van de verwelkende bloem
+	en de laatste strijd van de stervende
+	man, dat zijn mijn zegeningen.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Gij zult mij en alles wat ik ben
+	altijd aanroepen in de plaats
+	der stilte.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Oh, trotse geur van het leven die
+	naar het hart vliegt. Oh kelk,
+	tot de rand gevuld met de witste
+	wijn, in u begint alles.<SEPARATORB>
+---------------
+Ik heb het <COLOR-GREEN>boek "Bloedrode
+	Ceremonie"<COLOR-WHITE>.<SEPARATORB>
+---------------
+Gaat Mary dood?
+	Je... je maakt zeker een grap...
+---------------
+Het spijt me heel erg.
+---------------
+Maar jij bent dokter!
+	Het is jouw werk om mensen te genezen!
+---------------
+Hoe kun je haar zomaar laten sterven!?
+---------------
+Kalmeer alsjeblieft.
+---------------
+Als haar arts beloof ik je dat ik
+	doe wat ik kan.
+---------------
+Maar... er is nog altijd geen goede
+	behandeling voor haar ziekte.
+---------------
+Hoe lang heeft ze nog?
+---------------
+Dat weet ik helaas niet zeker.
+---------------
+Hooguit drie jaar.
+	Misschien zes maanden...
+---------------
+Dat valt niet met zekerheid
+	te zeggen.
+---------------
+Er ligt hier een boek.
+	Het lijkt me niet bijzonder
+	nuttig.<SEPARATORB>
+---------------
+Hier liggen toeristenfolders.
+	Daar heb ik nu geen interesse in.<SEPARATORB>

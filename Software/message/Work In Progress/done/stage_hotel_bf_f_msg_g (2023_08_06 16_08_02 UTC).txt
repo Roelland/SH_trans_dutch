@@ -1,0 +1,73 @@
+﻿--------------- strings=22 language=german
+---------------
+Ik druk op de knop, maar er
+	gebeurt niets.<SEPARATORB>
+---------------
+Hier staan allerlei soorten
+	blikvoer.<SEPARATORB>
+---------------
+Er staat een blik zonder etiket.<SEPARATORB>
+---------------
+Er zitten gloeilampen in het blik...<SEPARATORB>
+---------------
+Een blik met gloeilampen.
+	Dat heb ik niet meer nodig.<SEPARATORB>
+---------------
+Er staat een lamp op de bar.
+
+Maar er zit geen gloeilamp in, dus
+	ik kan hem niet aandoen.<SEPARATORB>
+---------------
+Ik wilde de <COLOR-GREEN>barsleutel<COLOR-WHITE> gebruiken, maar
+	het is te donker voor het sleutelgat.<SEPARATORB>
+---------------
+Ik heb een blik <COLOR-GREEN>verdunner<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>barsleutel<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb een <COLOR-GREEN>gloeilamp<COLOR-WHITE>.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>verdunner<COLOR-WHITE> gebruikt.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>barsleutel<COLOR-WHITE> gebruikt.<SEPARATORB>
+---------------
+Ik heb de <COLOR-GREEN>gloeilamp<COLOR-WHITE> erin gedraaid.<SEPARATORB>
+---------------
+De koelkastdeur lijkt kapot.
+	Ik krijg hem niet open.<SEPARATORB>
+---------------
+Het slot is kapot en
+	ik krijg het niet open.<SEPARATORB>
+---------------
+Een vitrine met kunstaas.
+
+Vissen op het meer is blijkbaar
+	populair bij de
+	toeristen.
+
+Ik ben er niet goed in, dus ik heb
+	het hier nooit geprobeerd.<SEPARATORB>
+---------------
+Er staat hier een jukebox.
+	Hij speelt niet, dus hij is
+	vast kapot.<SEPARATORB>
+---------------
+De bar.
+
+Mary en ik hebben hier samen
+	heel wat lekkere drankjes gedronken.
+
+Soms lijkt het zo lang
+	geleden, en soms is het alsof
+	het gisteren was.<SEPARATORB>
+---------------
+Er staan lege wijnflessen.<SEPARATORB>
+---------------
+Er staat hier een vaas.
+	Daar kan ik nu
+	niets mee.<SEPARATORB>
+---------------
+Er hangt hier een schilderij.
+	Er is niets bijzonders aan.<SEPARATORB>
+---------------
+<COLOR-BLUE>Venus Tears<SEPARATORB>
