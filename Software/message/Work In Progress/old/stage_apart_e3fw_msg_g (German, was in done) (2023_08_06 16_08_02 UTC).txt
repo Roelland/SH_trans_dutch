@@ -1,0 +1,33 @@
+﻿--------------- strings=10 language=german
+---------------
+Ich habe eine <COLOR-GREEN>Pistole<COLOR-WHITE>.<SEPARATORB>
+---------------
+Die Mauer ist pockenartig
+	überzogen mit Einschusslöchern.<SEPARATORB>
+---------------
+Auf dem Boden liegen leere
+	Patronen.<SEPARATORB>
+---------------
+Jenseits der Stangen liegt ein
+	Schlüssel auf dem Boden.
+
+Wenn ich meinen Arm ausstrecke,
+	könnte ich ihn vielleicht erreichen.
+
+Wirst du ihn aufheben?<SELECT-YES-OR-NO>
+---------------
+Ich kann ihn nicht erreichen, egal
+	wie sehr ich mich strecke.
+
+...Aber wer ist das Kind.....?<SEPARATORB>
+---------------
+Au!!
+---------------
+Ha-ha!!
+---------------
+He, warte!
+---------------
+Verdammt!
+---------------
+Es ist ein Einkaufswagen.
+	Wie kommt der hierher?<SEPARATORB>

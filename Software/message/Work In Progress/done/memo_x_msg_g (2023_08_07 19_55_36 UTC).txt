@@ -269,93 +269,95 @@ CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill, een aan het meer
 	pas alsjeblieft op het huis terwijl ik
 	weg ben.<SEPARATORB>
 ---------------
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Drie klinkende munten, vijf gaten bevrijden.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Drie blinkende munten in vijf gaten.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Op het ene eind zit
-	zij, de Verleider.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Aan het ene eind zit
+	de Verleider van de vrouw.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De wind van achteren,
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De wind van achteren
 	maakt de vrouw speels.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De Vormloze,
-	Null, ligt het verst van heels.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De Vormloze, Nul,
+	ligt het verst van hen.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Een Oude naast
-	een Slang is zot. 
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De Oude zit niet naast
+	de Slang, dat is zijn lot.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Het is links 
-	waar de Gevangene wegrot.<SEPARATORB>
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Links van de Gevangene
+	is waar hij rot.<SEPARATORB>
 ---------------
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Eerste is van hem,
 	hij is Weergaloos.
 	Stil en leeg,
-	onbevreesd en harteloos. 
+	onbevreesd en harteloos.
 	Naast hem zit iemand die weet,
-	De plek van de dienaar ligt
-	naast de troon. 
-	
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE> Tientallen benen,
+	de plek van de dienaar ligt
+	naast de troon.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Vele voeten lang,
 	maar geen enkele teen.
-	Naast de Verborgene 
+	Naast de Verborgene
 	gaat er een.
 	Verleider van dromen,
 	schepsel van Hades,
-	ligt verder van	een	Man 
-	en dichter bij een Dame. 
+	ligt verder van een Man
+	en dichter bij een Dame.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Man en vrouw zijn 
-	onverschillig op de roep van de Raaf
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Man en Vrouw zien alles aan,
+	maar laten de roep
+	van de Raaf voorbijgaan.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Hoe Stil en Verborgen ze zijn nadien.
-	Ze laten zich alleen niet aan jou zien
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Stil en Verborgen mogen zij zijn,
+	ze laten zich alleen niet aan jou zien.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Keer terug naar waar
-	zij u zouden halen. 
-	En zegeningen zullen
-	op u neerdalen.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Breng hen terug naar
+	waar zij horen te zijn,
+	en zegeningen zullen
+	op jou neerdalen.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Ik spreek achter de
-	de Poolster en niet frontaal.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Zo spreek ik, met
+	de Poolster in mijn rug.
 	De geboorte van de zon is
 	het begin van dit verhaal.<SEPARATORB>
 ---------------
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Zij die munten in de mistige
-	Ether hebben geworpen
-	Hangen onze zielen met zondig
-	gewicht beladen
-	Ze vallen naar de aarde, hun
-	lichtheid verworpen.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Als munten in de nevelige
+	ether geworpen,
+	moeten onze zielen door
+	hun zondige gewicht
+	naar de aarde dalen,
+	hun lichtheid verloren.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>	Om de zonden goed te maken
-	die ze hebben begaan.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Om de zonden "recht" te zetten
+	die zij hebben begaan.
 	Wanneer ze bij het vallen
 	driemaal intoneren,
 	dan zal het geluk
 	in harmonie met jou zijn.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De Gehoornde liet de eerste
-	toon niet klinken
-	Niettemin zijn vanaf daar alle
-	zonden gevallen.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De eerste toon wordt niet
+	door de Gehoornde geslagen,
+	al zijn daar alle
+	zonden ontsprongen.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De brenger van leven en
-	de Brenger van Schande
-	De zonden van de laatste
-	hebben steeds minder bestaansrecht.
-	
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Maar daar in het gevolg van de oude,
-	De ziel van de vormloze vóór,
-	Angst in rimpels.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De Brenger van Leven en
+	de Brenger van Schande:
+	de zonden van de laatste
+	zijn steeds lichter.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De onberispelijke, stil, zijn
-	Honger gestild en verminderd
-	Is dan het minst in zonde
-	Met al zijn verlangens verlicht.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Hoewel hij komt
+	in het kielzog van de Oude,
+	beeft de ziel van de Vormloze
+	van angst.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Voor de ergste van de zondaars
-	Moge zijn plaats aangewezen zijn
-	En als het geluk hem gunstig gezind is
-	Moge zijn ziel gezalfd worden.<SEPARATORB>
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De Behoefteloze, stil,
+	al zijn honger gestild,
+	is dan het minst in zonde,
+	met al zijn verlangens verlicht.
+
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Voor de zwaarste der zondaars
+	moge zijn plaats aangewezen zijn.
+	En als het geluk hem gunstig gezind is,
+	moge zijn ziel gezalfd worden.<SEPARATORB>
 ---------------
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE> Rechts staat de dame.
 	Links is de oude.

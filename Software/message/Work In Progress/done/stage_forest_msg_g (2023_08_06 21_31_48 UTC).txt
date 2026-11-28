@@ -1,114 +1,109 @@
 ﻿--------------- strings=43 language=german
 ---------------
-Da ist etwas im Brunnen.
+Er zit iets in de put.
 
-Was ist das...?
+Wat is dat?
 
-Wenn ich mir das ansehe, ist es als
-	würde jemand in meinem Schädel
-	herumtasten....
+Als ik er naar kijk, heb ik het gevoel dat
+	iemand mijn schedel rondtast.
 
-Das gibt mir ein sonderbares Gefühl.<SEPARATORB>
+Het geeft me een raar gevoel...<SEPARATORB>
 ---------------
-Ein ganz normaler Grabstein.
-	Er hat nichts mit mir zu tun.<SEPARATORB>
+Een normale grafsteen.
+	Het heeft niets met mij te maken.<SEPARATORB>
 ---------------
-Das muss der Friedhof von
-	Silent Hill sein.<SEPARATORB>
+Dit moet de begraafplaats van Silent Hill zijn.<SEPARATORB>
 ---------------
-Es ist still. Kein Hinweis darauf,
-	dass jemand außer uns hier ist.<SEPARATORB>
+Het is stil. Er is geen teken van
+	iemand anders dan wij.<SEPARATORB>
 ---------------
-Ich habe eine <COLOR-GREEN>Kettensäge<COLOR-WHITE>.<SEPARATORB>
+Ik heb een <COLOR-GREEN>kettingzaag<COLOR-WHITE> gevonden.<SEPARATORB>
 ---------------
-Entschuldigung, ich...
+Sorry, ik...
 ---------------
-Ich, tut mir leid... ich, ich....
-	Ich war nur....
+Ik, Het spijt me... ik, ik...
+	ik was gewoon...
 ---------------
-Nein, ist schon in Ordnung.
-	Ich wollte dich nicht erschrecken.
+Nee, het is goed.
+	Ik wilde je niet laten schrikken.
 ---------------
-Ich hab' mich wohl verlaufen.
+Ik ben een beetje verdwaald.
 ---------------
-Verlaufen?
+Verdwaald?
 ---------------
-Ja, ich möchte nach Silent Hill. 
-	Ist das der richtige Weg?
+Ja, ik ben op zoek naar Silent Hill.
+	Is dit de juiste weg?
 ---------------
-Äh, ja....
+Euh, ja...
 ---------------
-Dieser Nebel erschwert die Sicht,
-	aber es gibt nur diese eine Straße.
+Het is moeilijk te zien met deze mist,
+	maar er is maar één weg.
 ---------------
-Du kannst sie nicht verpassen.
+Je kunt het niet missen.
 ---------------
-Danke.
+Bedankt.
 ---------------
-Aber...
+Maar...
 ---------------
-Ja...?
+Ja?
 ---------------
-Du solltest nicht dort hingehen.
+Ik denk dat je beter weg kunt blijven.
 ---------------
-Diese, äh ..., diese Stadt...
-	Etwas ... stimmt damit nicht.
+Deze, uh... deze stad... er is
+	iets "mis" mee.
 ---------------
-Es ist schwer zu erklären, aber...
+Het is moeilijk uit te leggen, maar...
 ---------------
-Ist es gefährlich?
+Is het gevaarlijk?
 ---------------
-Vielleicht... Und es liegt nicht
-	nur am Nebel... Es ist....
+Misschien... En het is niet alleen de
+	mist... Het is...
 ---------------
-Alles klar, versteh' schon. Ich
-	werd' vorsichtig sein.
+Oké, ik begrijp het. Ik zal voorzichtig zijn.
 ---------------
-Ich lüge nicht.
+Ik lieg niet!
 ---------------
-Nein, ich glaube dir.
+Nee, ik geloof je.
 ---------------
-Nur ... Ich glaube, es ist mir ziemlich
-	egal, ob es gefährlich ist oder nicht.
+Het is alleen... Het maakt mij niet uit
+	of het gevaarlijk is of niet.
 ---------------
-Ich werd' trotzdem in die Stadt
-	gehen.
+Ik ga hoe dan ook naar die stad.
 ---------------
-Aber warum?
+Maar waarom?
 ---------------
-Ich suche jemanden.
+Ik ben op zoek naar... iemand.
 ---------------
-Wen?
+Wie, wie, wie is het?
 ---------------
-Jemand... der mir sehr wichtig ist.
+Iemand... heel belangrijk voor mij.
 ---------------
-Ich würde alles tun, um wieder mit
-	ihr zusammen sein zu können.
+Ik doe er alles om weer bij
+	haar te zijn.
 ---------------
-Ich auch. Ich suche meine Mama...
-	Ich meine, meine Mutter.
+Ik ook. Ik ben op zoek naar mijn mama...
+	Ik bedoel: mijn moeder.
 ---------------
-Es ist lange her, seit ich sie zuletzt
-	gesehen habe.
+Het is zo lang geleden dat ik 
+	haar heb gezien.
 ---------------
-Ich dachte, mein Vater und mein
-	Bruder wären hier, aber die kann
-	ich auch nicht finden...
+Ik dacht dat mijn vader en broer
+	hier waren, maar... Ik kan ze
+	ook niet vinden...
 ---------------
-Tut mir leid ..., das ist nicht dein
-	Problem.
+Het spijt me... Het is niet jouw probleem.
 ---------------
-Nein, ich ... ich hoffe, du findest sie.
+Nee, ik... ik hoop dat je ze vindt.
 ---------------
-Ja, du auch.
+Ja, jij ook.
 ---------------
-Was ist?
+Wat is er?
 ---------------
-Oh, nichts...
-	Es ist wirklich sehr still hier.
+Oh, niets...
+	Het is hier stil, hè?
 ---------------
-Ja...
+Dat denk ik...
 ---------------
-Suchst du nicht nach jemandem?
+Ben je niet op zoek naar iemand?
 ---------------
-Stimmt...
+Dat klopt...

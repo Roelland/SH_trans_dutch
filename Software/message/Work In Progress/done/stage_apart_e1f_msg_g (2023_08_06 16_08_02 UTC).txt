@@ -1,129 +1,119 @@
 ﻿--------------- strings=38 language=german
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Willkommen in Silent Hill!
+<CENTER-PARAGRAPH><COLOR-BLUE>Welkom in Silent Hill!
 
-<CENTER-PARAGRAPH><COLOR-BLUE> Silent Hill, ein an einem See
-	gelegener ruhiger kleiner
-	Erholungsort. Wir freuen uns
-	auf Ihren Besuch. Machen Sie
-	mal Pause von Ihrem hektischen
-	Alltag und genießen Sie einen
-	entspannenden Urlaub bei uns.
+<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill, een rustig klein stadje aan het meer.
+	resortstadje. We zijn blij dat je er bent.
+	Neem wat tijd uit je drukke schema en geniet van een fijne,
+	rustige vakantie hier.
 
-<CENTER-PARAGRAPH><COLOR-BLUE> Straße an Straße mit malerischen
-	alten Häusern, eingebettet in eine
-	großartige Gebirgslandschaft.
-	 Und ein See, der im Verlauf des
-	Tages verschiedene Seiten seiner
-	Schönheit offenbart, vom
-	Sonnenaufgang über den Nachmittag
-	bis zum Sonnenuntergang.
+<CENTER-PARAGRAPH><COLOR-BLUE>Rij na rij van schilderachtige oude huizen,
+	een prachtig berglandschap,
+	en een meer dat verschillende kanten van zijn schoonheid laat zien met de
+	verloop van de dag van zonsopgang,
+	tot de late middag, tot zonsondergang.
 
-<CENTER-PARAGRAPH><COLOR-BLUE> Silent Hill wird Sie berühren und
-	mit einem Gefühl tiefen Friedens
-	erfüllen. Ich hoffe, Sie haben einen
-	angenehmen Aufenthalt, der für
-	immer in Ihren Erinnerungen
-	bleiben wird.
+<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill zal je raken en vullen
+	met een gevoel van diepe vrede.
+	Ik hoop dat je tijd hier aangenaam zal zijn en je herinneringen zullen
+	voor altijd blijven.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Redakteur: Roger Widmark<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Redacteur: Roger Widmark<SEPARATORB>
 ---------------
-Hier liegt eine Touristenbroschüre
-	über die Stadt.<SEPARATORB>
+Een toeristische brochure voor de
+	stad ligt hier.<SEPARATORB>
 ---------------
-Ich war's nicht! 
-	Ich hab' das nicht getan!
+Ik was het niet! 
+	Ik heb het niet gedaan!
 ---------------
-Hast was nicht getan?
+Wat gedaan?
 ---------------
-Ich hab' gar nichts getan. 
-	Ich, ich schwör's!
+Ik heb niets gedaan. 
+	Ik, ik zweer het!
 ---------------
-E-er war so, als ich hierher 
-	gekommen bin...
+Zo was hij al  
+	toen ik hier kwam...
 ---------------
-Ich, äh, ich heiße James.
+Mijn, uh, mijn naam is James.
 	James Sunderland.
 ---------------
-Ähmmm ... Eddie.
+Umm... Eddie.
 ---------------
-Eddie, wer ist der Tote in der
-	Küche?
+Eddie, wie is die dode vent
+	in de keuken?
 ---------------
-Ich hab's nicht getan. Ich schwör's,
-	ich hab' niemanden umgebracht.
+Ik heb het niet gedaan.
+	Ik zweer dat ik niemand heb vermoord.
 ---------------
-Du bist nicht mit diesem roten
-	Pyramidending befreundet, oder?
+Je bent toch niet bevriend met dat rode,
+	piramide-ding, of wel?
 ---------------
-Rotes Pyramidending? Ich hab'
-	keine Ahnung von was du redest.
+Rood piramideding? Ik weet niet
+	waar je het over hebt.
 ---------------
-Ehrlich.
+Echt waar.
 ---------------
-Aber ich hab' ein paar furchtbare
-	Monster gesehen.
+Ik zag wel wat vreemd uitziende
+	monsters.
 ---------------
-Die haben mir einen höllischen
-	Schreck eingejagt, also bin ich
-	hier rein gerannt...
+Ze joegen me de stuipen op het lijf,
+	dus rende ik hierheen...
 ---------------
-Nun, ich schätze hier ist es auch
-	nicht besonders sicher.
+Nou, ik denk dat deze plek 
+	ook niet veilig is.
 ---------------
-Was ist hier überhaupt passiert?
+Wat is hier in vredesnaam gebeurd?
 ---------------
-Hm? Ich, ich sag' doch:
-	keine Ahnung.
+Uh... Ik, ik zei toch dat ik het niet weet.
 ---------------
-Ich leb' ja nicht mal in dieser Stadt. 
-	Ich bin einfach ... einfach
+Ik kom niet eens uit deze stad.
+	Ik, ik ben...
 ---------------
-Ah, du auch. Irgendwas hat dich
-	einfach hierher gebracht, stimmt's?
+Jij ook, hè? Iets heeft je gewoon...
+	hierheen gebracht, toch?
 ---------------
-Ähmm... ja. So könnte man sagen...
+Umm... ja. Dat kun je wel zeggen.
 ---------------
-Na ja, was es auch immer ist...
+Wat het ook is,
 ---------------
-Ich glaube, du verschwindest hier
-	besser bald.
+Ik denk dat beter
+	weg kunt gaan.
 ---------------
-Ja, hast recht. Was ist mit dir?
+Ja, je hebt gelijk. En jij dan?
 ---------------
-Ich gehe, sobald ich hier alles
-	erledigt hab'.
+Ik vertrek zodra ik hier klaar ben.
 ---------------
-Eddie .... sei vorsichtig.
+Eddie... wees voorzichtig.
 ---------------
-James, ich...
+James, ik...
 ---------------
-Ich... äh... sei du auch vorsichtig.
+Ik, uh... Wees ook voorzichtig.
 ---------------
-Eddie, bist du okay?
+Eddie, gaat het goed met je?
 ---------------
-Ja, ich glaub' schon...
+Ja, ik denk het...
 ---------------
-Bist du noch hier?
+Ben je hier nog steeds?
 ---------------
-Ja, mir is' irgendwie schlecht...
-	Ich bin gleich wieder in Ordnung.
+Ja, ik voel me een beetje ziek...
+	Ik ben zo wel in orde.
 ---------------
-Du solltest aus dieser Stadt
-	verschwinden, wenn du kannst...
+Je zou deze stad moeten verlaten
+	als je kunt...
 ---------------
-Ja, ich weiß, aber...
+Ja, ik weet het, maar...
 ---------------
-Was zum...?
-	Wer hätte so was tun können...<SEPARATORB>
+Wat is dat...
+	Wie heeft dit gedaan?<SEPARATORB>
 ---------------
-Die Wand ist bedeckt mit
-	Fußballpostern und sinnlosen
-	Graffiti.
+De muur is bedekt met voetbalposters
+	en betekenisloze graffiti.
 
-Die sind mir beide völlig egal.<SEPARATORB>
+Het kan me niets schelen
+	voor geen van beiden.<SEPARATORB>
 ---------------
-Er ist leer.<SEPARATORB>
+Er zit niets in.<SEPARATORB>
 ---------------
-Hier ist ein Gemälde zu sehen.
-	Es gibt nichts wirklich Interessantes.<SEPARATORB>
+Er hangt hier een schilderij.
+	Er is niets van bijzonder
+	interest.<SEPARATORB>

@@ -1,33 +1,31 @@
 ﻿--------------- strings=10 language=german
 ---------------
-Ich habe eine <COLOR-GREEN>Pistole<COLOR-WHITE>.<SEPARATORB>
+Ik heb een <COLOR-GREEN>handpistool<COLOR-WHITE> gekregen.<SEPARATORB>
 ---------------
-Die Mauer ist pockenartig
-	überzogen mit Einschusslöchern.<SEPARATORB>
+De muur is bezaaid met kogelgaten.<SEPARATORB>
 ---------------
-Auf dem Boden liegen leere
-	Patronen.<SEPARATORB>
+Er liggen lege hulzen op de grond.<SEPARATORB>
 ---------------
-Jenseits der Stangen liegt ein
-	Schlüssel auf dem Boden.
+Er ligt een sleutel op de grond aan
+	de andere kant van de tralies.
 
-Wenn ich meinen Arm ausstrecke,
-	könnte ich ihn vielleicht erreichen.
+Als ik mijn arm uitstrek, kan ik
+	hem misschien net bereiken.
 
-Wirst du ihn aufheben?<SELECT-YES-OR-NO>
+Zal je het oppakken?<SELECT-YES-OR-NO>
 ---------------
-Ich kann ihn nicht erreichen, egal
-	wie sehr ich mich strecke.
+Ik kan het niet bereiken, hoe ver ik
+	ook reik.
 
-...Aber wer ist das Kind.....?<SEPARATORB>
+Maar wie is dat kind?<SEPARATORB>
 ---------------
 Au!!
 ---------------
-Ha-ha!!
+Ha-ha!
 ---------------
-He, warte!
+Hé, wacht!
 ---------------
-Verdammt!
+Verdomme!
 ---------------
-Es ist ein Einkaufswagen.
-	Wie kommt der hierher?<SEPARATORB>
+Het is een winkelwagen.
+	Wat doet dat hier?<SEPARATORB>

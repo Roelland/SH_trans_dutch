@@ -1,119 +1,122 @@
 ﻿--------------- strings=38 language=english
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Welkom in Silent Hill!
+<CENTER-PARAGRAPH><COLOR-BLUE>Welcome to Silent Hill!
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill, een rustig klein stadje aan het meer.
-	resortstadje. We zijn blij dat je er bent.
-	Neem wat tijd uit je drukke schema en geniet van een fijne,
-	rustige vakantie hier.
+<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill, a quiet little lakeside
+	resort town. We're happy to have
+	you. Take some time out of your
+	busy schedules and enjoy a nice,
+	restful vacation here.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Rij na rij van schilderachtige oude huizen,
-	een prachtig berglandschap,
-	en een meer dat verschillende kanten van zijn schoonheid laat zien met de
-	verloop van de dag van zonsopgang,
-	tot de late middag, tot zonsondergang.
+<CENTER-PARAGRAPH><COLOR-BLUE>Row after row of quaint old houses,
+	a gorgeous mountain landscape,
+	and a lake which shows different
+	sides of its beauty with the
+	passing of the day from sunrise,
+	to late afternoons, to sunset.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill zal je raken en vullen
-	met een gevoel van diepe vrede.
-	Ik hoop dat je tijd hier aangenaam zal zijn en je herinneringen zullen
-	voor altijd blijven.
+<CENTER-PARAGRAPH><COLOR-BLUE>Silent Hill will move you and fill
+	you with a feeling of deep peace.
+	I hope your time here will be
+	pleasant and your memories will
+	last forever.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Redacteur: Roger Widmark<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Editor: Roger Widmark<SEPARATORB>
 ---------------
-Een toeristische brochure voor de
-	stad ligt hier.<SEPARATORB>
+A sightseeing brochure for the
+	town is lying here.<SEPARATORB>
 ---------------
-Ik was het niet! 
-	Ik heb het niet gedaan!
+It wasn't me! 
+	I didn't do it!
 ---------------
-Wat gedaan?
+Do what?
 ---------------
-Ik heb niets gedaan. 
-	Ik, ik zweer het!
+I didn't do anything. 
+	I, I swear!
 ---------------
-Zo was hij al  
-	toen ik hier kwam...
+He was like this when 
+	I got here...
 ---------------
-Mijn, uh, mijn naam is James.
+My, uh, my name's James.
 	James Sunderland.
 ---------------
 Umm... Eddie.
 ---------------
-Eddie, wie is die dode vent
-	in de keuken?
+Eddie, who's that dead guy
+	in the kitchen?
 ---------------
-Ik heb het niet gedaan.
-	Ik zweer dat ik niemand heb vermoord.
+I didn't do it.
+	I swear I didn't kill anybody.
 ---------------
-Je bent toch niet bevriend met dat rode,
-	piramide-ding, of wel?
+You're not friends with that red, 
+	pyramid thing, are you?
 ---------------
-Rood piramideding? Ik weet niet
-	waar je het over hebt.
+Red pyramid thing? I don't know
+	what yer talkin' about.
 ---------------
-Echt waar.
+Honest.
 ---------------
-Ik zag wel wat vreemd uitziende
+But I did see some weird-lookin'
 	monsters.
 ---------------
-Ze joegen me de stuipen op het lijf,
-	dus rende ik hierheen...
+They scared the hell outta me, 
+	so I ran in here...
 ---------------
-Nou, ik denk dat deze plek 
-	ook niet veilig is.
+Well, I guess this place isn't 
+	too safe either.
 ---------------
-Wat is hier in vredesnaam gebeurd?
+What happened here, anyway?
 ---------------
-Uh... Ik, ik zei toch dat ik het niet weet.
+Uh... I, I told ya I don't know.
 ---------------
-Ik kom niet eens uit deze stad.
-	Ik, ik ben...
+I'm not even from this town. 
+	I just, I just...
 ---------------
-Jij ook, hè? Iets heeft je gewoon...
-	hierheen gebracht, toch?
+You too, huh? Something just...
+	brought you here, right?
 ---------------
-Umm... ja. Dat kun je wel zeggen.
+Umm... yeah. You could say that.
 ---------------
-Wat het ook is,
+Well, whatever it is,
 ---------------
-Ik denk dat beter
-	weg kunt gaan.
+I think you better get out of
+	here soon.
 ---------------
-Ja, je hebt gelijk. En jij dan?
+Yeah, yer right. What about you?
 ---------------
-Ik vertrek zodra ik hier klaar ben.
+I'll leave as soon as I'm done here.
 ---------------
-Eddie... wees voorzichtig.
+Eddie... be careful.
 ---------------
-James, ik...
+James, I...
 ---------------
-Ik, uh... Wees ook voorzichtig.
+I, um... You be careful, too.
 ---------------
-Eddie, gaat het goed met je?
+Eddie, are you okay?
 ---------------
-Ja, ik denk het...
+Yeah, I guess...
 ---------------
-Ben je hier nog steeds?
+Are you still here?
 ---------------
-Ja, ik voel me een beetje ziek...
-	Ik ben zo wel in orde.
+Yeah, I feel kinda sick...
+	I'll be okay soon.
 ---------------
-Je zou deze stad moeten verlaten
-	als je kunt...
+You should get out of this town
+	when you can...
 ---------------
-Ja, ik weet het, maar...
+Yeah, I know, but...
 ---------------
-Wat is dat...
-	Wie heeft dit gedaan?<SEPARATORB>
+What the...
+	Who could have done this?<SEPARATORB>
 ---------------
-De muur is bedekt met voetbalposters
-	en betekenisloze graffiti.
+The wall is covered with football
+	posters and meaningless graffiti.
 
-Het kan me niets schelen
-	voor geen van beiden.<SEPARATORB>
+I couldn't care less about
+	either of them.<SEPARATORB>
 ---------------
-Er zit niets in.<SEPARATORB>
+There's nothing inside.<SEPARATORB>
 ---------------
-Er hangt hier een schilderij.
-	Er is niets van bijzonder
+A painting is displayed here.
+	There's nothing of particular
 	interest.<SEPARATORB>

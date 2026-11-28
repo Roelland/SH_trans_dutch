@@ -1,0 +1,114 @@
+﻿--------------- strings=43 language=german
+---------------
+Da ist etwas im Brunnen.
+
+Was ist das...?
+
+Wenn ich mir das ansehe, ist es als
+	würde jemand in meinem Schädel
+	herumtasten....
+
+Das gibt mir ein sonderbares Gefühl.<SEPARATORB>
+---------------
+Ein ganz normaler Grabstein.
+	Er hat nichts mit mir zu tun.<SEPARATORB>
+---------------
+Das muss der Friedhof von
+	Silent Hill sein.<SEPARATORB>
+---------------
+Es ist still. Kein Hinweis darauf,
+	dass jemand außer uns hier ist.<SEPARATORB>
+---------------
+Ich habe eine <COLOR-GREEN>Kettensäge<COLOR-WHITE>.<SEPARATORB>
+---------------
+Entschuldigung, ich...
+---------------
+Ich, tut mir leid... ich, ich....
+	Ich war nur....
+---------------
+Nein, ist schon in Ordnung.
+	Ich wollte dich nicht erschrecken.
+---------------
+Ich hab' mich wohl verlaufen.
+---------------
+Verlaufen?
+---------------
+Ja, ich möchte nach Silent Hill. 
+	Ist das der richtige Weg?
+---------------
+Äh, ja....
+---------------
+Dieser Nebel erschwert die Sicht,
+	aber es gibt nur diese eine Straße.
+---------------
+Du kannst sie nicht verpassen.
+---------------
+Danke.
+---------------
+Aber...
+---------------
+Ja...?
+---------------
+Du solltest nicht dort hingehen.
+---------------
+Diese, äh ..., diese Stadt...
+	Etwas ... stimmt damit nicht.
+---------------
+Es ist schwer zu erklären, aber...
+---------------
+Ist es gefährlich?
+---------------
+Vielleicht... Und es liegt nicht
+	nur am Nebel... Es ist....
+---------------
+Alles klar, versteh' schon. Ich
+	werd' vorsichtig sein.
+---------------
+Ich lüge nicht.
+---------------
+Nein, ich glaube dir.
+---------------
+Nur ... Ich glaube, es ist mir ziemlich
+	egal, ob es gefährlich ist oder nicht.
+---------------
+Ich werd' trotzdem in die Stadt
+	gehen.
+---------------
+Aber warum?
+---------------
+Ich suche jemanden.
+---------------
+Wen?
+---------------
+Jemand... der mir sehr wichtig ist.
+---------------
+Ich würde alles tun, um wieder mit
+	ihr zusammen sein zu können.
+---------------
+Ich auch. Ich suche meine Mama...
+	Ich meine, meine Mutter.
+---------------
+Es ist lange her, seit ich sie zuletzt
+	gesehen habe.
+---------------
+Ich dachte, mein Vater und mein
+	Bruder wären hier, aber die kann
+	ich auch nicht finden...
+---------------
+Tut mir leid ..., das ist nicht dein
+	Problem.
+---------------
+Nein, ich ... ich hoffe, du findest sie.
+---------------
+Ja, du auch.
+---------------
+Was ist?
+---------------
+Oh, nichts...
+	Es ist wirklich sehr still hier.
+---------------
+Ja...
+---------------
+Suchst du nicht nach jemandem?
+---------------
+Stimmt...

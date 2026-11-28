@@ -1,83 +1,76 @@
 ﻿--------------- strings=31 language=german
 ---------------
-Mary...?
+Mary?
 ---------------
-Wieder daneben.
+Opnieuw fout.
 ---------------
-Mary ist tot.
-	Du hast sie umgebracht.
+Mary is dood.
+	Jij hebt haar gedood.
 ---------------
-Maria.
+Maria?
 ---------------
-Maria... ich bin fertig mit dir.
+Maria... Ik ben klaar met jou.
 ---------------
-Wie meinst du das?
+Wat bedoel je?
 ---------------
-Ich kann dir gehören...
-	Ich werde immer für dich da sein.
+Maar ik kan van jou zijn...
+	Ik zal er voor altijd voor je zijn.
 ---------------
-Und ich werde dich nie anschreien
-	oder dich verletzen.
+En ik zal nooit tegen je schreeuwen 
+	of je slecht laten voelen.
 ---------------
-Das wolltest du doch.
+Dat is wat je wilde!
 ---------------
-Jetzt verstehe ich.
+Nu begrijp ik het.
 ---------------
-Das Problem ist... du bist nicht
-	Mary.
+Het probleem is... je bent niet Mary.
 ---------------
-Nein, James, das lass ich nicht zu!
+Nee James... Ik laat het je niet toe.
 ---------------
-Ich werde nie zulassen, dass du
-	deine Mary zurückbekommst!
+Ik zult nooit je Mary 
+	terug krijgen!
 ---------------
 Mary...
 ---------------
 James...
 ---------------
-Vergib mir....
+Vergeef me...
 ---------------
-Ich sagte doch, dass ich sterben will,
+Ik vertelde je dat ik wilde sterven,
 	James.
 ---------------
-Ich wollte, dass der Schmerz
-	aufhört.
+Ik wilde dat de pijn ophield.
 ---------------
-Deshalb habe ich es getan, Liebling. 
-	Ich konnte dich nicht mehr leiden
-	sehen.
+Daarom deed ik het, lieverd.
+	Ik kon niet aanzien hoe je leed.
 ---------------
-Nein, das ist nicht die ganze
-	Wahrheit.
+Nee, dat is niet de hele waarheid.
 ---------------
-Du hast auch gesagt, dass du nicht
-	sterben wolltest.
+Je zei ook dat je niet
+	wilde sterven.
 ---------------
-Die Wahrheit ist.... ein Teil von mir
-	hat dich gehasst. Weil du mir mein
-	Leben weggenommen hast...
+De waarheid is... een deel van mij haatte
+	jou. Voor het wegnemen van mijn leven...
 ---------------
-Du hast mich umgebracht und
-	leidest jetzt darunter.
+Je hebt me gedood en je
+	lijdt eronder.
 ---------------
-Es ist genug, James.
+Het is genoeg zo, James.
 ---------------
 Mary...
 ---------------
 James...
 ---------------
-Jetzt begreife ich.
-	Der wahre Grund, warum ich
-	in diese Stadt gekommen bin.
+Nu begrijp ik het. De echte reden
+	dat ik naar deze stad kwam.
 ---------------
-Ich frage mich, wovor ich
-	Angst hatte?
+Ik vraag me af, 
+	waar was ik bang voor?
 ---------------
-Ohne dich, Mary, bleibt mir
-	nichts....
+Zonder jou, Mary, 
+	heb ik niets...
 ---------------
-Jetzt können wir zusammen sein....
+Nu kunnen we samen zijn.
 ---------------
-Ich kann jetzt nicht umkehren.
-	Das ist der falsche Zeitpunkt,
-	um wegzurennen.<SEPARATORB>
+Ik kan nu niet meer terug.
+	Dit is niet het moment om weg te lopen.<SEPARATORB>

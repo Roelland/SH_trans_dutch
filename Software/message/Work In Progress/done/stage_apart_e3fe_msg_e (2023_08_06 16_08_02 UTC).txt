@@ -1,23 +1,23 @@
 ﻿--------------- strings=8 language=english
 ---------------
-Verdomme!
+Shit!
 ---------------
-Ik heb een <COLOR-GREEN>sleutel van de binnenplaats<COLOR-WHITE>.<SEPARATORB>
+I got a <COLOR-GREEN>courtyard key<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>vluchtroute sleutel<COLOR-WHITE>.<SEPARATORB>
+I got the <COLOR-GREEN>fire escape key<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Gewoon een normale wasmachine.
-	Er is niets interessants aan.<SEPARATORB>
+Just a normal washing machine.
+	There's nothing of interest.<SEPARATORB>
 ---------------
-De telefoon lijkt niet te werken.<SEPARATORB>
+The phone doesn't seem to work.<SEPARATORB>
 ---------------
-Er is niets interessants in
-	de krant of het tijdschrift.<SEPARATORB>
+There's nothing interesting in
+	the newspaper or magazine.<SEPARATORB>
 ---------------
-Er hangt een schilderij
-	aan de muur. Het lijkt op een
-	landschap van dit gebied.<SEPARATORB>
+There's a painting hanging
+	on the wall. It looks like a
+	landscape of this area.<SEPARATORB>
 ---------------
-Er hangt een schilderij
-	aan de muur. Het is een soort
-	vreemd landschap.<SEPARATORB>
+There's a painting hanging
+	on the wall. It's some kind
+	of strange landscape.<SEPARATORB>
