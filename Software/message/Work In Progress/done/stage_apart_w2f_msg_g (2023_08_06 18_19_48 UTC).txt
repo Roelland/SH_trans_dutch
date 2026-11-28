@@ -25,7 +25,7 @@ Het lijkt op een portemonnee.
 
 <CENTER-PARAGRAPH><COLOR-BLUE><VARIABLE-01> >> <VARIABLE-02> << <VARIABLE-03> >> <VARIABLE-04><SEPARATORB>
 ---------------
-Er zit een soort memo in de portemonnee.
+Er zit een soort briefje in de portemonnee.
 
 <CENTER-PARAGRAPH><COLOR-BLUE><VARIABLE-01> >> <VARIABLE-02> << <VARIABLE-03> >> <VARIABLE-04><SEPARATORB>
 ---------------
@@ -36,7 +36,7 @@ Er is geen reden om verder te zoeken.<SEPARATORB>
 Het is een kleine kluis.
 	Het zit goed dicht.<SEPARATORB>
 ---------------
-Er ziet niets in de kluis.<SEPARATORB>
+Er zit niets in de kluis.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>sleutel van het trappenhuis<COLOR-WHITE> gekregen.<SEPARATORB>
 ---------------
@@ -46,7 +46,7 @@ Ik heb de <COLOR-GREEN>sleutel van het trappenhuis<COLOR-WHITE> gebruikt.<SEPARA
 ---------------
 Er ligt een krantenpagina
 	op de grond.
-	Het lijkt van een tijd geleden te zijn.
+	Hij lijkt heel oud te zijn.
 
 Er staat niets bijzonders
 	in geschreven.<SEPARATORB>

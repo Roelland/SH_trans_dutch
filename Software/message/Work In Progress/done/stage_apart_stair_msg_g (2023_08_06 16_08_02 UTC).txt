@@ -3,7 +3,7 @@
 De trap is kapot.
 	Ik kan niet verder omhoog.<SEPARATORB>
 ---------------
-Ik heb <COLOR-GREEN>sixpack frisdrank<COLOR-WHITE>.<SEPARATORB>
+Ik heb een <COLOR-GREEN>sixpack frisdrank<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Ik heb een <COLOR-GREEN>plattegrond van het
 	appartementencomplex<COLOR-WHITE>.<SEPARATORB>

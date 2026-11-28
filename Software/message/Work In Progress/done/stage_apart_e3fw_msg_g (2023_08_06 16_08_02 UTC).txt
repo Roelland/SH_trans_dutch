@@ -12,9 +12,9 @@ Er ligt een sleutel op de grond aan
 Als ik mijn arm uitstrek, kan ik
 	hem misschien net bereiken.
 
-Zal je het oppakken?<SELECT-YES-OR-NO>
+Raap je hem op?<SELECT-YES-OR-NO>
 ---------------
-Ik kan het niet bereiken, hoe ver ik
+Ik kan hem niet bereiken, hoe ver ik
 	ook reik.
 
 Maar wie is dat kind?<SEPARATORB>
@@ -28,4 +28,4 @@ Hé, wacht!
 Verdomme!
 ---------------
 Het is een winkelwagen.
-	Wat doet dat hier?<SEPARATORB>
+	Wat doet die hier?<SEPARATORB>

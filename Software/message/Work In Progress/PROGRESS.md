@@ -18,12 +18,12 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 | 10 | common_msg | 180 |  | - | ok | - | - |  |
 | 11 | config_pc_msg | 118 |  | - | ok | - | - |  |
 | 12 | result_msg | 85 |  | - | ok | - | - |  |
-| 13 | stage_apart_e1f_msg | 422 |  | - | ok | - | - | Dutch was saved as _e; moved to _g in step 0 |
-| 14 | stage_apart_e3fe_msg | 77 |  | - | ok | - | - | Dutch was saved as _e; moved to _g in step 0 |
-| 15 | stage_apart_e3fw_msg | 88 |  | - | ok | - | - | Dutch was saved in e3fe_g; moved + header fixed in step 0 |
+| 13 | stage_apart_e1f_msg | 422 |  | - | ok | ok | - | Dutch was saved as _e; moved to _g in step 0 |
+| 14 | stage_apart_e3fe_msg | 77 |  | - | ok | ok | - | Dutch was saved as _e; moved to _g in step 0 |
+| 15 | stage_apart_e3fw_msg | 88 |  | - | ok | ok | - | Dutch was saved in e3fe_g; moved + header fixed in step 0 |
 | 16 | stage_apart_out_msg | 427 |  | - | ok | - | - |  |
-| 17 | stage_apart_stair_msg | 44 |  | - | ok | - | - |  |
-| 18 | stage_apart_w2f_msg | 222 |  | - | ok | - | - |  |
+| 17 | stage_apart_stair_msg | 44 |  | - | ok | ok | - |  |
+| 18 | stage_apart_w2f_msg | 222 |  | - | ok | ok | - |  |
 | 19 | stage_bowling_msg | 254 |  | - | ok | - | - |  |
 | 20 | stage_delusion_2_msg | 96 |  | - | ok | - | - |  |
 | 21 | stage_delusion_3_msg | 109 |  | - | ok | - | - |  |
@@ -85,3 +85,5 @@ Status: `-` not started · `ok` passed / done · `fix` needs fixes · `n/a` not 
 **2026-11-28 — step 3, m_card_x done:** missing COLOR-RED (#55) restored, 7 English strings translated, typos (Appartment, Ziekenuis, Woonmaker, Labyrinth…), save names in one fixed form, tab string "Bestanden" (≤11), ending names choice B (Dutch) applied to m_card_x + option_msg movie menu. Also: `<COLOR-GROEN>` → `<COLOR-GREEN>` in stage_apart_out #6, missing COLOR-BLUE in stage_apart_w2f #4. Checker now also compares COLOR codes.
 
 **2026-11-28 — step 3, option_msg done:** "Strage" = uitwijken (was "opslaan"), language entry German → "Nederlands", full-width headers translated (OPTIES, SPELOPTIES, EXTRA OPTIES, FILMMENU — check width in game), 3D/2D control names made equal, Cycle Target shortened, scenario names Dutch everywhere, descriptions in one form. All high-risk files are now reviewed.
+
+**2026-11-28 — step 3, apartments group 1 (e1f, e3fe, e3fw, stair, w2f) done:** grammar/wording fixes (EN shown next to each fix in review).
