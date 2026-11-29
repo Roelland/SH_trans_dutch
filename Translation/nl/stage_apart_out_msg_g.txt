@@ -13,7 +13,7 @@ Wat is dit...?
 
 <CENTER-PARAGRAPH><COLOR-BLUE>  Volgens de politieverklaring
 	stak Sullivan zichzelf met een
-	soeplepel in de hals, waarbij hij
+	lepel in de hals, waarbij hij
 	zijn halsslagader doorsneed.
 	  Toen de bewaker hem vond, was
 	Sullivan al overleden door
@@ -48,7 +48,7 @@ Wat is dit...?
 
 <CENTER-PARAGRAPH><COLOR-BLUE>  Volgens de politieverklaring
 	stak Sullivan zichzelf met een
-	soeplepel in de hals, waarbij hij
+	lepel in de hals, waarbij hij
 	zijn halsslagader doorsneed.
 	  Toen de bewaker hem vond, was
 	Sullivan al overleden door
@@ -91,12 +91,12 @@ Ik denk dat ik het gebouw hiernaast in
 	kan als ik door het
 	raam voor me ga.<SEPARATORB>
 ---------------
-Ik heb een <COLOR-GREEN>munt [Slang]<COLOR-WHITE>.<SEPARATORB>
+Ik heb de <COLOR-GREEN>Slangenmunt<COLOR-WHITE>.<SEPARATORB>
 ---------------
 De vuilniszak is gescheurd en de
 	inhoud ligt overal verspreid.<SEPARATORB>
 ---------------
-Ik heb een <COLOR-GREEN>munt [Oude Man]<COLOR-WHITE>.<SEPARATORB>
+Ik heb de <COLOR-GREEN>Oudemannenmunt<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Ik denk dat ik nog even wat rondkijk.
 	Er klopt hier iets niet.<SEPARATORB>

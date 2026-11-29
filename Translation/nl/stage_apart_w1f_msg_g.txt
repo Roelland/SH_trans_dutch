@@ -103,7 +103,7 @@ In welk gat zet je de
 ---------------
 Welke munt neem je eruit?<SEPARATORB>
 ---------------
-Ik heb een <COLOR-GREEN>munt [Gevangene]<COLOR-WHITE>.<SEPARATORB>
+Ik heb de <COLOR-GREEN>Gevangenenmunt<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>sleutel van Lyne's huis<COLOR-WHITE>.<SEPARATORB>
 ---------------
@@ -140,11 +140,11 @@ Nee... ik ben niet zoals jij.
 ---------------
 Ben je bang?
 ---------------
-Ik... het spijt me.
+Het... Het spijt me.
 ---------------
-Het is al goed...
+Het is goed...
 ---------------
-Heb je je moeder gevonden?
+Heb je jouw moeder gevonden?
 ---------------
 Nog niet. Ze is nergens.
 ---------------
@@ -175,10 +175,10 @@ Ik ben zo moe...
 Waarom ben je eigenlijk naar
 	deze stad gekomen?
 ---------------
-Ik... het spijt me.
+Het... Het spijt me.
 ---------------
 Heb je... de persoon gevonden
-	die je zoekt?
+	die je zocht?
 ---------------
 Nog niet.
 ---------------
@@ -189,11 +189,11 @@ Het spijt me.
 Het is al goed.
 ---------------
 Hoe dan ook, ze is dood. Ik weet niet
-	waarom ik denk dat ze hier is.
+	waarom ze hier zou zijn.
 ---------------
 Is ze dood?
 ---------------
-Maak je geen zorgen, ik ben niet gek.
+Maak je geen zorgen, ik ben niet gestoord.
 	Denk ik tenminste...
 ---------------
 Ik moet mijn mama vinden...

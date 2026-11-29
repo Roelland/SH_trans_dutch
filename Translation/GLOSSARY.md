@@ -33,7 +33,7 @@ All decisions below were made by Roel and applied on 2026-11-28.
 
 ### Floors
 
-**Follow the game's (US) floor numbers literally**, so text matches the maps and elevator buttons: 1st floor / 1F = **1e verdieping**, 2F = 2e verdieping, 3F = 3e verdieping, basement = kelder. Never convert to "begane grond". Write **1e / 2e / 3e verdieping** (not "1ste", "derde"); save names use **1E / 2E / 3E**.
+**Roel's choice (2026-11-29, after playtesting): 1F = begane grond, higher floors keep the game's number**, so they still match the maps and elevator buttons: 1st floor / 1F = **begane grond** (save names: **BG**), 2F = **2e verdieping** (2E), 3F = **3e verdieping** (3E), basement = **kelder**. It is unusual (in Dutch 2F would normally be the 1e verdieping), but it worked well in play: the ground floor reads naturally and the numbered floors match the map. Write **2e / 3e verdieping** (not "tweede", "derde").
 
 ### Endings (Roel's choice: Dutch names everywhere)
 
@@ -67,7 +67,7 @@ Used in m_card_x (save names "Einde - …"), result_msg and option_msg (movie me
 
 ### Clock puzzle (room 208)
 
-Hand names follow the initial of the hand: **Ulysses** (uur), **Mildred** (minuut), **Scott** (seconde). English: Henry/Mildred/Scott = Hour/Minute/Second. Do not rename "Scott Fairbanks" (hospital list, unrelated). The poem rhymes (vlucht/lucht, aan/gaan).
+Hand names stay as in the original game: **Henry** (hour hand), **Mildred** (minute hand), **Scott** (second hand) — Roel's choice on 2026-11-29, to stay close to the lore (was "Ulysses" for *uur* before). Do not rename "Scott Fairbanks" (hospital list, unrelated). The poem rhymes (vlucht/lucht, aan/gaan).
 
 ## 3. Items — inventory name / in a sentence (green)
 
@@ -106,7 +106,7 @@ Hand names follow the initial of the hand: **Ulysses** (uur), **Mildred** (minuu
 | "Fish" key | "Vis"-sleutel | |
 | Hotel stairway key | Sleutel van het hoteltrappenhuis | |
 | Canned juice | Sixpack frisdrank | sixpack frisdrank |
-| Coin [Snake] / [Old Man] / [Prisoner] | Munt [Slang] / [Oude Man] / [Gevangene] | munt [Oude Man] |
+| Coin [Snake] / [Old Man] / [Prisoner] | **Slangenmunt / Oudemannenmunt / Gevangenenmunt** (compounds, no brackets — Roel's choice 2026-11-29) | de Oudemannenmunt |
 | Bent needle | Gebogen naald | |
 | Dry cell battery | Batterij | batterij |
 | Lead ring / Copper ring | Loden ring / Koperen ring | loden ring |
@@ -132,7 +132,7 @@ Hand names follow the initial of the hand: **Ulysses** (uur), **Mildred** (minuu
 | ammo | munitie |
 | Lady (riddles) | Dame |
 | Patient Wing (hospital) | patiëntenvleugel |
-| Inventory menu: Use / Equip / Unequip / Examine / Combine / Command | Gebruiken / Uitrusten / Afleggen / Onderzoeken / Combineren / Acties |
+| Inventory menu: Use / Equip / Unequip / Examine / Combine / Command | **Gebruik** / **Gebruik** / Afleggen / **Onderzoek** / Combineren / Acties (Roel's choice after playtest, 2026-11-29) |
 | Item descriptions | max **52 characters per line, 3 lines** (same as English) |
 
 ## 5. Text that appears in several files — master copy

@@ -1,7 +1,7 @@
 ﻿--------------- strings=42 language=german
 ---------------
 Wat was dat!?
-	Een of ander geluid, ten noorden van hier...<SEPARATORB>
+	Een geluid, in het noorden...<SEPARATORB>
 ---------------
 Hij is dood.
 	Wie kan dit gedaan hebben!?<SEPARATORB>
@@ -33,7 +33,7 @@ Er staat iets geschreven
 ---------------
 Wat is dit?<SEPARATORB>
 ---------------
-<CENTER-PER-LINE><COLOR-BLUE>Ulysses
+<CENTER-PER-LINE><COLOR-BLUE>Henry
 	Mildred
 	Scott<SEPARATORB>
 ---------------
@@ -41,7 +41,7 @@ Wat is dit?<SEPARATORB>
 	de tijd op de vlucht.
 	Drie jonge mannen cirkelen
 	rond de zon in de lucht.
-	Ulysses is klein
+	Henry is klein
 	en sloft maar wat aan,
 	Scott kan niet stoppen,
 	blijft altijd maar gaan. <SEPARATORB>
@@ -97,7 +97,7 @@ Ik heb de <COLOR-GREEN>sleutel van kamer 202<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>brandtrapsleutel<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
-Oh mijn God...
+Oh god...
 	Wie zou...!?
 ---------------
 Er zit een notitie vast aan een

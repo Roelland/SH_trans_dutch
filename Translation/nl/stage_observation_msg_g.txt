@@ -1,6 +1,6 @@
 ﻿--------------- strings=30 language=german
 ---------------
-Ik kwam van deze weg vandaan.
+Ik kwam van deze weg.
 	Het heeft geen zin om terug te gaan.<SEPARATORB>
 ---------------
 Met de auto kom ik niet verder.

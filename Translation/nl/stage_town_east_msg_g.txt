@@ -22,7 +22,7 @@ Wat is er aan de hand in deze stad?<SEPARATORB>
 ---------------
 Er staat iets op geschreven.
 
-Jammer dat ik het niet kan lezen,
+Jammer dat ik het niet goed kan lezen,
 	het oppervlak is weggesleten.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Overblijfsels van <HIDDEN-TEXT>XXXX<HIDDEN-TEXT> Moeras
@@ -152,7 +152,7 @@ Er ligt een notitieblok op de grond.<SEPARATORB>
 Er ligt een gescheurde notitiepagina
 	op de grond.<SEPARATORB>
 ---------------
-Zijn deze sporen... bloed!?
+Zijn dat... bloedsporen!?
 ---------------
 Die schaduw van net...
 ---------------

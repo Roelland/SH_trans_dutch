@@ -1,6 +1,6 @@
 ﻿--------------- strings=6 language=german
 ---------------
-Ze ging daar naar binnen.
+Ze ging daar doorheen.
 ---------------
 Is er een andere weg?
 ---------------

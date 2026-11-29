@@ -1,6 +1,6 @@
 ﻿--------------- strings=252 language=german
 ---------------
-Gebruiken
+Gebruik
 ---------------
 Herladen
 ---------------
@@ -12,9 +12,9 @@ Aan
 ---------------
 Uit
 ---------------
-Onderzoeken
+Onderzoek
 ---------------
-Uitrusten
+Gebruik
 ---------------
 Afleggen
 ---------------
@@ -137,8 +137,8 @@ Een foto van haar toen ze nog gezond was.
 ---------------
 Brief van Mary
 ---------------
-Dat is zonder twijfel Mary's naam, in haar eigen
-	handschrift, op de voorkant van de envelop.
+Op de voorkant staat Mary's naam,
+	met haar handschrift geschreven.
 ---------------
 Laura's brief
 ---------------
@@ -280,19 +280,19 @@ Sleutel van de deur tussen het trappenhuis
 Sixpack frisdrank
 ---------------
 Een zware sixpack frisdrank, over de datum.
-	Lag in de gang op de 1e verdieping.
+	Lag in de gang op de begane grond.
 ---------------
-Munt [Slang]
+Slangenmunt
 ---------------
 Grote munt met de afbeelding van een slang. 
 	Gevonden in het zwembad zonder water. 
 ---------------
-Munt [Oude Man]
+Oudemannenmunt
 ---------------
 Grote munt met het gezicht van een oude man.
 	Uit de uitgang van de vuilstortkoker gehaald.
 ---------------
-Munt [Gevangene]
+Gevangenenmunt
 ---------------
 Grote munt met de afbeelding van een gevangene.
 	Gevonden in het westelijke appartementengebouw.

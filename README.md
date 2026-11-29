@@ -37,6 +37,7 @@ De teksten staan in `.mes`-bestanden. Met de tool **sh2msg** worden de bewerkbar
 | `Translation/PROGRESS.md` | Logboek van het vertaal- en reviewwerk |
 | `Release/sh2e/etc/message/` | Hier komen de gebouwde `.mes`-bestanden. Bevat al de drie originele bestanden die het spel niet gebruikt (`item_msg_g`, `memo_msg_g`, `m_card_msg_g`), zodat het pakket compleet is, zoals de vertaalgids aanraadt |
 | `build.bat` | Bouwt de ondertitels in één keer (Windows) |
+| `RELEASE_NOTES.md` | Wat er per update is veranderd; reacties van testers zijn welkom |
 | `Software/sh2msg.exe` | Conversietool `.txt` ⇄ `.mes` (zie `Software/README.md` en `Software/ControlCodes.md`) |
 | `Software/exc/` | Noord-Amerikaanse en Europese exe van het spel, om te testen (de Europese toont het hoofdmenu als tekst) |
 | `Saved Files (testing)/` | Savegames met de meeste items, notities en eindes, om te testen |

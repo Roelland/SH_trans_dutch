@@ -16,7 +16,7 @@ Nog een gat... Moet ik daar echt
 
 Ga je naar beneden?<SELECT-YES-OR-NO>
 ---------------
-Het slot lijkt kapot te zijn.
+Het slot is kapot.
 	Ik krijg het niet open.
 
 Als ik bij de deur kom, ruik ik

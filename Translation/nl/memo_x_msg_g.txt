@@ -190,7 +190,7 @@
 	en het deerde me niet eens toen
 	vriendschappen verwaterden.<SEPARATORB>
 ---------------
-<CENTER-PER-LINE><COLOR-BLUE>Ulysses
+<CENTER-PER-LINE><COLOR-BLUE>Henry
 	Mildred
 	Scott<SEPARATORB>
 ---------------
@@ -206,7 +206,7 @@
 	de tijd op de vlucht.
 	Drie jonge mannen cirkelen
 	rond de zon in de lucht.
-	Ulysses is klein
+	Henry is klein
 	en sloft maar wat aan,
 	Scott kan niet stoppen,
 	blijft altijd maar gaan.<SEPARATORB>
@@ -221,7 +221,7 @@
 
 <CENTER-PARAGRAPH><COLOR-BLUE>  Volgens de politieverklaring
 	stak Sullivan zichzelf met een
-	soeplepel in de hals, waarbij hij
+	lepel in de hals, waarbij hij
 	zijn halsslagader doorsneed.
 	  Toen de bewaker hem vond, was
 	Sullivan al overleden door
@@ -275,17 +275,14 @@
 <CENTER-PARAGRAPH><COLOR-BLUE><VARIABLE-01> >> <VARIABLE-02> << <VARIABLE-03> >> <VARIABLE-04><SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Lieve Tim,
-	Ik moet een boodschap doen, dus
-	ik ga even weg.
+	Even boodschappen doen.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb de huissleutel bij oom
-	David achtergelaten. (Je weet
-	waar hij woont, toch? De sleutel
-	ligt in de kamer bij de trap op
-	de eerste verdieping.)
-	Ik ben zo snel mogelijk terug, dus
-	pas alsjeblieft op het huis
-	terwijl ik weg ben.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Sleutel ligt bij oom David.
+	(Weet je nog waar hij woont?
+	Kamer bij de trap,
+	begane grond.)
+	Ben zo terug.
+	Pas op het huis!<SEPARATORB>
 ---------------
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Drie blinkende munten in vijf gaten.
 
@@ -817,7 +814,7 @@ Er zijn veel pagina's uitgescheurd.
 <CENTER-PARAGRAPH><COLOR-BLUE>Dhr. James Sunderland,
 	De videoband die u hier vergeten bent
 	wordt bewaard op het kantoor op
-	de 1e verdieping.<SEPARATORB>
+	de begane grond.<SEPARATORB>
 ---------------
 <COLOR-BLUE>"Mistige dag,
 	 overblijfselen van het Oordeel"<SEPARATORB>

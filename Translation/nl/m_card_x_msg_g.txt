@@ -4,7 +4,7 @@ Overal opslaan
 ---------------
 Naamloos
 ---------------
-<COLOR-WHITE>Bos
+<COLOR-WHITE>Woud
 ---------------
 <COLOR-WHITE>Parkeerplaats
 ---------------
@@ -14,7 +14,7 @@ Naamloos
 ---------------
 <COLOR-WHITE>Appartementen 2E Kamer
 ---------------
-<COLOR-WHITE>Appartementen West 1E Kamer
+<COLOR-WHITE>Appartementen West BG Kamer
 ---------------
 <COLOR-WHITE>Appartementen West 2E Kamer
 ---------------
@@ -24,7 +24,7 @@ Naamloos
 ---------------
 <COLOR-WHITE>Ziekenhuis 3E Patiëntenkamer
 ---------------
-<COLOR-WHITE>Ziekenhuis Alt. 1E Gang
+<COLOR-WHITE>Ziekenhuis Alt. BG Gang
 ---------------
 <COLOR-WHITE>Ziekenhuis Alt. Trappenhuis
 ---------------
@@ -50,7 +50,7 @@ Naamloos
 ---------------
 <COLOR-WHITE>Hotel Alt. 3E Gang
 ---------------
-<COLOR-WHITE>Hotel Alt. 1E Gang
+<COLOR-WHITE>Hotel Alt. BG Gang
 ---------------
 Kies een opgeslagen spel.
 ---------------
@@ -185,9 +185,9 @@ Spelresultaat
 ---------------
 <COLOR-WHITE>Maria: Villa Woonkamer
 ---------------
-<COLOR-WHITE>Maria: Villa 1E Gang
+<COLOR-WHITE>Maria: Villa BG Gang
 ---------------
-<COLOR-WHITE>Maria: Appartementen West 1E
+<COLOR-WHITE>Maria: Appartementen West BG
 ---------------
 MU
 ---------------
@@ -373,11 +373,11 @@ Level Null
 ---------------
 <COLOR-WHITE>Uitkijkpunt
 ---------------
-<COLOR-WHITE>Bos
+<COLOR-WHITE>Woud
 ---------------
 <COLOR-WHITE>Stad Oost
 ---------------
-<COLOR-WHITE>Appartementen 1E
+<COLOR-WHITE>Appartementen BG
 ---------------
 <COLOR-WHITE>Appartementen 2E
 ---------------
@@ -385,7 +385,7 @@ Level Null
 ---------------
 <COLOR-WHITE>Appartementen 3E O
 ---------------
-<COLOR-WHITE>Appartementen West 1E
+<COLOR-WHITE>Appartementen West BG
 ---------------
 <COLOR-WHITE>Appartementen West 2E
 ---------------
@@ -401,7 +401,7 @@ Level Null
 ---------------
 <COLOR-WHITE>Heaven's Night
 ---------------
-<COLOR-WHITE>Ziekenhuis 1E
+<COLOR-WHITE>Ziekenhuis BG
 ---------------
 <COLOR-WHITE>Ziekenhuis 2E
 ---------------
@@ -409,9 +409,9 @@ Level Null
 ---------------
 <COLOR-WHITE>Ziekenhuis Trap/Lift
 ---------------
-<COLOR-WHITE>Ziekenhuis Alt. 1E W
+<COLOR-WHITE>Ziekenhuis Alt. BG W
 ---------------
-<COLOR-WHITE>Ziekenhuis Alt. 1E O
+<COLOR-WHITE>Ziekenhuis Alt. BG O
 ---------------
 <COLOR-WHITE>Ziekenhuis Alt. 2E
 ---------------
@@ -445,7 +445,7 @@ Level Null
 ---------------
 <COLOR-WHITE>Hotel Kelder
 ---------------
-<COLOR-WHITE>Hotel 1E
+<COLOR-WHITE>Hotel BG
 ---------------
 <COLOR-WHITE>Hotel 2E
 ---------------
@@ -453,7 +453,7 @@ Level Null
 ---------------
 <COLOR-WHITE>Hotel Alt. Kelder
 ---------------
-<COLOR-WHITE>Hotel Alt. 1E
+<COLOR-WHITE>Hotel Alt. BG
 ---------------
 <COLOR-WHITE>Hotel Alt. 2E
 ---------------
@@ -475,7 +475,7 @@ Level Null
 ---------------
 <COLOR-WHITE>Maria: Stad
 ---------------
-<COLOR-WHITE>Maria: Villa 1E
+<COLOR-WHITE>Maria: Villa BG
 ---------------
 <COLOR-WHITE>Maria: Villa 2E
 ---------------

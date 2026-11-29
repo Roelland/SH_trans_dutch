@@ -132,14 +132,14 @@ Je bent echt Mary niet...
 ---------------
 Ik zei het toch, ik ben Maria.
 ---------------
-Sorry, ik was... in de war.
+Sorry, ik was... verward.
 ---------------
 Waar ga je heen?
 ---------------
 Ik zoek Mary.
 	Heb je haar gezien?
 ---------------
-Zei je niet dat ze dood was?
+Je zei dat ze dood was?
 ---------------
 O ja... drie jaar geleden.
 ---------------
@@ -149,7 +149,7 @@ Maar ik kreeg een brief van haar!
 ---------------
 En dat is hier?
 ---------------
-Hoe dan ook, ik heb haar niet gezien.
+Goed, ik heb haar niet gezien.
 ---------------
 Is dit je enige "speciale plek"?
 ---------------
@@ -157,29 +157,29 @@ Nou, het hotel ook,
 	denk ik.
 ---------------
 Dat aan het meer?
-	Ik vraag me af of het er nog is...
+	Is het er nog is...
 ---------------
 Het Lakeview Hotel?
 	Ja, dat is er nog.
 ---------------
-Dus het hotel was jullie "speciale
-	plek", hè?
+Dus het hotel was jullie 
+	"speciale plek", hè?
 ---------------
 Dat geloof ik graag.
 ---------------
 Word niet zo boos.
 	Ik maakte maar een grapje.
 ---------------
-Hoe dan ook, het is niet die kant op.
-	Het is deze kant op.
+Het is niet die kant op.
+	Het is deze kant.
 ---------------
-Ga je met me mee?
+Ga je mee?
 ---------------
-Wilde je me hier gewoon achterlaten?
+Wilde je hier achterlaten?
 ---------------
 Nee, maar...
 ---------------
-Met al die monsters hier?
+Met al die monsters?
 ---------------
 Nee, ik...
 ---------------
@@ -187,13 +187,13 @@ Ik ben hier helemaal alleen.
 	Alle anderen zijn weg...
 ---------------
 Ik lijk op Mary, hè?
-	Je hield van haar, toch?
+	Je hield toch van d'r, toch?
 ---------------
 Of misschien haatte je haar...
 ---------------
 Doe niet zo belachelijk.
 ---------------
-Dus het is goed?
+Dus het is oke?
 ---------------
 Ja, prima.
 ---------------
@@ -209,7 +209,7 @@ Rende hier een klein meisje
 ---------------
 Ja, ze was te snel voor me!
 ---------------
-Ga je haar niet achterna?
+Ga je niet achter haar aan?
 ---------------
 Het hotel is niet deze kant op.
 	Is dat goed?
@@ -322,7 +322,7 @@ Boten naar Lakeside Amusement Park
 Ik heb het op mijn eigen kaart
 	gekopieerd.<SEPARATORB>
 ---------------
-Dus dit is dat park...
+Dit is het park!
 ---------------
 Mary...
 	Ben je hier?

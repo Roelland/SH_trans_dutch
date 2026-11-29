@@ -12,9 +12,9 @@ Ik heb geen kaart
 ---------------
 Het zit op slot.<SEPARATORB>
 ---------------
-Nu is het van het slot.<SEPARATORB>
+Het is open.<SEPARATORB>
 ---------------
-Het slot lijkt kapot te zijn.
+Het slot is kapot.
 	Ik krijg het niet open.<SEPARATORB>
 ---------------
 Ik krijg het niet open.<SEPARATORB>
