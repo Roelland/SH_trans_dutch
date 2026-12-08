@@ -42,7 +42,7 @@ James!
 ---------------
 Mary!
 ---------------
-O, Maria, jij bent het.
+Maria, jij bent het.
 	Ik dacht dat je...
 ---------------
 Sorry...
@@ -53,21 +53,21 @@ Hoe dan ook, ik ben blij dat je leeft.
 ---------------
 Wat bedoel je, "hoe dan ook"!?
 ---------------
-Je klinkt niet echt blij
+Je klinkt niet blij
 	om me te zien.
 ---------------
 Ik werd daar bijna vermoord!
 ---------------
 Waarom probeerde je me niet te redden?
 ---------------
-Je geeft alleen maar om die dode
-	vrouw van je!
+Je geeft alleen maar om
+	die dode vrouw van je!
 ---------------
 Ik ben nog nooit zo bang geweest
 	in mijn hele leven!
 ---------------
-Het kan je helemaal niets schelen
-	wat er met mij gebeurt, hè?
+Het kan je niets schelen
+	wat er met mij gebeurt?
 ---------------
 Nee, ik...
 ---------------
@@ -80,7 +80,7 @@ Jij moet voor mij zorgen!
 En Laura?
 	Heb je haar gevonden?
 ---------------
-Ja, maar ze is weggerend.
+Ja, ze is weggerend.
 ---------------
 We moeten haar vinden!
 ---------------
@@ -92,13 +92,13 @@ Ik heb haar nog nooit ontmoet.
 Ik heb gewoon met haar te doen.
 	Ze is helemaal alleen...
 ---------------
-En om de een of andere reden...
+En om een bepaalde reden...
 ---------------
 heb ik het gevoel dat ik haar
 	moet beschermen.
 ---------------
 Hallo allemaal! Bedankt voor
-	het afstemmen!
+	het luisteren!
 ---------------
 Welkom bij weer een spannende
 	aflevering van "Snoep of je leven"!
@@ -157,12 +157,12 @@ Een broer en zus speelden op straat
 	werden gehakt!!
 ---------------
 Gescheurd vlees, verbrijzelde botten,
-	opgespat bloed en ten slotte...
-	Laat je tranen maar gaan...
+	bloedspatten en ten slotte...
+	Laat die tranen maar lopen...
 ---------------
 Wat een vreselijke tragedie.
 ---------------
-Wat een gruwelijk einde voor zulke
+Wat een gruwelijk einde voor deze
 	onschuldige levens... Nu de vraag:
 ---------------
 Hoe heette de moordenaar
@@ -184,8 +184,7 @@ Van daaruit naar Paleville, het
 	centrale vakantiegebied ten noordwesten
 	van het meer,
 ---------------
-kun je maar één weg
-	nemen.
+Je kunt daar één weg nemen.
 ---------------
 Eén weg, meer niet.
 ---------------
@@ -201,7 +200,7 @@ Drie: Nathan Avenue
 Nou, dat was de laatste
 	vraag.
 ---------------
-Heb je het allemaal uitgedokterd?
+Heb je ze allemaal uitgedokterd?
 ---------------
 Weet je de antwoorden? Ga dan
 	naar de opslagruimte op de 3e verdieping
@@ -211,7 +210,7 @@ Maar pas op.
 	Als je het fout hebt...
 ---------------
 Nou, iedereen bedankt voor het
-	afstemmen. Tot de volgende keer.
+	luisteren. Tot de volgende keer.
 ---------------
 Doei!
 ---------------

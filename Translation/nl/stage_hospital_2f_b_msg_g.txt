@@ -1,7 +1,7 @@
 ﻿--------------- strings=18 language=german
 ---------------
-Er is iets dat lijkt op
-	een koelkast.
+Er staat iets wat op
+	een koelkast lijkt.
 
 Doe je hem open?<SELECT-YES-OR-NO>
 ---------------

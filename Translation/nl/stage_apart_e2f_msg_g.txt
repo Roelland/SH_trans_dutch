@@ -10,7 +10,7 @@ Het is te donker om het zeker te weten,
 	maar ik denk dat er iets aan de andere
 	kant van het gat zit.
 
-Wil je het onderzoeken?<SELECT-YES-OR-NO>
+Onderzoek je het?<SELECT-YES-OR-NO>
 ---------------
 Er zit niets meer in het gat.<SEPARATORB>
 ---------------
@@ -62,7 +62,7 @@ Er zijn krassen op de vloer
 	en muren. Het lijkt erop dat hier
 	iets zwaars is gesleept.<SEPARATORB>
 ---------------
-Wil je de klok duwen?<SELECT-YES-OR-NO>
+Duw je de klok?<SELECT-YES-OR-NO>
 ---------------
 Hoe hard ik ook duw,
 	hij beweegt niet.

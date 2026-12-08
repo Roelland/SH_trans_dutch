@@ -2,36 +2,40 @@
 ---------------
 Er ligt een stuk papier op het bed.
 
-Gewoon wat gekrabbel...
-	Hé, er staat iets op geschreven.
+Gewoon wat krabbeltjes...
+	He, wacht... er staat iets geschreven.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Ze is een engel die niemand kent
-	alleen ik kan de Vrouwe van de Deur
-	zien ze kunnen niet over haar Brug
-	van Draad lopen ze vallen door het
-	gewicht van hun misdaden.
+<CENTER-PARAGRAPH><COLOR-BLUE>Zij is een engel die niemand kent
+	alleen ik zie de Vrouwe van de Deur
+	over haar Brug van Draad
+	komen zij niet
+	ze storten neer onder het gewicht
+	van hun misdaden.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Als opgezwollen en lelijke lijken
-	verslindt ze hun zonden
-	zonde en zondaar allebei ze redt
-	me ze is een engel.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Als opgezwollen lelijke lijken
+	slokt ze hen op zonden en al
+	zonde en zondaar
+	maar mij redt ze
+	ze is een engel.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Ze is een engel die niemand kent
-	alleen ik kan de Vrouwe van de Deur
-	zien ze kunnen niet over haar Brug
-	van Draad lopen ze vallen door het
-	gewicht van hun misdaden.
+<CENTER-PARAGRAPH><COLOR-BLUE>Zij is een engel die niemand kent
+	alleen ik zie de Vrouwe van de Deur
+	over haar Brug van Draad
+	komen zij niet
+	ze storten neer onder het gewicht
+	van hun misdaden.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Als opgezwollen en lelijke lijken
-	verslindt ze hun zonden
-	zonde en zondaar allebei ze redt
-	me ze is een engel.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Als opgezwollen lelijke lijken
+	slokt ze hen op zonden en al
+	zonde en zondaar
+	maar mij redt ze
+	ze is een engel.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>koperen ring<COLOR-WHITE> om de "hand"
-	van de vrouw op het schilderij gedaan.<SEPARATORB>
+	van de vrouw gedaan.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>loden ring<COLOR-WHITE> om de "hand"
-	van de vrouw op het schilderij gedaan.<SEPARATORB>
+	van de vrouw gedaan.<SEPARATORB>
 ---------------
 Ik druk op de knoppen, maar de
 	lift beweegt niet.<SEPARATORB>
@@ -39,14 +43,13 @@ Ik druk op de knoppen, maar de
 Er hangt een schilderij van een vrouw
 	op de deur.
 
-Vreemd genoeg is de hand op
-	het schilderij echt driedimensionaal
-	en steekt hij uit.<SEPARATORB>
+Vreemd genoeg steekt een echte hand
+	van het schilderij naar buiten.<SEPARATORB>
 ---------------
 Ik druk op de knop, maar er
 	gebeurt niets.<SEPARATORB>
 ---------------
-Er ligt een stuk papier op het bed.
+Er ligt een papiertje op het bed.
 
 Er staat iets op geschreven,
 	maar het is te donker om te lezen.<SEPARATORB>

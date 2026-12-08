@@ -75,7 +75,7 @@ Au!
 ---------------
 Wat is er?
 ---------------
-Ik prikte me alleen...
+Ik prikte me...
 ---------------
 Gaat het?
 ---------------
@@ -89,27 +89,26 @@ Ja.
 	wie ik ben is wie ik ben is wie
 	ik ben is<SEPARATORB>
 ---------------
-Niets interessants hier.<SEPARATORB>
+Niets interessants.<SEPARATORB>
 ---------------
 Een televisie.
 	Hij lijkt kapot te zijn.<SEPARATORB>
 ---------------
-Er is hier niets wat
-	nuttig lijkt.<SEPARATORB>
+Er is niets wat
+	nuttig is.<SEPARATORB>
 ---------------
 Er is iets op het
-	prikbord geplakt. Maar het is eigenlijk
+	prikbord geplakt. Maar het is
 	niets interessants.<SEPARATORB>
 ---------------
-Dit is geen moment om naar een
+Dit is niet het moment om naar een
 	stomme poster te kijken.<SEPARATORB>
 ---------------
-Er zit niets bijzonders in
-	het kluisje.<SEPARATORB>
+Er zit niets bijzonders 
+	in het kluisje.<SEPARATORB>
 ---------------
 Er ligt hier een tijdschrift.
-	Daar heb ik nu
-	niets aan.<SEPARATORB>
+	Daar heb ik niks aan.<SEPARATORB>
 ---------------
 Er staat hier een tas.
 	Er zit niets in.<SEPARATORB>
