@@ -4,40 +4,40 @@ Er zit iets in de put.
 
 Wat is dat?
 
-Als ik hiernaar kijk, voelt het alsof
-	iemand in mijn schedel rondtast.
+Het voelt alsof iemand
+	in mijn schedel rondtast.
 
-Het geeft me een raar gevoel...<SEPARATORB>
+Een raar gevoel...<SEPARATORB>
 ---------------
-Gewoon een normale grafsteen.
-	Het heeft niets met mij te maken.<SEPARATORB>
+Gewoon een grafsteen.
+	Die zegt me niets.<SEPARATORB>
 ---------------
-Dit moet de begraafplaats van
-	Silent Hill zijn.<SEPARATORB>
+Dit is vast de begraafplaats
+	van Silent Hill.<SEPARATORB>
 ---------------
-Het is stil. Er is geen teken van
-	iemand anders dan wij.<SEPARATORB>
+Het is stil.
+	Er is hier niemand, behalve wij.<SEPARATORB>
 ---------------
-Ik heb een <COLOR-GREEN>kettingzaag<COLOR-WHITE> gevonden.<SEPARATORB>
+Ik heb een <COLOR-GREEN>kettingzaag<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Sorry, ik...
 ---------------
 Het, het spijt me... Ik, ik...
 	Ik was gewoon...
 ---------------
-Nee, het is goed.
+Nee, het geeft niet.
 	Ik wilde je niet laten schrikken.
 ---------------
 Ik ben een beetje verdwaald.
 ---------------
 Verdwaald?
 ---------------
-Ja, ik ben op zoek naar Silent Hill.
-	Is dit de juiste weg?
+Ja, ik zoek Silent Hill.
+	Is dit de goede weg?
 ---------------
 Eh, ja...
 ---------------
-Het is moeilijk te zien met deze mist,
+Je ziet weinig door de mist,
 	maar er is maar één weg.
 ---------------
 Je kunt het niet missen.
@@ -48,51 +48,52 @@ Maar...
 ---------------
 Ja?
 ---------------
-Ik denk dat je beter weg kunt blijven.
+Je kunt beter wegblijven.
 ---------------
-Deze, uh... deze stad... er is
-	iets "mis" mee.
+Deze, eh... deze stad...
+	Er is iets "mis" mee.
 ---------------
 Het is moeilijk uit te leggen, maar...
 ---------------
 Is het gevaarlijk?
 ---------------
-Misschien... En het is niet alleen de
-	mist... Het is...
+Misschien... En niet alleen
+	door de mist... Het is...
 ---------------
-Oké, ik begrijp het. Ik zal voorzichtig zijn.
+Oké, ik snap het.
+	Ik zal voorzichtig zijn.
 ---------------
 Ik lieg niet!
 ---------------
 Nee, ik geloof je.
 ---------------
-Het is alleen... Het maakt mij niet uit
-	of het gevaarlijk is of niet.
+Het is alleen... Gevaarlijk of niet,
+	dat maakt me niet uit.
 ---------------
 Ik ga hoe dan ook naar die stad.
 ---------------
 Maar waarom?
 ---------------
-Ik ben op zoek naar... iemand.
+Ik zoek... iemand.
 ---------------
 Wie, wie, wie is het?
 ---------------
 Iemand... die heel belangrijk voor me is.
 ---------------
-Ik zou alles doen om weer bij
-	haar te kunnen zijn.
+Ik zou alles doen
+	om weer bij haar te zijn.
 ---------------
-Ik ook. Ik ben op zoek naar mijn mama...
-	Ik bedoel: mijn moeder.
+Ik ook. Ik zoek mijn mama...
+	Mijn moeder, bedoel ik.
 ---------------
-Het is zo lang geleden dat ik 
-	haar heb gezien.
+Ik heb haar al zo lang niet gezien.
 ---------------
-Ik dacht dat mijn vader en broer
-	hier waren, maar... Ik kan ze
-	ook niet vinden...
+Ik dacht dat mijn vader
+	en broer hier waren, maar...
+	Hen vind ik ook niet...
 ---------------
-Het spijt me... Het is niet jouw probleem.
+Het spijt me...
+	Het is jouw probleem niet.
 ---------------
 Nee, ik... ik hoop dat je ze vindt.
 ---------------
@@ -105,6 +106,6 @@ Oh, niets...
 ---------------
 Ja...
 ---------------
-Ben je niet op zoek naar iemand?
+Zocht jij niet iemand?
 ---------------
 Dat klopt...

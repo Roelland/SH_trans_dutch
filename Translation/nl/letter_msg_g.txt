@@ -1,13 +1,13 @@
 ﻿--------------- strings=35 language=german
 ---------------
-In mijn slapeloze dromen,
+In mijn rusteloze dromen
 	zie ik die stad.
 ---------------
 <TEXT-POS-025>Silent Hill.
 ---------------
-<TEXT-POS-035>Je beloofde dat je me er ooit weer
-	mee naartoe zou nemen.
-	Maar je hebt het nooit gedaan.
+<TEXT-POS-035>Je beloofde me er ooit
+	weer mee naartoe te nemen.
+	Maar je deed het nooit.
 ---------------
 <TEXT-POS-025>Ik ben daar nu alleen...
 ---------------

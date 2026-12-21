@@ -511,13 +511,13 @@ Dit is zeker de videoband
 ---------------
 In de steel is een slang gekerfd.
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>In mijn slapeloze dromen,
+<CENTER-PARAGRAPH><COLOR-BLUE>In mijn rusteloze dromen
 	zie ik die stad.
 	Silent Hill.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Je beloofde dat je me er ooit weer
-	mee naartoe zou nemen.
-	Maar je hebt het nooit gedaan.
+<CENTER-PARAGRAPH><COLOR-BLUE>Je beloofde me er ooit
+	weer mee naartoe te nemen.
+	Maar je deed het nooit.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Ik ben daar nu alleen...
 	Op onze "speciale plek..."
