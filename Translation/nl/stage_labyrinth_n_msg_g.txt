@@ -32,9 +32,8 @@
 	wegens brandstichting. Gerechtigheid
 	en wraak zijn geschied.<SEPARATORB>
 ---------------
-Zijn gezicht is bedekt met
-	een stuk papier. Er staat
-	iets op geschreven.<SEPARATORB>
+Een papier bedekt zijn gezicht.
+	Er staat iets op geschreven.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Hij beging een gruwelijke misdaad.
 	Hij veranderde een gelukkig huis
@@ -209,8 +208,7 @@ Zijn gezicht is bedekt met
 	is het niets minder dan
 	een schande voor ons allen.<SEPARATORB>
 ---------------
-Er hangt een touw aan
-	het plafond.
+Een touw aan het plafond.
 
 Trek je eraan?<SELECT-YES-OR-NO>
 ---------------
@@ -225,24 +223,23 @@ Trek je eraan?<SELECT-YES-OR-NO>
 <CENTER-PARAGRAPH><COLOR-BLUE>Vrees echter,
 	de straf komt nader<SEPARATORB>
 ---------------
-Het heeft geen zin meer om
-	hieraan te trekken.<SEPARATORB>
+Trekken heeft geen zin meer.<SEPARATORB>
 ---------------
-Ik kan de hendel niet draaien zolang
-	de handboeien er nog om zitten.<SEPARATORB>
+Eerst moeten de handboeien eraf.
+	Dan kan ik de hendel draaien.<SEPARATORB>
 ---------------
-Er staat een naam op
-	de grafsteen.
+Er staat een naam
+	op de grafsteen.
 
 <COLOR-BLUE>Eddie Dombrowski<SEPARATORB>
 ---------------
-Er staat een naam op
-	de grafsteen.
+Er staat een naam
+	op de grafsteen.
 
 <COLOR-BLUE>Angela Orosco<SEPARATORB>
 ---------------
-Er staat een naam op
-	de grafsteen.
+Er staat een naam
+	op de grafsteen.
 
 <COLOR-BLUE>James Sunderland<SEPARATORB>
 ---------------
@@ -258,43 +255,41 @@ Waarom... waarom...
 ---------------
 Mary...
 ---------------
-Er is niets meer voor mij
-	in deze kamer...<SEPARATORB>
+Hier is niets meer voor mij...<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>sleutel van de Vervolgden<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van de Vervolgden<COLOR-WHITE>
-	gebruikt.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel
+	van de Vervolgden<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
-Er staat een naam op
-	de grafsteen.
+Er staat een naam
+	op de grafsteen.
 
 <COLOR-BLUE>Walter Sullivan<SEPARATORB>
 ---------------
-De naam op de grafsteen is te
-	bekrast om te lezen.<SEPARATORB>
+De naam is bekrast
+	en onleesbaar.<SEPARATORB>
 ---------------
-Hier staat een grafschrift.
+Een grafschrift.
 
 <COLOR-BLUE>Deze misdadiger dronk nog een laatste
 	fles bier voordat hij werd geëxecuteerd
 	en hier ter eeuwige rust werd gelegd.<SEPARATORB>
 ---------------
-Er staat een naam op
-	de grafsteen.
+Er staat een naam
+	op de grafsteen.
 
 <COLOR-BLUE>Miriam K. - "Verraadster"<SEPARATORB>
 ---------------
-Hier is een diep gat.
-	Maar er zit niets in.<SEPARATORB>
+Een diep gat.
+	Er zit niets in.<SEPARATORB>
 ---------------
-Er is hier niets meer
-	wat ik kan doen.
+Ik kan hier niets meer doen.
 
-Ik wil het niet, maar ik zal haar
-	hier zo moeten achterlaten...<SEPARATORB>
+Ik wil het niet, maar ik moet
+	haar zo achterlaten...<SEPARATORB>
 ---------------
-Het papier dat het gezicht van het
-	lijk bedekte, ligt hier.<SEPARATORB>
+Hier ligt het papier
+	dat op zijn gezicht lag.<SEPARATORB>
 ---------------
 Daal je af?<SELECT-YES-OR-NO>

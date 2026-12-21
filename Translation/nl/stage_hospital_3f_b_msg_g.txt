@@ -37,8 +37,8 @@ Ik heb de <COLOR-GREEN>koperen ring<COLOR-WHITE> om de "hand"
 Ik heb de <COLOR-GREEN>loden ring<COLOR-WHITE> om de "hand"
 	van de vrouw gedaan.<SEPARATORB>
 ---------------
-Ik druk op de knoppen, maar de
-	lift beweegt niet.<SEPARATORB>
+Ik druk op de knoppen,
+	maar de lift doet niets.<SEPARATORB>
 ---------------
 Er hangt een schilderij van een vrouw
 	op de deur.

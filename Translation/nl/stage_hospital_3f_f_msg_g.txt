@@ -71,8 +71,8 @@ Ik heb de <COLOR-GREEN>"Paarse Stier"-sleutel<COLOR-WHITE>
 Ik heb de <COLOR-GREEN>"Lapis-Oog"-sleutel<COLOR-WHITE>
 	gebruikt.<SEPARATORB>
 ---------------
-Ik druk op de knoppen, maar de
-	lift beweegt niet.<SEPARATORB>
+Ik druk op de knoppen,
+	maar de lift doet niets.<SEPARATORB>
 ---------------
 James, wacht even.
 ---------------
