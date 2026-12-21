@@ -21,6 +21,7 @@ Wat er per update aan de Nederlandse vertaling is veranderd. **Ben je het ergens
 | Gevangenis, tweede gat in de vloer (*Do I really have to drop through it?*) | `stage_prison_bf_msg_g` | Moet ik daar echt doorheen springen? | Moet ik daar echt in springen? | In een gat spring je in, niet doorheen |
 | Einde, brief van Mary (*Every day I stare up at the cracks in the ceiling...*) | `letter_msg_g`, `letter_w1_msg_g` | …en kan ik alleen maar denken aan hoe oneerlijk het is... | …, en denk ik alleen maar: Wat is het allemaal oneerlijk... | Klinkt natuurlijker |
 | Gesprek (*So it's okay?*) | `stage_town_west_msg_g` | Dus het is oke? | Dus het is oké? | Overal dezelfde spelling |
+| Gevangenis, kelder: blik in het gat (*My God... In the hole... I didn't see that.*) | `stage_prison_bf_msg_g` | Mijn god... In het gat... ... Dat heb ik niet gezien. | Oh god... Daar, in dat gat... ... Ik heb niets gezien. | Klinkt natuurlijker; James doet alsof hij het niet zag |
 | Kleine meldingen gelijkgemaakt: papier op bed, prikbord, "niets interessants" | o.a. `stage_hospital_2f_b_msg_g`, `stage_hospital_1f_f_msg_g` | Er ligt een stuk papier op het bed. / …eigenlijk niets interessants. / Niets interessants hier. | Er ligt een papiertje op het bed. / …niets interessants. / Niets interessants. | Zelfde tekst op elke plek |
 | Overal: antwoordknoppen bij een vraag (*Yes.* / *No.*), ook in de opties en bij de start van Geboren Uit Een Wens | `common_msg_g`, `option_msg_g`, `stage_x_heaven_msg_g` | Ja. / Nee. | Ja / Nee | Een keuzeknop heeft geen punt nodig |
 
