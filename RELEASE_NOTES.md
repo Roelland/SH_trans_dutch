@@ -168,6 +168,21 @@ Wat er per update aan de Nederlandse vertaling is veranderd. **Ben je het ergens
 | Hotel, 2F: gesprek met de dokter (*I'm afraid I'm not sure.*) | `stage_hotel_2f_b_msg_g` | Dat weet ik helaas niet zeker. | Dat weet ik helaas niet. | Korter en natuurlijker |
 | Hotel, 2F: gesprek met de dokter (*It's impossible to say with certainty.*) | `stage_hotel_2f_b_msg_g` | Dat valt niet met zekerheid te zeggen. | Ik kan het niet met zekerheid zeggen. | Korter en natuurlijker |
 | Hotel, 2F: boek Bloedrode Ceremonie (*I got a book: "Crimson Ceremony".*) | `stage_hotel_2f_b_msg_g` | Lange regel met een heel korte regel eronder | Regels beter verdeeld, zelfde tekst | Leest rustiger |
+| Hotel, 3F (*Are you taping again? C'mon...*) | `stage_hotel_3f_f_msg_g` | Ben je weer aan het filmen? Kom op... | Film je me weer? Toe nou... | Korter en natuurlijker |
+| Hotel, 3F (*This whole area used to be a sacred place.*) | `stage_hotel_3f_f_msg_g` | Deze hele omgeving was vroeger een heilige plek. | Vroeger was dit hele gebied een heilige plek. | Korter en natuurlijker |
+| Hotel, 3F (*Please promise you'll take me again, James.*) | `stage_hotel_3f_f_msg_g` | Beloof alsjeblieft dat je me er nog eens mee naartoe neemt, James. | Beloof me dat je me nog eens meeneemt, James. | Korter en natuurlijker |
+| Hotel, 3F (*Why'd you do it?! I hate you!!*) | `stage_hotel_3f_f_msg_g` | Waarom heb je dat gedaan?! | Waarom deed je dat?! | Korter en natuurlijker |
+| Hotel, 3F (*I want her back! Give her back to me!*) | `stage_hotel_3f_f_msg_g` | Geef haar aan me terug! | Geef haar terug! | Korter en natuurlijker |
+| Hotel, 3F (*I knew it! You didn't care about her!*) | `stage_hotel_3f_f_msg_g` | Ze kon je niets schelen! | Je gaf niets om haar! | Korter en natuurlijker |
+| Hotel, 3F (*Please, hurry...*) | `stage_hotel_3f_f_msg_g` | Schiet alsjeblieft op... | Kom snel, alsjeblieft... | Korter en natuurlijker |
+| Hotel, 3F (*Who...who are you..?*) | `stage_hotel_3f_f_msg_g` | wie ben jij..? | wie ben jij...? | Korter en natuurlijker |
+| Hotel, 3F (*Anyway, listen...*) | `stage_hotel_3f_f_msg_g` | Hoe dan ook, luister... | Maar goed, luister... | Korter en natuurlijker |
+| Hotel, 3F (*Have you seen my wife...her name's Mary?*) | `stage_hotel_3f_f_msg_g` | Heb je mijn vrouw gezien... ze heet Mary? | Heb je mijn vrouw gezien? Ze heet Mary. | Korter en natuurlijker |
+| Hotel, 3F (*There's a VCR here. It looks like I'll be able to use it.*) | `stage_hotel_3f_f_msg_g`, `stage_hotel_3f_b_msg_g` | Die kan ik volgens mij gebruiken. | Die kan ik gebruiken. | Korter en natuurlijker |
+| Hotel, 3F (*There's a television here. Even when it's plugged in, all I get is snow.*) | `stage_hotel_3f_f_msg_g` | Ook al zit de stekker erin, ik krijg alleen sneeuw. | De stekker zit erin, maar ik zie alleen ruis. | Korter en natuurlijker |
+| Hotel, 3F (*I don't need the VCR anymore.*) | `stage_hotel_3f_f_msg_g` | Ik heb de videorecorder niet meer nodig. | De videorecorder heb ik niet meer nodig. | Korter en natuurlijker |
+| Hotel, 3F en appartementen (*There's a painting hanging on the wall. It looks like a landscape of this area.*) | `stage_apart_e3fe_msg_g`, `stage_hotel_3f_f_msg_g` | Er hangt een schilderij aan de muur. Het lijkt op een landschap van dit gebied. | Er hangt hier een schilderij. Het lijkt op deze omgeving. | Korter en natuurlijker |
+| Hotel, 3F: videoband, sleutels van kamer 312 en het trappenhuis | `stage_hotel_3f_f_msg_g`, `stage_hotel_3f_b_msg_g` | Lange regel met een heel korte regel eronder | Regels beter verdeeld, zelfde tekst | Leest rustiger |
 | Kleine meldingen gelijkgemaakt: papier op bed, prikbord, "niets interessants" | o.a. `stage_hospital_2f_b_msg_g`, `stage_hospital_1f_f_msg_g` | Er ligt een stuk papier op het bed. / …eigenlijk niets interessants. / Niets interessants hier. | Er ligt een papiertje op het bed. / …niets interessants. / Niets interessants. | Zelfde tekst op elke plek |
 | Overal: antwoordknoppen bij een vraag (*Yes.* / *No.*), ook in de opties en bij de start van Geboren Uit Een Wens | `common_msg_g`, `option_msg_g`, `stage_x_heaven_msg_g` | Ja. / Nee. | Ja / Nee | Een keuzeknop heeft geen punt nodig |
 
