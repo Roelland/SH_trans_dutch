@@ -27,8 +27,8 @@ Ik heb een <COLOR-GREEN>hoefijzer<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Ik heb een <COLOR-GREEN>wassen pop<COLOR-WHITE>.<SEPARATORB>
 ---------------
-De tralies zitten stevig dicht.
-	Ik krijg ze niet open.<SEPARATORB>
+De traliedeur zit stevig dicht.
+	Ik krijg hem niet open.<SEPARATORB>
 ---------------
 <COLOR-BLUE>Brandende Man<SEPARATORB>
 ---------------
@@ -36,16 +36,15 @@ De tralies zitten stevig dicht.
 ---------------
 <COLOR-BLUE>Vrouw in Vlucht<SEPARATORB>
 ---------------
-Er hangen drie touwen
-	aan het schavot.<SEPARATORB>
+Drie touwen aan het schavot.<SEPARATORB>
 ---------------
 Er liggen kleren met bloedvlekken.<SEPARATORB>
 ---------------
-Er liggen tijdschriften.
+Tijdschriften.
 	Niets bijzonders.<SEPARATORB>
 ---------------
-Er liggen overal boeken op
-	het bed en de vloer.
+Overal boeken, op het bed
+	en de vloer.
 
 <COLOR-BLUE>"Zwarte Magie uit de Afgrond"
 	"Opstanding van de Doden"
@@ -53,11 +52,10 @@ Er liggen overal boeken op
 <COLOR-BLUE>"De Kroniek van Agrippa"
 	"Manuscript van de IJzeren Ringen"
 
-Ik moet me daar maar niet
-	te veel zorgen om maken.<SEPARATORB>
+Daar denk ik liever niet over na.<SEPARATORB>
 ---------------
-Er liggen overal boeken op
-	het bed en de vloer.
+Overal boeken, op het bed
+	en de vloer.
 
 <COLOR-BLUE>"Over Offers en de Kunst van
 	 het Oproepen van Demonen"
@@ -67,5 +65,4 @@ Er liggen overal boeken op
 	"De Gevallen Engelen van Genade
 	 en Gunst"
 
-Ik moet me daar maar niet
-	te veel zorgen om maken.<SEPARATORB>
+Daar denk ik liever niet over na.<SEPARATORB>

@@ -48,6 +48,11 @@ Wat er per update aan de Nederlandse vertaling is veranderd. **Ben je het ergens
 | Gevangenis (*There are documents on the desk. They've got nothing to do with me, though.*) | `stage_prison_n_msg_g` | Er liggen documenten op het bureau. Ze hebben verder niets met mij te maken. | Documenten op het bureau. Ze gaan niet over mij. | Korter |
 | Gevangenis (*I knock on the door, but there's no answer.*) | `stage_prison_n_msg_g` | Ik klop op de deur, maar er komt geen antwoord. | Ik klop op de deur. Geen antwoord. | Korter |
 | Gevangenis (*There's a shower here. But it's broken and no water comes out.*) | `stage_prison_n_msg_g` | Er is hier een douche. Maar hij is kapot en er komt geen water uit. | Een douche. Kapot, er komt geen water uit. | Korter |
+| Gevangenis (*The iron bar door is tightly closed. I can't force it open.*) | `stage_prison_s_msg_g` | De tralies zitten stevig dicht. Ik krijg ze niet open. | De traliedeur zit stevig dicht. Ik krijg hem niet open. | Preciezer: het is een deur |
+| Gevangenis (*There are three ropes hanging from the scaffold.*) | `stage_prison_s_msg_g` | Er hangen drie touwen aan het schavot. | Drie touwen aan het schavot. | Korter |
+| Gevangenis (*There are magazines here. Nothing of particular interest.*) | `stage_prison_s_msg_g` | Er liggen tijdschriften. Niets bijzonders. | Tijdschriften. Niets bijzonders. | Korter |
+| Gevangenis (*Books are scattered all over the bed and floor.*) | `stage_prison_s_msg_g` | Er liggen overal boeken op het bed en de vloer. | Overal boeken, op het bed en de vloer. | Korter |
+| Gevangenis (*I guess I shouldn't worry about these too much.*) | `stage_prison_s_msg_g` | Ik moet me daar maar niet te veel zorgen om maken. | Daar denk ik liever niet over na. | Korter |
 | Kleine meldingen gelijkgemaakt: papier op bed, prikbord, "niets interessants" | o.a. `stage_hospital_2f_b_msg_g`, `stage_hospital_1f_f_msg_g` | Er ligt een stuk papier op het bed. / …eigenlijk niets interessants. / Niets interessants hier. | Er ligt een papiertje op het bed. / …niets interessants. / Niets interessants. | Zelfde tekst op elke plek |
 | Overal: antwoordknoppen bij een vraag (*Yes.* / *No.*), ook in de opties en bij de start van Geboren Uit Een Wens | `common_msg_g`, `option_msg_g`, `stage_x_heaven_msg_g` | Ja. / Nee. | Ja / Nee | Een keuzeknop heeft geen punt nodig |
 
