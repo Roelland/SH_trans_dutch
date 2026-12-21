@@ -1,35 +1,32 @@
 ﻿--------------- strings=10 language=german
 ---------------
-Ik kan daar maar beter niet in
-	rondneuzen. Ik wil niet weten
-	wat erin zit.<SEPARATORB>
+Daar blijf ik liever af.
+	Ik wil niet weten wat erin zit.<SEPARATORB>
 ---------------
 Er zit een gat in de vloer.
-	Ik kan de bodem niet zien.
+	Ik zie geen bodem.
 
 Hoe diep zou het zijn?
 
 Daal je af?<SELECT-YES-OR-NO>
 ---------------
-Nog een gat... Moet ik daar echt
-	in springen?
+Nog een gat...
+	Moet ik echt springen?
 
 Daal je af?<SELECT-YES-OR-NO>
 ---------------
 Het slot is kapot.
 	Ik krijg het niet open.
 
-Als ik bij de deur kom, ruik ik
-	een rottingslucht die van
-	binnen komt.<SEPARATORB>
+Bij de deur ruik ik
+	een rottingslucht.<SEPARATORB>
 ---------------
 Het lijk stinkt misselijkmakend
 	naar rottend vlees.<SEPARATORB>
 ---------------
 Dit lijk... in dit gat?<SEPARATORB>
 ---------------
-Bewoog dat nou, of
-	verbeeld ik het me?<SEPARATORB>
+Bewoog dat, of droom ik?<SEPARATORB>
 ---------------
 Oh god...
 	Daar, in de diepte...
@@ -43,5 +40,4 @@ Er zit iets in het gat.
 	Het lijkt wel...
 
 Helemaal in stukken...
-	Nee, ik kan dit niet
-	langer aanzien...<SEPARATORB>
+	Nee, ik kijk niet meer...<SEPARATORB>
