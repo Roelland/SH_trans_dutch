@@ -20,16 +20,16 @@ Het slot is kapot.
 	Ik krijg het niet open.
 
 Als ik bij de deur kom, ruik ik
-	een rottingsgeur van binnen
-	komen.<SEPARATORB>
+	een rottingslucht die van
+	binnen komt.<SEPARATORB>
 ---------------
 Het lijk stinkt misselijkmakend
 	naar rottend vlees.<SEPARATORB>
 ---------------
 Dit lijk... in dit gat?<SEPARATORB>
 ---------------
-Bewoog dat nou, of was het
-	maar mijn verbeelding?<SEPARATORB>
+Bewoog dat nou, of
+	verbeeld ik het me?<SEPARATORB>
 ---------------
 Oh god...
 	Daar, in de diepte...
@@ -42,5 +42,6 @@ Er komt een afschuwelijke stank
 Er zit iets in het gat.
 	Het lijkt wel...
 
-Het is helemaal in stukken...
-	Nee, ik kan niet meer kijken...<SEPARATORB>
+Helemaal in stukken...
+	Nee, ik kan dit niet
+	langer aanzien...<SEPARATORB>
