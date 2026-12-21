@@ -581,9 +581,8 @@ Er is nog iets bijgeschreven.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Het lijkt misschien een typisch
 	spookverhaal, zoals je dat in veel
-	oude stadjes in het hele land
-	vindt. Maar in dit geval is de
-	legende waar.
+	oude stadjes in het hele land vindt.
+	Maar in dit geval is de legende waar.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Op een mistige novemberdag in
 	1918 keerde de Little Baroness,
@@ -596,12 +595,11 @@ Er is nog iets bijgeschreven.
 	gezonken." Ondanks een uitgebreide
 	zoektocht door de politie is tot
 	op heden geen enkel wrakstuk
-	gevonden, noch een van de 14
-	lichamen van passagiers of
-	bemanning.
+	gevonden, noch een van de 14 lichamen
+	van passagiers of bemanning.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>In 1939 vond er een nog vreemder
-	incident plaats.
+<CENTER-PARAGRAPH><COLOR-BLUE>In 1939 vond er een
+	nog vreemder incident plaats.
 
 Er zijn veel pagina's uitgescheurd.
 

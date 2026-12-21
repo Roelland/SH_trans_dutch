@@ -5,8 +5,8 @@ Een lijk, vol kogelgaten.<SEPARATORB>
 Een tijdschrift.
 
 Nooit eerder gezien.
-	Waarschijnlijk een plaatselijk
-	blad.<SEPARATORB>
+	Waarschijnlijk een
+	plaatselijk blad.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Toluca Lake, de belangrijkste
 	toeristische attractie van de stad.
@@ -15,9 +15,8 @@ Nooit eerder gezien.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Het lijkt misschien een typisch
 	spookverhaal, zoals je dat in veel
-	oude stadjes in het hele land
-	vindt. Maar in dit geval is de
-	legende waar.
+	oude stadjes in het hele land vindt.
+	Maar in dit geval is de legende waar.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Op een mistige novemberdag in
 	1918 keerde de Little Baroness,
@@ -30,12 +29,11 @@ Nooit eerder gezien.
 	gezonken." Ondanks een uitgebreide
 	zoektocht door de politie is tot
 	op heden geen enkel wrakstuk
-	gevonden, noch een van de 14
-	lichamen van passagiers of
-	bemanning.
+	gevonden, noch een van de 14 lichamen
+	van passagiers of bemanning.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>In 1939 vond er een nog vreemder
-	incident plaats.
+<CENTER-PARAGRAPH><COLOR-BLUE>In 1939 vond er een
+	nog vreemder incident plaats.
 
 Er zijn veel pagina's uitgescheurd.
 
@@ -60,8 +58,8 @@ Een deksel in de grond.
 Het handvat is weg.
 	Er zit alleen nog een kuiltje.<SEPARATORB>
 ---------------
-Ik heb een <COLOR-GREEN>plattegrond van de
-	gevangenis<COLOR-WHITE>.<SEPARATORB>
+Ik heb een <COLOR-GREEN>plattegrond
+	van de gevangenis<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>tablet van "Gulzig Varken"<COLOR-WHITE>.<SEPARATORB>
 ---------------
@@ -137,8 +135,8 @@ Er ligt hier een dagboek.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>En zulke nietige dromen hebben ze,
 	zelfs in het donker bloeiend.
-	Gevangenen zijn daarop geen
-	uitzondering.
+	Gevangenen zijn daarop
+	geen uitzondering.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Hoe vuil of weerzinwekkend het eigen
 	leven en bestaan ook moge zijn, de
