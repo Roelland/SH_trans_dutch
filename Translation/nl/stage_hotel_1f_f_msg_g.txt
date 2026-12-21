@@ -313,7 +313,7 @@ Er hangt hier een prikklok.
 	De klok werkt niet, dus
 	hij is vast kapot.<SEPARATORB>
 ---------------
-Niets interessants hier.<SEPARATORB>
+Niets interessants.<SEPARATORB>
 ---------------
 Er staat hier een kachel.
 

@@ -55,7 +55,7 @@ Zijn dat handen die zoeken
 
 Of zijn ze gewoon een teken van pijn?<SEPARATORB>
 ---------------
-Er ligt een stuk papier op het bed.
+Er ligt een papiertje op het bed.
 
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Ik zat opgesloten in
 	de kelder van de kelder.
@@ -65,7 +65,7 @@ Er ligt een stuk papier op het bed.
 	Maar ik zal nooit,
 	ooit meer teruggaan.<SEPARATORB>
 ---------------
-Er ligt een stuk papier op het bed.
+Er ligt een papiertje op het bed.
 
 Er staat iets op geschreven,
 	maar het is te donker om te lezen.<SEPARATORB>

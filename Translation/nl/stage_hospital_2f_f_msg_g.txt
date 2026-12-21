@@ -35,7 +35,7 @@ Ik kan de afdruk erop nog lezen.<SEPARATORB>
 	iets om deze demon te bestrijden
 	bescherming zoeken is zinloos hij
 	is mijn instrument hij moet mijn
-	bevelen opvolgen ja, de kist is
+	bevelen opvolgen ja de kist is
 	nutteloos
 
 <CENTER-PARAGRAPH><COLOR-BLUE>nu mag ik het niet vergeten <VARIABLE-01>
@@ -87,7 +87,7 @@ Ja.
 	me niet bang dus niemand kan
 	stoppen wie ik ben ik weet niet
 	wie ik ben is wie ik ben is wie
-	ik ben is<SEPARATORB>
+	ik ben is...<SEPARATORB>
 ---------------
 Niets interessants.<SEPARATORB>
 ---------------

@@ -12,10 +12,10 @@ Er hangt een witte doktersjas.
 Er staat iets op
 	de muur geschreven.<SEPARATORB>
 ---------------
-<CENTER-PER-LINE><COLOR-BLUE><GLOBALYOFFSET-TERNNUMBERS>Draai draai draai de nummers
-	liever niet vergeten
-	Daarom schrijf ik ze hier op
-	De andere, mijn geheime naam<SEPARATORB>
+<CENTER-PER-LINE><COLOR-BLUE><GLOBALYOFFSET-TERNNUMBERS>Draaj draaj draaj de nummurs
+	liever niet vergeeten
+	Daarom schrijv ik se hier
+	De andere is mijn gehijme naam<SEPARATORB>
 ---------------
 Er staat een kist met veel sloten
 	erop.
@@ -33,8 +33,8 @@ Er zit niets meer in de
 	kist.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Louise
-	Ik zal voor altijt voor je zorgen.
-	Dat is mijn lot!<SEPARATORB>
+	Ik sal voor altijt voor je zorgu.
+	Dat is mijn lod!<SEPARATORB>
 ---------------
 Een afgesloten kist.<SEPARATORB>
 ---------------
@@ -71,7 +71,7 @@ Het kluisje gaat niet open.<SEPARATORB>
 Het ziet er niet naar uit dat ik
 	hier verder kan.<SEPARATORB>
 ---------------
-Niets interessants hier.<SEPARATORB>
+Niets interessants.<SEPARATORB>
 ---------------
 Het lijkt er niet op dat hier iets
 	nuttigs is.<SEPARATORB>

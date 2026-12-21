@@ -44,7 +44,7 @@ Wat is dit?<SEPARATORB>
 	Henry is klein
 	en sloft maar wat aan,
 	Scott kan niet stoppen,
-	blijft altijd maar gaan. <SEPARATORB>
+	blijft altijd maar gaan.<SEPARATORB>
 ---------------
 De klok is gestopt om <VARIABLE-01>:<VARIABLE-02>
 	en 15 seconden.<SEPARATORB>

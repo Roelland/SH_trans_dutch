@@ -16,22 +16,22 @@ Er zitten rode handafdrukken
 
 Schuif je de kast opzij?<SELECT-YES-OR-NO>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb de sleutel van de direkteur -
-	van het moeseum. Ik heb het agter de
-	biddende vrouw ferstopt toen we weg
-	ginge voor een uitje. Ik heb het
-	gepakt maar niet gestoolen. Ik ben
-	geen diev.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb de museum sleutol
+	van de direktur. Ik heb het agter de
+	bidddende vrou ferstopt tijdens ons
+	uitje. Ik heb het aleen gepakt
+	maar niet gestoolen.
+	Ik ben geen diev.<SEPARATORB>
 ---------------
 Er ligt een briefje op de grond.
 	Het handschrift is moeilijk te lezen.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb de sleutel van de direkteur -
-	van het moeseum. Ik heb het agter de
-	biddende vrouw ferstopt toen we weg
-	ginge voor een uitje. Ik heb het
-	gepakt maar niet gestoolen. Ik ben
-	geen diev.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb de museum sleutol
+	van de direktur. Ik heb het agter de
+	bidddende vrou ferstopt tijdens ons
+	uitje. Ik heb het aleen gepakt
+	maar niet gestoolen.
+	Ik ben geen diev.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>koperen ring<COLOR-WHITE>.<SEPARATORB>
 ---------------

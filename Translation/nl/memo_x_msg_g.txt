@@ -397,9 +397,9 @@
 
 <CENTER-PARAGRAPH><COLOR-BLUE>[Joseph Barkin]
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Zijn ziekte lijkt gewortelt in
-	zijn overtuiging en schuldgevoel
-	aan de dood van zijn dochter.
+<CENTER-PARAGRAPH><COLOR-BLUE>Zijn ziekte lijkt geworteld in
+	zijn schuldgevoel over de dood
+	van zijn dochter.
 	Zijn symptomen wijzen op een
 	psychose en paranoïde waanbeelden.
 	Normaal kalm, maar neigt tot
@@ -410,7 +410,7 @@
 <CENTER-PARAGRAPH><COLOR-BLUE>Eerdere opnames en een lange lijst
 	aan mishandelingen, geweldplegingen
 	en andere delicten. Hij heeft
-	een sterk achtervervolgingscomplex 
+	een sterk achtervolgingscomplex
 	en lost dingen op met geweld.
 	Uiterste voorzichtigheid is gepast.<SEPARATORB>
 ---------------
@@ -443,7 +443,7 @@
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Dus waarom, vraag ik me af,
 	waarom moeten we hem in naam van
-	zijn genezing, hem pijnlijk terugslepen
+	zijn genezing pijnlijk terugslepen
 	in onze werkelijkheid?
 
 Er is nog iets bijgeschreven.
@@ -459,7 +459,7 @@ Er is nog iets bijgeschreven.
 	zo'n beetje alles wat ze kunnen
 	uitdrukken met 4 cijfers.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Hoe dan ook, moet de deurcode naar 
+<CENTER-PARAGRAPH><COLOR-BLUE>Hoe dan ook, moet de deurcode naar
 	de patiëntenvleugel echt zo vaak
 	worden veranderd?<SEPARATORB>
 ---------------
@@ -488,8 +488,10 @@ Er is nog iets bijgeschreven.
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>9 mei
 	  Regen.
-	  Ik heb de hele dag uit het raam gestaard.
-	  Het is vredig hier en heb niets te doen.
+	  Ik heb de hele dag uit het raam
+	  gestaard.
+	  Het is vredig hier en ik heb
+	  niets te doen.
 	  Mag nog steeds niet naar buiten.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>10 mei
@@ -503,12 +505,12 @@ Er is nog iets bijgeschreven.
 <CENTER-PARAGRAPH><COLOR-BLUE>11 mei
 	  Alweer regen.
 	  De medicijnen maakten me misselijk.
-	  Als ik me alleen beter voel wanneer 
+	  Als ik me alleen beter voel wanneer
 	  ik gedrogeerd ben, wie ben ik dan?
 
 <CENTER-PARAGRAPH><COLOR-BLUE>12 mei
 	  Regen, zoals gewoonlijk.
-	  Ik wil niemand nog meer tot last zijn, 
+	  Ik wil niemand nog meer tot last zijn,
 	  maar ik ben hoe dan ook een last.
 	  Is het echt een zonde om te vluchten,
 	  in plaats van te vechten?
@@ -516,7 +518,7 @@ Er is nog iets bijgeschreven.
 <CENTER-PARAGRAPH><COLOR-BLUE>  Sommigen zeggen van wel,
 	  maar zij hoeven niet in mijn
 	  schoenen te staan.
-	  Het is misschien egoïstisch, 
+	  Het is misschien egoïstisch,
 	  maar het is wat ik wil.
 	  Het is gewoon zo zwaar.
 	  Het is gewoon te zwaar....
@@ -525,7 +527,7 @@ Er is nog iets bijgeschreven.
 	  Het is opgeklaard.
 	  De dokters hebben me verteld dat ik
 	  ontslagen ben - dat ik naar huis mag.
-	  Ik <LONG-LINE-PATIENTS-DIARY><SEPARATORB>
+	  Ik<LONG-LINE-PATIENTS-DIARY><SEPARATORB>
 ---------------
 <CENTER-PER-LINE><COLOR-BLUE><GLOBALYOFFSET-TERNNUMBERS>Draaj draaj draaj de nummurs
 	liever niet vergeeten
@@ -549,11 +551,11 @@ Er is nog iets bijgeschreven.
 	maar mij redt ze
 	ze is een engel.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb de museum sleutol 
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb de museum sleutol
 	van de direktur. Ik heb het agter de
 	bidddende vrou ferstopt tijdens ons
 	uitje. Ik heb het aleen gepakt
-	maar niet gestoolen. 
+	maar niet gestoolen.
 	Ik ben geen diev.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>"Landschap aan het water"
@@ -945,7 +947,7 @@ Er zijn veel pagina's uitgescheurd.
 ---------------
 <COLOR-BLUE>Vrouw in Vlucht<SEPARATORB>
 ---------------
-<COLOR-BLUE>436 Mensen bij een Recital<SEPARATORB>
+<COLOR-BLUE>436 Mensen bij een Voorstelling<SEPARATORB>
 ---------------
 <CENTER-PER-LINE>Kaart gevonden op de bar
 ---------------

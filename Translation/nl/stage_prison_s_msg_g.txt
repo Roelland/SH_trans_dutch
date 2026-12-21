@@ -32,7 +32,7 @@ De tralies zitten stevig dicht.
 ---------------
 <COLOR-BLUE>Brandende Man<SEPARATORB>
 ---------------
-<COLOR-BLUE>436 Mensen bij een Recital<SEPARATORB>
+<COLOR-BLUE>436 Mensen bij een Voorstelling<SEPARATORB>
 ---------------
 <COLOR-BLUE>Vrouw in Vlucht<SEPARATORB>
 ---------------
