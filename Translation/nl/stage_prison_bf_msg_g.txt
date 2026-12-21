@@ -9,12 +9,12 @@ Er zit een gat in de vloer.
 
 Hoe diep zou het zijn?
 
-Ga je naar beneden?<SELECT-YES-OR-NO>
+Daal je af?<SELECT-YES-OR-NO>
 ---------------
 Nog een gat... Moet ik daar echt
-	doorheen springen?
+	in springen?
 
-Ga je naar beneden?<SELECT-YES-OR-NO>
+Daal je af?<SELECT-YES-OR-NO>
 ---------------
 Het slot is kapot.
 	Ik krijg het niet open.

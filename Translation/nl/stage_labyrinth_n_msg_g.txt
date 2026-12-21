@@ -297,4 +297,4 @@ Ik wil het niet, maar ik zal haar
 Het papier dat het gezicht van het
 	lijk bedekte, ligt hier.<SEPARATORB>
 ---------------
-Ga je naar beneden?<SELECT-YES-OR-NO>
+Daal je af?<SELECT-YES-OR-NO>

@@ -25,7 +25,7 @@ Het is pikzwart achter deze deur.
 Ik kan niet zeggen hoe ver
 	de duisternis zich uitstrekt.
 
-Ga je naar beneden?<SELECT-YES-OR-NO>
+Daal je af?<SELECT-YES-OR-NO>
 ---------------
 Ik heb de <COLOR-GREEN>sleutel met spiraaltekst<COLOR-WHITE>.<SEPARATORB>
 ---------------
