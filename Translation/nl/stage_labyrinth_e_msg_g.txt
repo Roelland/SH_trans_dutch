@@ -29,9 +29,8 @@
 ---------------
 Er ligt een krant op de grond.
 
-Hij zit onder iets wat
-	op bloed lijkt en is
-	deels onleesbaar.<SEPARATORB>
+Er zit iets op wat op bloed lijkt.
+	Een deel is onleesbaar.<SEPARATORB>
 ---------------
 Het wezen is dood.<SEPARATORB>
 ---------------
@@ -43,12 +42,12 @@ Angela! Rustig!
 ---------------
 Commandeer me niet!
 ---------------
-Ik probeer je niet te commanderen.
+Dat doe ik ook niet.
 ---------------
 Wat wil je dan?
 ---------------
-O, ik snap het. Je probeert
-	aardig tegen me te zijn, hè?
+O, ik snap het.
+	Je probeert aardig te doen, hè?
 ---------------
 Ik weet wat je van plan bent.
 	Het is altijd hetzelfde.
@@ -60,12 +59,10 @@ Nee, dat is helemaal niet waar.
 Je hoeft niet te liegen.
 	Zeg het maar gewoon.
 ---------------
-Of je kunt me gewoon dwingen.
-	Me in elkaar slaan, zoals hij
-	altijd deed.
+Of dwing me gewoon.
+	Sla me in elkaar, zoals hij deed.
 ---------------
-Je denkt toch alleen
-	maar aan jezelf.
+Je denkt toch alleen aan jezelf.
 ---------------
 Jij walgelijk varken.
 ---------------
@@ -73,10 +70,9 @@ Angela...
 ---------------
 Raak me niet aan!!
 ---------------
-Je maakt me ziek!
+Ik word ziek van je!
 ---------------
-Je zei dat je vrouw Mary dood was,
-	toch?
+Je vrouw Mary was toch dood?
 ---------------
 Ja, ze was ziek...
 ---------------
@@ -84,24 +80,22 @@ Leugenaar!
 ---------------
 Ik weet alles van jou...
 ---------------
-Je wilde haar niet meer
-	om je heen hebben. Je had vast
-	iemand anders gevonden.
+Je wilde van haar af.
+	Je had vast een ander.
 ---------------
 Dat is belachelijk... Ik heb nooit...
 ---------------
 Ik kan niet zomaar weglopen
 	en haar achterlaten.<SEPARATORB>
 ---------------
-Zelfs als ik nu terugga,
-	waar moet ik dan heen?
+Waar moet ik heen
+	als ik nu terugga?
 
-Er is geen weg terug en
-	nergens om naartoe te vluchten.<SEPARATORB>
+Er is geen weg terug.
+	Ik kan nergens naartoe.<SEPARATORB>
 ---------------
-Er liggen overal kranten op de
-	muren en de vloer. Er lijkt niets
-	interessants bij te zitten.
+Overal liggen en hangen kranten.
+	Er staat niets interessants in.
 
-Maar deze heeft de datum van vandaag...
+Maar deze is van vandaag...
 	Dat is vreemd.<SEPARATORB>
