@@ -1,7 +1,7 @@
 ﻿--------------- strings=61 language=german
 ---------------
-Ik druk op de knop, maar er
-	gebeurt niets.<SEPARATORB>
+Ik druk op de knop.
+	Er gebeurt niets.<SEPARATORB>
 ---------------
 Er staat hier een videorecorder.
 	Die kan ik volgens mij gebruiken.<SEPARATORB>

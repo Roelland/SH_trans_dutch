@@ -6,8 +6,8 @@ Er staat hier een videorecorder.
 Ik heb een videoband uit de
 	videorecorder gehaald.<SEPARATORB>
 ---------------
-Ik druk op de knop, maar er
-	gebeurt niets.<SEPARATORB>
+Ik druk op de knop.
+	Er gebeurt niets.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>hondensleutel<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------

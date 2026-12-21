@@ -46,8 +46,8 @@ Er hangt een schilderij van een vrouw
 Vreemd genoeg steekt een echte hand
 	van het schilderij naar buiten.<SEPARATORB>
 ---------------
-Ik druk op de knop, maar er
-	gebeurt niets.<SEPARATORB>
+Ik druk op de knop.
+	Er gebeurt niets.<SEPARATORB>
 ---------------
 Er ligt een papiertje op het bed.
 

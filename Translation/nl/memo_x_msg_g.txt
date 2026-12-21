@@ -810,9 +810,9 @@ Er zijn veel pagina's uitgescheurd.
 	een schande voor ons allen.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Dhr. James Sunderland,
-	De videoband die u hier vergeten bent
-	wordt bewaard op het kantoor op
-	de begane grond.<SEPARATORB>
+	De videoband die u hier
+	vergeten bent, wordt bewaard
+	op het kantoor op de begane grond.<SEPARATORB>
 ---------------
 <COLOR-BLUE>"Een mistige dag,
 	 overblijfselen van het Oordeel"<SEPARATORB>
