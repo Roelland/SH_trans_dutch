@@ -53,6 +53,7 @@ Wat er per update aan de Nederlandse vertaling is veranderd. **Ben je het ergens
 | Gevangenis (*There are magazines here. Nothing of particular interest.*) | `stage_prison_s_msg_g` | Er liggen tijdschriften. Niets bijzonders. | Tijdschriften. Niets bijzonders. | Korter |
 | Gevangenis (*Books are scattered all over the bed and floor.*) | `stage_prison_s_msg_g` | Er liggen overal boeken op het bed en de vloer. | Overal boeken, op het bed en de vloer. | Korter |
 | Gevangenis (*I guess I shouldn't worry about these too much.*) | `stage_prison_s_msg_g` | Ik moet me daar maar niet te veel zorgen om maken. | Daar denk ik liever niet over na. | Korter |
+| Gevangenis: tabletten plaatsen, de boeken op het bed en een boektitel | `stage_prison_s_msg_g` | Lange regel met een heel korte regel eronder | Regels beter verdeeld, zelfde tekst | Leest rustiger |
 | Kleine meldingen gelijkgemaakt: papier op bed, prikbord, "niets interessants" | o.a. `stage_hospital_2f_b_msg_g`, `stage_hospital_1f_f_msg_g` | Er ligt een stuk papier op het bed. / …eigenlijk niets interessants. / Niets interessants hier. | Er ligt een papiertje op het bed. / …niets interessants. / Niets interessants. | Zelfde tekst op elke plek |
 | Overal: antwoordknoppen bij een vraag (*Yes.* / *No.*), ook in de opties en bij de start van Geboren Uit Een Wens | `common_msg_g`, `option_msg_g`, `stage_x_heaven_msg_g` | Ja. / Nee. | Ja / Nee | Een keuzeknop heeft geen punt nodig |
 

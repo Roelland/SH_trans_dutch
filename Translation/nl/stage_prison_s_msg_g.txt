@@ -14,14 +14,14 @@ Onder de gravure zitten drie
 Ik heb de <COLOR-GREEN>tablet van
 	"De Onderdrukker"<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>tablet van "De Onderdrukker"<COLOR-WHITE>
-	erin gezet.<SEPARATORB>
+Ik heb de <COLOR-GREEN>tablet van
+	"De Onderdrukker"<COLOR-WHITE> erin gezet.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>tablet van "Gulzig Varken"<COLOR-WHITE>
-	erin gezet.<SEPARATORB>
+Ik heb de <COLOR-GREEN>tablet van
+	"Gulzig Varken"<COLOR-WHITE> erin gezet.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>tablet van "De Verleidster"<COLOR-WHITE>
-	erin gezet.<SEPARATORB>
+Ik heb de <COLOR-GREEN>tablet van
+	"De Verleidster"<COLOR-WHITE> erin gezet.<SEPARATORB>
 ---------------
 Ik heb een <COLOR-GREEN>hoefijzer<COLOR-WHITE>.<SEPARATORB>
 ---------------
@@ -43,8 +43,8 @@ Er liggen kleren met bloedvlekken.<SEPARATORB>
 Tijdschriften.
 	Niets bijzonders.<SEPARATORB>
 ---------------
-Overal boeken, op het bed
-	en de vloer.
+Overal boeken,
+	op het bed en de vloer.
 
 <COLOR-BLUE>"Zwarte Magie uit de Afgrond"
 	"Opstanding van de Doden"
@@ -54,15 +54,15 @@ Overal boeken, op het bed
 
 Daar denk ik liever niet over na.<SEPARATORB>
 ---------------
-Overal boeken, op het bed
-	en de vloer.
+Overal boeken,
+	op het bed en de vloer.
 
 <COLOR-BLUE>"Over Offers en de Kunst van
 	 het Oproepen van Demonen"
 	"Boek van de Ziener"
 
 <COLOR-BLUE>"Het Feestmaal van de Succubi"
-	"De Gevallen Engelen van Genade
-	 en Gunst"
+	"De Gevallen Engelen
+	 van Genade en Gunst"
 
 Daar denk ik liever niet over na.<SEPARATORB>
