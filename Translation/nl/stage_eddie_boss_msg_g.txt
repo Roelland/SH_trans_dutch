@@ -1,39 +1,37 @@
 ﻿--------------- strings=46 language=german
 ---------------
-De deur wil niet open!<SEPARATORB>
+De deur gaat niet open!<SEPARATORB>
 ---------------
-Eddie! Wat ben je aan het doen!?
+Eddie! Wat doe je!?
 ---------------
 Wat denk je zelf?
 ---------------
 Hij moest mij altijd hebben.
 ---------------
 "Jij dik, walgelijk stuk stront!
-	Je maakt me ziek!"
+	Ik word ziek van je!"
 ---------------
 "Vetzak, je bent zonde
 	van de zuurstof!"
 ---------------
-"Je bent zo lelijk, zelfs
-	je moeder houdt niet van je!"
+"Zo lelijk dat zelfs je moeder
+	niet van je houdt!"
 ---------------
 Nou, misschien had hij gelijk.
 ---------------
-Misschien ben ik niets anders dan 
+Misschien ben ik ook wel
 	een dik, walgelijk stuk stront.
 ---------------
-Maar... weet je wat?
-	Ook al ben je slim,
-	dom, lelijk, mooi...
+Maar weet je wat?
+	Slim, dom, lelijk, mooi...
 ---------------
-Als je dood bent is iedereen gelijk!
+Dood is iedereen gelijk!
 ---------------
 En een lijk kan niet lachen.
 ---------------
-Van nu af aan, 
-	als iemand mij uitlacht,
+En wie me vanaf nu uitlacht,
 ---------------
-dan vermoord ik ze! Zomaar.
+die maak ik af! Zo simpel.
 ---------------
 Eddie, ben je gek geworden?
 ---------------
@@ -41,50 +39,46 @@ Ik wist het. Jij ook...
 ---------------
 Je bent net als zij, James.
 ---------------
-Hé, ik bedoelde er niets mee...
+Hé, zo bedoelde ik het niet...
 ---------------
-Doe geen moeite. Ik begrijp het.
+Laat maar. Ik snap het al.
 ---------------
-Je hebt me de hele 
-	tijd al uitgelachen, nietwaar?
+Je lachte me al die tijd uit, hè?
 ---------------
-Sinds onze eerste ontmoeting.
+Al vanaf het begin.
 ---------------
 Ik vermoord je, James!
 ---------------
-Weet je wat dat met je doet,
-	James?
+Weet je wat dat met je doet, James?
 ---------------
-Als je wordt gehaat, gepest...
+Als je wordt gehaat, gepest,
 ---------------
-...bespuugd, alleen om hoe je er uitziet?
+bespuugd, om hoe je eruitziet?
 ---------------
-Als je wordt uitgelachen
-	je hele verdomde leven?
+Als ze je uitlachen,
+	je hele verdomde leven lang?
 ---------------
-Daarom ben ik weggelopen, nadat
-	ik de hond had gedood.
+Daarom vluchtte ik,
+	nadat ik de hond had gedood.
 ---------------
-Ik rende weg als een bang, klein meisje.
+Als een bang klein meisje.
 ---------------
 Ja, ik heb die hond gedood.
 	Dat was leuk.
 ---------------
-Hij probeerde zijn eigen ingewanden
-	eruit te kauwen! Uiteindelijk ging hij
-	opgerold als een bal dood.
+Hij vrat aan zijn eigen darmen!
+	Toen ging hij dood,
+	opgerold in een balletje.
 ---------------
 Toen kwam "hij" achter me aan.
-	Ik schoot hem ook. Recht in zijn been.
+	Hem schoot ik ook. Recht in z'n been.
 ---------------
 Hij huilde harder dan de hond!
 ---------------
-Hij gaat het moeilijk krijgen met
-	football spelen, met wat er van
-	die knie over is.
+Met wat er over is van die knie
+	kan hij football wel vergeten!
 ---------------
-Denk je dat het oké is
-	om mensen te vermoorden?
+Vind je moorden normaal?
 ---------------
 Je hebt hulp nodig, Eddie!
 ---------------
@@ -93,11 +87,11 @@ Doe niet zo heilig, James.
 Deze stad heeft jou ook geroepen.
 ---------------
 Jij en ik zijn hetzelfde.
-	We zijn niet zoals andere mensen.
+	Wij zijn anders dan de rest.
 ---------------
-Weet je dat dan niet?
+Wist je dat niet?
 ---------------
-Laten we feesten!
+Let's party!
 ---------------
 Eddie?
 ---------------
@@ -108,7 +102,7 @@ Ik... ik heb een...
 ---------------
 Een mens...
 ---------------
-Mary... Ben je echt drie jaar
-	geleden gestorven?
+Mary... Ben je echt
+	drie jaar geleden gestorven?
 ---------------
 Eddie...
