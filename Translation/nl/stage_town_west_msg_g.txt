@@ -2,17 +2,16 @@
 ---------------
 Wat is er met dat meisje gebeurd?
 
-Redt ze het echt in haar eentje
+Redt ze het wel alleen
 	in een stad als deze?<SEPARATORB>
 ---------------
 De grond is hier wat hoger.
 
-Zou er iets onder
-	liggen?
+Zou hier iets onder liggen?
 
 Ga je graven?<SELECT-YES-OR-NO>
 ---------------
-Een metalen kistje was begraven.
+Er lag een metalen kistje begraven.
 
 Het kistje zit dicht met bouten.
 	Ik krijg het deksel niet open.<SEPARATORB>
@@ -39,15 +38,15 @@ Er zat een sleutel in het kistje.<SEPARATORB>
 	die aan een ziekte stierven en nu
 	rusten onder het meer.<SEPARATORB>
 ---------------
-Er staat iets op geschreven, maar
-	het is onleesbaar omdat het
-	oppervlak is weggesleten.<SEPARATORB>
+Er staat iets op geschreven,
+	maar het is onleesbaar.
+	Het oppervlak is weggesleten.<SEPARATORB>
 ---------------
-Er hangt een oud, stevig uitziend
-	hangslot aan.<SEPARATORB>
+Er hangt een oud,
+	stevig hangslot aan.<SEPARATORB>
 ---------------
-Ik heb het <COLOR-GREEN>boek "Verloren
-	Herinneringen"<COLOR-WHITE>.<SEPARATORB>
+Ik heb het <COLOR-GREEN>boek
+	"Verloren Herinneringen"<COLOR-WHITE>.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>De naam komt van de legende van
 	het volk van wie het land werd
@@ -82,18 +81,17 @@ Ik heb het <COLOR-GREEN>boek "Verloren
 Jij!
 ---------------
 Jij was het, hè?
-	Jij bent degene die op
-	mijn hand trapte.
+	Jij trapte op mijn hand.
 ---------------
 Ik weet het niet...
 ---------------
 Misschien wel...
 ---------------
-Wat doet een klein meisje als jij
+Wat doet zo'n klein meisje
 	hier eigenlijk?
 ---------------
 Hè?
-	Ben je soms blind of zo?
+	Ben je soms blind?
 ---------------
 Wat is dat voor brief?
 ---------------
@@ -103,7 +101,7 @@ Jij hield toch niet van Mary!
 ---------------
 Wacht!
 ---------------
-Hoe weet jij hoe Mary heet!?
+Hoe ken jij Mary's naam!?
 ---------------
 Mary?
 ---------------
@@ -118,13 +116,12 @@ Ongelooflijk...
 Je zou haar tweelingzus kunnen zijn.
 	Je gezicht, je stem...
 ---------------
-Alleen je haar en je kleren zijn
-	anders.
+Alleen je haar en je kleren
+	zijn anders.
 ---------------
 Mijn naam... is Maria.
 ---------------
-Ik zie er toch niet uit als
-	een geest?
+Zie ik eruit als een geest?
 ---------------
 Zie je? Voel je hoe warm ik ben?
 ---------------
@@ -149,15 +146,14 @@ Maar ik kreeg een brief van haar!
 ---------------
 En dat is hier?
 ---------------
-Goed, ik heb haar niet gezien.
+Nou, ik heb haar niet gezien.
 ---------------
 Is dit je enige "speciale plek"?
 ---------------
-Nou, het hotel ook,
-	denk ik.
+Nou, het hotel ook, denk ik.
 ---------------
 Dat aan het meer?
-	Is het er nog is...
+	Zou het er nog zijn...
 ---------------
 Het Lakeview Hotel?
 	Ja, dat is er nog.
@@ -171,11 +167,11 @@ Word niet zo boos.
 	Ik maakte maar een grapje.
 ---------------
 Het is niet die kant op.
-	Het is deze kant.
+	Het is deze kant op.
 ---------------
 Ga je mee?
 ---------------
-Wilde je hier achterlaten?
+Wilde je me hier achterlaten?
 ---------------
 Nee, maar...
 ---------------
@@ -187,7 +183,7 @@ Ik ben hier helemaal alleen.
 	Alle anderen zijn weg...
 ---------------
 Ik lijk op Mary, hè?
-	Je hield toch van d'r, toch?
+	Je hield toch van haar?
 ---------------
 Of misschien haatte je haar...
 ---------------
@@ -199,20 +195,19 @@ Ja, prima.
 ---------------
 Ik wacht hier. Ik haat bowlen.
 ---------------
-Ik ben hier niet om te spelen,
-	weet je?
+Ik ben hier niet om te spelen, hoor.
 ---------------
 Kom snel terug, oké?
 ---------------
-Rende hier een klein meisje
-	naar buiten?
+Zag je een klein meisje
+	naar buiten rennen?
 ---------------
 Ja, ze was te snel voor me!
 ---------------
 Ga je niet achter haar aan?
 ---------------
 Het hotel is niet deze kant op.
-	Is dat goed?
+	Maakt dat niet uit?
 ---------------
 Waar ga je heen?
 ---------------
@@ -227,16 +222,16 @@ Ik heb de <COLOR-GREEN>moersleutel<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>oude bronzen sleutel<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>oude bronzen sleutel<COLOR-WHITE>
-	gebruikt.<SEPARATORB>
+Ik heb de <COLOR-GREEN>oude
+	bronzen sleutel<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
 Daar!
 ---------------
-Ik heb de <COLOR-GREEN>hondensleutel<COLOR-WHITE> uit
-	het hondenhok gehaald.<SEPARATORB>
+Ik heb de <COLOR-GREEN>hondensleutel<COLOR-WHITE>
+	uit het hondenhok gehaald.<SEPARATORB>
 ---------------
 Hier valt niets meer te doen.
-	Dan zoek ik maar weer verder naar Mary.<SEPARATORB>
+	Dan ga ik Mary weer zoeken.<SEPARATORB>
 ---------------
 Heb je Mary weer vermoord?
 ---------------
@@ -256,7 +251,7 @@ Ik wil jou...
 ---------------
 Weet je het zeker?
 ---------------
-Kom op. Laten we hier weggaan.
+Kom, we gaan hier weg.
 ---------------
 En Mary dan?
 ---------------
@@ -264,18 +259,16 @@ Het is goed,
 	ik heb jou.
 ---------------
 Ik moet Laura achterna.
-	Ik kan haar niet zomaar alleen laten.
+	Ze kan niet alleen blijven.
 
-Misschien kan zij me ook
-	iets over Mary vertellen.<SEPARATORB>
+En misschien weet zij
+	iets over Mary.<SEPARATORB>
 ---------------
-Gewoon een normale muur.
-	De graffiti ziet eruit alsof een
-	kind het heeft gemaakt.<SEPARATORB>
+Gewoon een muur.
+	De graffiti lijkt van een kind.<SEPARATORB>
 ---------------
-Gewoon normaal afval.
-	Het heeft geen zin om
-	hierin te gaan graaien.<SEPARATORB>
+Gewoon afval.
+	Hierin graaien heeft geen zin.<SEPARATORB>
 ---------------
 <COLOR-BLUE>Rosewater Park<SEPARATORB>
 ---------------
@@ -288,10 +281,9 @@ Er ligt hier een kaart.<SEPARATORB>
 Maria is dood.
 	Ik kon haar niet beschermen.
 ---------------
-En Laura is ergens heen gerend.
+En Laura is weggerend.
 ---------------
-Weer eens
-	kon ik niets doen om te helpen.
+Weer kon ik niets doen.
 ---------------
 Mary...
 	Wat moet ik doen?
@@ -302,13 +294,12 @@ Wacht je... echt ergens
 Of is dit jouw manier om...
 ---------------
 Ik ga Mary vinden.
-	Het is het enige
-	waar ik nog op kan hopen.
+	Zij is mijn laatste hoop.
 ---------------
 <COLOR-BLUE>Historisch Genootschap Silent Hill<SEPARATORB>
 ---------------
 Deze brug is verwoest.
-	Vanaf hier kom ik niet bij het hotel.<SEPARATORB>
+	Zo kom ik niet bij het hotel.<SEPARATORB>
 ---------------
 <COLOR-BLUE>Heaven's Night<SEPARATORB>
 ---------------
@@ -319,8 +310,8 @@ Deze brug is verwoest.
 Boten naar Lakeside Amusement Park
 	en het Lakeview Hotel.<SEPARATORB>
 ---------------
-Ik heb het op mijn eigen kaart
-	gekopieerd.<SEPARATORB>
+Ik heb het op mijn
+	eigen kaart overgetekend.<SEPARATORB>
 ---------------
 Dit is het park!
 ---------------

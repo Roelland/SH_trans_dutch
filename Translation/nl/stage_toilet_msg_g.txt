@@ -25,7 +25,7 @@ Er ligt hier een kaart.<SEPARATORB>
 Wat is dat symbool aan het eind van
 	Martin Street?<SEPARATORB>
 ---------------
-Ik heb het op mijn eigen kaart
-	gekopieerd.<SEPARATORB>
+Ik heb het op mijn
+	eigen kaart overgetekend.<SEPARATORB>
 ---------------
 Ik heb een <COLOR-GREEN>blauwe edelsteen<COLOR-WHITE>.<SEPARATORB>

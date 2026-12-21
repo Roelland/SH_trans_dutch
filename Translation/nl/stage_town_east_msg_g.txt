@@ -1,24 +1,23 @@
 ﻿--------------- strings=34 language=german
 ---------------
-Er is geen reden om terug te gaan.
+Teruggaan heeft geen zin.
 	Ik ga Mary zoeken...<SEPARATORB>
 ---------------
 De weg is versperd.
-	Langs deze kant kan ik niet verder.
+	Ik kan hier niet verder.
 
 Zo kom ik niet bij het park.
 	Ik moet een andere weg zoeken.<SEPARATORB>
 ---------------
-Er is een stuk van de weg
-	ingestort. Zo kan ik niet verder.
+De weg is hier ingestort.
+	Ik kan niet verder.
 
 Zo kom ik niet bij het park.
 	Ik moet een andere weg zoeken.<SEPARATORB>
 ---------------
-Dood... Zou het dat wezen
-	geweest zijn?
+Dood... Heeft dat wezen dit gedaan?
 
-Wat is er aan de hand in deze stad?<SEPARATORB>
+Wat gebeurt er in deze stad?<SEPARATORB>
 ---------------
 Er staat iets op geschreven.
 
@@ -63,13 +62,13 @@ Jammer dat ik het niet goed kan lezen,
 ---------------
 Ik kan nu niet vluchten.
 
-Het is gevaarlijk om dit monster
-	mijn rug toe te keren.<SEPARATORB>
+Ik kan dit monster beter
+	niet de rug toekeren.<SEPARATORB>
 ---------------
 Oh...
 ---------------
 Is het dood?
-	Wat is het in godsnaam?
+	Wat is dit in godsnaam?
 ---------------
 Het is geen mens...
 ---------------
@@ -88,58 +87,50 @@ Jam.......
 ---------------
 Wat is...
 ---------------
-Ik kan het maar beter meenemen.
+Ik neem het toch maar mee.
 	Misschien heb ik het nodig.
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van het
-	appartementshek<COLOR-WHITE>.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel
+	van het appartementshek<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van het
-	appartementshek<COLOR-WHITE> gebruikt.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel
+	van het appartementshek<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Ik ga alles opschrijven wat ik tot
-	nu toe heb geleerd. Misschien zal
-	dat jou op de een of andere manier
-	helpen.
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik schrijf alles op wat ik weet.
+	Misschien heb je er iets aan.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Als je dit leest,
-	betekent het waarschijnlijk dat ik
-	al dood ben.<SEPARATORB>
+	ben ik waarschijnlijk al dood.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Ik zag die demonen. Ze waren er,
 	dat weet ik zeker. Maar mijn vriend
-	zegt dat hij niets heeft gezien.
-	Als dat waar is, betekent dit dan
-	dat wat ik zag een illusie was?
+	zegt dat hij niets zag.
+	Was het dan een illusie?
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Maar of die demon die mensen at nu
-	echt was, of slechts een soort
-	hallucinatie die mijn geest heeft
-	verzonnen: één ding weet ik zeker,
-	ik ben alle hoop voorbij.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Of die demon nu echt mensen at,
+	of alleen in mijn hoofd bestond,
+	één ding weet ik zeker:
+	Voor mij is er geen hoop meer.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Het lijkt erop dat ze worden
-	aangetrokken door licht. Daarom zijn
-	mensen die licht nodig hebben hun
-	natuurlijke prooi. Ze reageren ook
-	sterk op geluid.
+<CENTER-PARAGRAPH><COLOR-BLUE>Licht lijkt ze aan te trekken.
+	Daarom zijn mensen, die licht
+	nodig hebben, hun natuurlijke prooi.
+	Ze reageren ook sterk op geluid.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Als je wilt blijven leven, kun je
-	beter gewoon in het donker gaan
-	zitten en stil blijven. Maar zelfs
-	dat zal je waarschijnlijk niet
-	redden.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Wil je blijven leven?
+	Blijf dan stil in het donker zitten.
+	Maar ook dat zal je
+	waarschijnlijk niet redden.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Als je ze wilt bevechten, is het
-	belangrijkste dat je rustig blijft.
-	Het is gevaarlijk om een wapen af
-	te vuren als je gek bent van angst.
+<CENTER-PARAGRAPH><COLOR-BLUE>Als je tegen ze wilt vechten,
+	blijf dan vooral rustig.
+	Schieten is gevaarlijk
+	als je gek bent van angst.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Richt goed en haal dan de trekker
-	over. En vergeet niet ze af te
-	maken. Ik denk dat je de meeste van
-	die wezens kunt doden, ook al zijn
-	ze taaier dan mensen.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Richt goed en haal de trekker over.
+	En vergeet niet ze af te maken.
+	De meeste kun je wel doden,
+	al zijn ze taaier dan mensen.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Ren weg.<SEPARATORB>
 ---------------
@@ -149,8 +140,8 @@ Ik heb de <COLOR-GREEN>sleutel van het
 ---------------
 Er ligt een notitieblok op de grond.<SEPARATORB>
 ---------------
-Er ligt een gescheurde notitiepagina
-	op de grond.<SEPARATORB>
+Er ligt een gescheurd
+	blaadje op de grond.<SEPARATORB>
 ---------------
 Zijn dat... bloedsporen!?
 ---------------
