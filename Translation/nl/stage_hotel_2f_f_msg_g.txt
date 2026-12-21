@@ -21,18 +21,18 @@ Wat is dit?
 
 <COLOR-BLUE>Maximale belasting: één persoon<SEPARATORB>
 ---------------
-De plank is leeg.<SEPARATORB>
+De kast is leeg.<SEPARATORB>
 ---------------
-De plank is leeg.
+De kast is leeg.
 
 Ik zou mijn spullen hier kunnen
 	opbergen.
 
-Leg je een voorwerp op de plank?<SELECT-YES-OR-NO>
+Berg je een voorwerp op?<SELECT-YES-OR-NO>
 ---------------
-Ik heb <VARIABLE-01> op de plank gelegd.<SEPARATORB>
+Ik heb <VARIABLE-01> in de kast gelegd.<SEPARATORB>
 ---------------
-Pak je alles van de plank?<SELECT-YES-OR-NO>
+Pak je alles uit de kast?<SELECT-YES-OR-NO>
 ---------------
 Ik heb de <COLOR-GREEN>"Assepoester"-muziekdoos<COLOR-WHITE>.<SEPARATORB>
 ---------------
@@ -98,4 +98,4 @@ De doos is leeg.<SEPARATORB>
 Ik zou mijn spullen hier kunnen
 	opbergen.
 
-Leg je een voorwerp op de plank?<SELECT-YES-OR-NO>
+Berg je een voorwerp op?<SELECT-YES-OR-NO>

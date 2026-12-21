@@ -4,6 +4,40 @@ Wat er per update aan de Nederlandse vertaling is veranderd. **Ben je het ergens
 
 ---
 
+## Update 3 (in bewerking)
+
+| Waar in het spel | Bestand | Was | Wordt | Waarom |
+|---|---|---|---|---|
+| Inventarismenu: alle acties en koppen in het enkelvoud | `item_x_msg_g` | Herladen, Volume aanpassen, Afleggen, Combineren, Op de plank leggen, Notities, Acties, Opties | Herlaad, Pas volume aan, Leg af, Combineer, Berg op, Notitie, Actie, Optie | Zelfde vorm als Gebruik en Onderzoek; korter in het menu |
+| Hotel, opbergkast bij de personeelslift (*Put on shelf*, *The shelf is empty.*, *I put … on the shelf.*) | `item_x_msg_g`, `stage_hotel_2f_f_msg_g` | De plank is leeg. / Leg je een voorwerp op de plank? / Ik heb … op de plank gelegd. / Pak je alles van de plank? | De kast is leeg. / Berg je een voorwerp op? / Ik heb … in de kast gelegd. / Pak je alles uit de kast? | Het is een metalen kast, geen plank |
+| Overal: antwoordknoppen bij een vraag (*Yes.* / *No.*), ook in de opties en bij de start van Geboren Uit Een Wens | `common_msg_g`, `option_msg_g`, `stage_x_heaven_msg_g` | Ja. / Nee. | Ja / Nee | Een keuzeknop heeft geen punt nodig |
+
+---
+
+## Update 2 — ziekenhuis, stad en Historisch Genootschap (08-12-2026)
+
+| Waar in het spel | Bestand | Was | Wordt | Waarom |
+|---|---|---|---|---|
+| Appartementen, gat in de muur en de klok (*Will you investigate?* / *Will you push the clock?*) | `stage_apart_e2f_msg_g` | Wil je het onderzoeken? / Wil je de klok duwen? | Onderzoek je het? / Duw je de klok? | Zelfde vraagvorm als in de rest van het spel |
+| Stad, brief over de moersleutel (ook in Notities) | `stage_town_east_msg_g`, `memo_x_msg_g` | Om die te openen heb ik een moersleutel nodig. | Om die te openen heb je een moersleutel nodig. | De brief is aan James gericht |
+| Ziekenhuis, tekst over de afgrond (ook in Notities) (*The truth can only be learned by marching forward.*) | `stage_hospital_1fe_b_msg_g`, `memo_x_msg_g` | De waarheid kan alleen worden geleerd door verder te gaan. | De waarheid leer je alleen door voorwaarts te gaan. | Natuurlijker |
+| Ziekenhuis, notitie "Zij is een engel" (ook in Notities) | `stage_hospital_3f_b_msg_g`, `memo_x_msg_g` | Ze is een engel die niemand kent, alleen ik kan de Vrouwe van de Deur zien… | Zij is een engel die niemand kent, alleen ik zie de Vrouwe van de Deur… | Hele notitie herschreven, met per regel één gedachte |
+| Notities: patiëntendossier (Jack Davis, Joseph Barkin, Joshua Lewis) | `memo_x_msg_g` | o.a. paranoïde wanen; Uiterste voorzichtigheid geboden. | o.a. paranoïde waanbeelden; Uiterste voorzichtigheid is gepast. | Woordkeuze van de dossiers herzien |
+| Notities: doktersdagboek over "de andere kant" | `memo_x_msg_g` | o.a. Maar soms moet ik mezelf deze vraag stellen. | o.a. Maar toch stel ik mezelf deze vraag. | Zinnen korter en natuurlijker |
+| Notities: de twee teksten over de kist (*i know it…*) | `memo_x_msg_g` | …opvolgen ja, de kist… / …wie ik ben is | …opvolgen ja de kist… / …wie ik ben is... | Past beter bij de verwarde schrijver |
+| Notities: dagboek van het dak (9–13 mei) | `memo_x_msg_g` | o.a. Vredig hier - niets te doen. / Het is zo te zwaar. / …dat ik naar huis moet. | o.a. Het is vredig hier en heb niets te doen. / Het is gewoon zo zwaar. / …dat ik naar huis mag. | Dagboek herzien |
+| Notities: de kinderlijke briefjes (*Tern tern tern*, *Louise*, *the direckters's key*) | `memo_x_msg_g` | Draai draai draai de nummers… / Ik zal voor altijt voor je zorgen. / Ik heb de sleutel van de direkteur… | Draaj draaj draaj de nummurs… / Ik sal voor altijt voor je zorgu. / Ik heb de museum sleutol van de direktur… | Meer spelfouten, zoals in het Engels. Die zijn dus expres! |
+| Ziekenhuis, koelkast (*There's something that looks like a refrigerator.*) | `stage_hospital_2f_b_msg_g` | Er is iets dat lijkt op een koelkast. | Er staat iets wat op een koelkast lijkt. | Natuurlijker |
+| Ziekenhuis, kleedkamer: James prikt zich (*I just pricked myself...*) | `stage_hospital_2f_f_msg_g` | Ik prikte me alleen... | Ik prikte me... | Korter |
+| Ziekenhuis, 2e verdieping: dingen die James bekijkt | `stage_hospital_2f_f_msg_g` | Niets interessants hier. / Er is hier niets wat nuttig lijkt. / Maar het is eigenlijk niets interessants. / Dit is geen moment om naar een stomme poster te kijken. / Daar heb ik nu niets aan. | Niets interessants. / Er is niets wat nuttig is. / Maar het is niets interessants. / Dit is niet het moment om naar een stomme poster te kijken. / Daar heb ik niks aan. | Korter en natuurlijker |
+| Ziekenhuis, papier op het bed | `stage_hospital_3f_b_msg_g` | Er ligt een stuk papier op het bed. / Gewoon wat gekrabbel... Hé, er staat iets op geschreven. | Er ligt een papiertje op het bed. / Gewoon wat krabbeltjes... He, wacht... er staat iets geschreven. | Natuurlijker |
+| Ziekenhuis, schilderij van de vrouw op de deur | `stage_hospital_3f_b_msg_g` | Vreemd genoeg is de hand op het schilderij echt driedimensionaal en steekt hij uit. / Ik heb de koperen ring om de "hand" van de vrouw op het schilderij gedaan. | Vreemd genoeg steekt een echte hand van het schilderij naar buiten. / Ik heb de koperen ring om de "hand" van de vrouw gedaan. | Duidelijker en korter (ook bij de loden ring) |
+| Ziekenhuis, kelder: gesprek met Maria | `stage_hospital_bf_b_msg_g` | O, Maria, jij bent het. / Je klinkt niet echt blij om me te zien. / Het kan je helemaal niets schelen wat er met mij gebeurt, hè? / Ja, maar ze is weggerend. / En om de een of andere reden... | Maria, jij bent het. / Je klinkt niet blij om me te zien. / Het kan je niets schelen wat er met mij gebeurt? / Ja, ze is weggerend. / En om een bepaalde reden... | Directer |
+| Ziekenhuis, radioquiz "Snoep of je leven" | `stage_hospital_bf_b_msg_g` | Bedankt voor het afstemmen! / opgespat bloed / Laat je tranen maar gaan... / kun je maar één weg nemen. | Bedankt voor het luisteren! / bloedspatten / Laat die tranen maar lopen... / Je kunt daar één weg nemen. | Klinkt meer als een radiopresentator |
+| Historisch Genootschap, schilderij van Piramidekop (*Misty day, remains of the Judgment* / *It's him...*) | `stage_society_msg_g`; de titel ook in `memo_x_msg_g` | "Mistige dag, overblijfselen van het Oordeel" Hij is het... | "Een mistige dag, overblijfselen van het Oordeel" Het is... hem. | Natuurlijker |
+
+---
+
 ## Update 1 — aanpassingen na eerste speeltest (29-11-2026)
 
 Het spel is gespeeld tot en met het ziekenhuis. Daarbij zijn de volgende teksten aangepast.

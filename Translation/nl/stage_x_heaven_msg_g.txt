@@ -1,8 +1,8 @@
 ﻿--------------- strings=17 language=german
 ---------------
-Ja.
+Ja
 ---------------
-Nee.
+Nee
 ---------------
 Toen ik wakker werd,
 	was ik helemaal alleen.

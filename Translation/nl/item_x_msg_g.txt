@@ -2,9 +2,9 @@
 ---------------
 Gebruik
 ---------------
-Herladen
+Herlaad
 ---------------
-Volume aanpassen
+Pas volume aan
 ---------------
 Aan/uit
 ---------------
@@ -16,21 +16,21 @@ Onderzoek
 ---------------
 Gebruik
 ---------------
-Afleggen
+Leg af
 ---------------
 Optie
 ---------------
 Kaart
 ---------------
-Notities
+Notitie
 ---------------
 Status
 ---------------
 Uitrusting
 ---------------
-Acties
+Actie
 ---------------
-Combineren
+Combineer
 ---------------
 Ik kan dit hier niet gebruiken.<SEPARATORB>
 ---------------
@@ -38,7 +38,7 @@ Dit alleen heeft geen nut.<SEPARATORB>
 ---------------
 Deze combinatie is niet logisch.<SEPARATORB>
 ---------------
-O<XOFFSET-01>p <XOFFSET-03>d<XOFFSET-01>e <XOFFSET-03>p<XOFFSET-01>l<XOFFSET-01>a<XOFFSET-01>n<XOFFSET-01>k <XOFFSET-03>l<XOFFSET-01>e<XOFFSET-01>g<XOFFSET-01>g<XOFFSET-01>e<XOFFSET-01>n
+B<XOFFSET-01>e<XOFFSET-01>r<XOFFSET-01>g <XOFFSET-03>o<XOFFSET-01>p
 ---------------
 Gezondheidsdrankje(s)
 ---------------
@@ -637,69 +637,69 @@ Zit dit ding zonder batterijen?
 Is dit ding kapot?
 	Er gebeurt niets als ik op de knop druk.
 ---------------
-Ik heb het <COLOR-GREEN>gezondheidsdrankje<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb het <COLOR-GREEN>gezondheidsdrankje<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>EHBO-koffer<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>EHBO-koffer<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>ampul<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>ampul<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb het <COLOR-GREEN>pistool<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb het <COLOR-GREEN>pistool<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>pistoolmunitie<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>pistoolmunitie<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>shotgun<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>shotgun<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>shotgunmunitie<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>shotgunmunitie<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb het <COLOR-GREEN>jachtgeweer<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb het <COLOR-GREEN>jachtgeweer<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>jachtgeweermunitie<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>jachtgeweermunitie<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>hyper-spuitbus<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>hyper-spuitbus<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>houten plank<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>houten plank<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>stalen pijp<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>stalen pijp<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb het <COLOR-GREEN>grote mes<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb het <COLOR-GREEN>grote mes<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>kettingzaag<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>kettingzaag<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>zaklamp<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>zaklamp<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>radio<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>radio<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>foto van Mary<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>foto van Mary<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>brief van Mary<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>brief van Mary<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb <COLOR-GREEN>Laura's brief<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb <COLOR-GREEN>Laura's brief<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb <COLOR-GREEN>Angela's mes<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb <COLOR-GREEN>Angela's mes<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>sleutel van de onderzoekskamer<COLOR-WHITE>
-	op de plank gelegd.<SEPARATORB>
+	in de kast gelegd.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>sleutel van hotelkamer 312<COLOR-WHITE>
-	op de plank gelegd.<SEPARATORB>
+	in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>verdunner<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>verdunner<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>"De Kleine Zeemeermin"-muziekdoos<COLOR-WHITE>
-	op de plank gelegd.<SEPARATORB>
+	in de kast gelegd.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>"Assepoester"-muziekdoos<COLOR-WHITE>
-	op de plank gelegd.<SEPARATORB>
+	in de kast gelegd.<SEPARATORB>
 ---------------
 Ik heb het <COLOR-GREEN>boek "Verloren Herinneringen"<COLOR-WHITE>
-	op de plank gelegd.<SEPARATORB>
+	in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb het <COLOR-GREEN>witte chrisma<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb het <COLOR-GREEN>witte chrisma<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>kelk van obsidiaan<COLOR-WHITE>
-	op de plank gelegd.<SEPARATORB>
+	in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>hondensleutel<COLOR-WHITE> op de plank gelegd.<SEPARATORB>
+Ik heb de <COLOR-GREEN>hondensleutel<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
 ---------------
 Op de achterkant staat een grafsteen.
 ---------------
@@ -730,7 +730,7 @@ Op de achterkant staat een nest met eieren.
 	FIJNE VERJAARDAG!
 	VAN AMY BALDWIN<SEPARATORB>
 ---------------
-Opties
+Optie
 ---------------
 Ik heb de <COLOR-GREEN>blauwe edelsteen<COLOR-WHITE>
-	op de plank gelegd.<SEPARATORB>
+	in de kast gelegd.<SEPARATORB>
