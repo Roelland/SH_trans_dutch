@@ -2,21 +2,21 @@
 ---------------
 Verdomme!
 ---------------
-Ik heb een <COLOR-GREEN>sleutel van de binnenplaats<COLOR-WHITE>.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel
+	van de binnenplaats<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>brandtrapsleutel<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Gewoon een wasmachine.
 	Niets bijzonders.<SEPARATORB>
 ---------------
-De telefoon lijkt niet te werken.<SEPARATORB>
+De telefoon doet het niet.<SEPARATORB>
 ---------------
-Er is niets interessants in
-	de krant of het tijdschrift.<SEPARATORB>
+In de krant en het tijdschrift
+	staat niets interessants.<SEPARATORB>
 ---------------
 Er hangt hier een schilderij.
 	Het lijkt op deze omgeving.<SEPARATORB>
 ---------------
-Er hangt een schilderij
-	aan de muur. Het is een soort
-	vreemd landschap.<SEPARATORB>
+Er hangt hier een schilderij.
+	Het is een vreemd landschap.<SEPARATORB>

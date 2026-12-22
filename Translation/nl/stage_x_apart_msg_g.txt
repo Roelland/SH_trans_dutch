@@ -27,8 +27,8 @@ Er zit een briefje op de deur geplakt.
 	Ben zo terug.
 	Pas op het huis!<SEPARATORB>
 ---------------
-Ik heb een <COLOR-GREEN>plattegrond van het
-	appartementencomplex<COLOR-WHITE>.<SEPARATORB>
+Ik heb een <COLOR-GREEN>plattegrond
+	van het appartementencomplex<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>witte vloeistof<COLOR-WHITE>.<SEPARATORB>
 ---------------
