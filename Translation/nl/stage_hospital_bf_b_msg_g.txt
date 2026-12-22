@@ -2,8 +2,7 @@
 ---------------
 Er zit van alles in de kast gepropt.
 
-Maar er is niets wat
-	nuttig lijkt.<SEPARATORB>
+Maar niets wat nuttig lijkt.<SEPARATORB>
 ---------------
 Er staat hier een kast.
 
@@ -35,8 +34,8 @@ Er ligt een briefje op de grond.
 ---------------
 Ik heb de <COLOR-GREEN>koperen ring<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van de kelderberging<COLOR-WHITE>
-	gebruikt.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel
+	van de kelderberging<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
 James!
 ---------------
@@ -53,21 +52,20 @@ Hoe dan ook, ik ben blij dat je leeft.
 ---------------
 Wat bedoel je, "hoe dan ook"!?
 ---------------
-Je klinkt niet blij
+Je klinkt niet erg blij
 	om me te zien.
 ---------------
-Ik werd daar bijna vermoord!
+Ik ben daar bijna vermoord!
 ---------------
-Waarom probeerde je me niet te redden?
+Waarom heb je me niet gered?
 ---------------
 Je geeft alleen maar om
 	die dode vrouw van je!
 ---------------
-Ik ben nog nooit zo bang geweest
-	in mijn hele leven!
+Ik ben in mijn hele leven
+	nog nooit zo bang geweest!
 ---------------
-Het kan je niets schelen
-	wat er met mij gebeurt?
+Jij geeft helemaal niks om mij, hè?
 ---------------
 Nee, ik...
 ---------------
@@ -80,7 +78,7 @@ Jij moet voor mij zorgen!
 En Laura?
 	Heb je haar gevonden?
 ---------------
-Ja, ze is weggerend.
+Ja, maar ze is weggerend.
 ---------------
 We moeten haar vinden!
 ---------------
@@ -92,34 +90,33 @@ Ik heb haar nog nooit ontmoet.
 Ik heb gewoon met haar te doen.
 	Ze is helemaal alleen...
 ---------------
-En om een bepaalde reden...
+En om een of andere reden...
 ---------------
-heb ik het gevoel dat ik haar
-	moet beschermen.
+heb ik het gevoel
+	dat ik haar moet beschermen.
 ---------------
-Hallo allemaal! Bedankt voor
-	het luisteren!
+Hallo allemaal!
+	Bedankt voor het luisteren!
 ---------------
 Welkom bij weer een spannende
 	aflevering van "Snoep of je leven"!
 ---------------
-Hier beantwoord je de vragen
-	goed en win je
-	een fantastische prijs,
+Beantwoord je de vragen goed,
+	dan win je een geweldige prijs,
 ---------------
-of je beantwoordt ze fout en
-	krijg je de straf.
+en beantwoord je ze fout,
+	dan krijg je de straf.
 ---------------
 Het hangt allemaal van jou af.
 ---------------
-En onze gelukkige—of moet ik zeggen
-	ongelukkige—kandidaat van vandaag is
+En onze gelukkige, of moet ik zeggen
+	ongelukkige, kandidaat van vandaag is
 	James!
 ---------------
 James Sunderland!
 ---------------
-Ben je klaar om "Snoep of je leven"
-	te spelen?
+Ben je klaar voor
+	"Snoep of je leven"?
 ---------------
 Oké, hier komt je eerste vraag.
 ---------------
@@ -129,15 +126,13 @@ Draaimolen,
 achtbaan, reuzenrad
 	en theekopjes.
 ---------------
-Silent Hill heeft een spannend
-	pretpark
+Silent Hill heeft een spannend pretpark
 ---------------
 waar kinderen en volwassenen
 	dol op zijn.
 ---------------
 De vraag is:
-	Hoe heet dit
-	pretpark?
+	Hoe heet dit pretpark?
 ---------------
 Eén: Fantasy Land
 ---------------
@@ -145,16 +140,15 @@ Twee: Silent Hill Amusement Park
 ---------------
 Drie: Lakeside Amusement Park
 ---------------
-Oké, snel door naar vraag
-	nummer twee.
+Oké, snel door naar
+	vraag nummer twee.
 ---------------
-Een paar jaar geleden was Silent Hill
-	getuige van een gruwelijke moord.
+Een paar jaar geleden was er
+	een gruwelijke moord in Silent Hill.
 ---------------
 Een broer en zus speelden op straat
-	toen ze werden aangevallen en
-	met een bijl in stukken
-	werden gehakt!!
+	toen ze werden aangevallen
+	en met een bijl in stukken gehakt!!
 ---------------
 Gescheurd vlees, verbrijzelde botten,
 	bloedspatten en ten slotte...
@@ -174,17 +168,17 @@ Twee: Scott Fairbanks
 ---------------
 Drie: Eric Gein
 ---------------
-En nu onze derde en laatste
-	vraag.
+En nu de derde
+	en laatste vraag.
 ---------------
-Ten zuiden van het meer ligt een
-	verlaten oude wijk: South Vale.
+Ten zuiden van het meer ligt
+	een verlaten oude wijk: South Vale.
 ---------------
-Van daaruit naar Paleville, het
-	centrale vakantiegebied ten noordwesten
-	van het meer,
+Van daar naar Paleville,
+	het centrale vakantiegebied
+	ten noordwesten van het meer,
 ---------------
-Je kunt daar één weg nemen.
+is er maar één weg.
 ---------------
 Eén weg, meer niet.
 ---------------
@@ -197,20 +191,19 @@ Twee: Rendell Street
 ---------------
 Drie: Nathan Avenue
 ---------------
-Nou, dat was de laatste
-	vraag.
+Nou, dat was onze laatste vraag.
 ---------------
 Heb je ze allemaal uitgedokterd?
 ---------------
-Weet je de antwoorden? Ga dan
-	naar de opslagruimte op de 3e verdieping
-	om je prijzen op te halen!
+Weet je de antwoorden? Ga dan naar
+	de opslagruimte op de derde verdieping
+	en haal je prijzen op!
 ---------------
 Maar pas op.
 	Als je het fout hebt...
 ---------------
-Nou, iedereen bedankt voor het
-	luisteren. Tot de volgende keer.
+Bedankt voor het luisteren, allemaal.
+	Tot de volgende keer.
 ---------------
 Doei!
 ---------------
