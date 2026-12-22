@@ -47,22 +47,21 @@ Er ligt iets op de grond.
 	  Ik<LONG-LINE-PATIENTS-DIARY><SEPARATORB>
 ---------------
 Hier houdt het dagboek op.
-	Er staat verder niets meer in.
+	Er staat verder niets in.
 
-Wat deed een dagboek hier boven?<SEPARATORB>
+Wat deed een dagboek hierboven?<SEPARATORB>
 ---------------
 De deur gaat niet open.
-	Iets houdt hem van de andere
-	kant dicht.
+	Iets aan de andere kant
+	houdt hem dicht.
 
-Hij gaat niet open, hoe hard
-	ik het ook probeer.<SEPARATORB>
+Hoe hard ik ook duw,
+	hij gaat niet open.<SEPARATORB>
 ---------------
-Het metalen gaas is roestig en valt
-	uit elkaar. Als ik hard duw, kan ik
-	het waarschijnlijk wegduwen.<SEPARATORB>
+Het metalen gaas is roestig
+	en valt uit elkaar. Als ik hard duw,
+	krijg ik het misschien weg.<SEPARATORB>
 ---------------
-Het ziet er niet naar uit dat ik
-	hier verder kan.<SEPARATORB>
+Hier kan ik niet verder.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>daksleutel<COLOR-WHITE> gebruikt.<SEPARATORB>

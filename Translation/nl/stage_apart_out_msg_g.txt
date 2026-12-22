@@ -75,8 +75,8 @@ Wat is dit...?
 ---------------
 De deur gaat niet open.
 
-Alsof er aan de andere kant
-	iets tegenaan duwt.<SEPARATORB>
+Alsof iets aan de andere kant
+	ertegenaan duwt.<SEPARATORB>
 ---------------
 Afval.
 	Daar heb ik niets aan.<SEPARATORB>
