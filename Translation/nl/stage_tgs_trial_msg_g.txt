@@ -73,8 +73,7 @@ Het ziet er niet naar uit dat ik
 ---------------
 Niets interessants.<SEPARATORB>
 ---------------
-Het lijkt er niet op dat hier iets
-	nuttigs is.<SEPARATORB>
+Er lijkt hier niets nuttigs te zijn.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>"Paarse Stier"-sleutel<COLOR-WHITE>.<SEPARATORB>
 ---------------

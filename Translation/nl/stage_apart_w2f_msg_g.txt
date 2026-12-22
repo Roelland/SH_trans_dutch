@@ -1,6 +1,6 @@
 ﻿--------------- strings=16 language=german
 ---------------
-Er zit een briefje op de deur geplakt.<SEPARATORB>
+Er zit een briefje op de deur.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Lieve Tim,
 	Even boodschappen doen.
@@ -12,44 +12,41 @@ Er zit een briefje op de deur geplakt.<SEPARATORB>
 	Ben zo terug.
 	Pas op het huis!<SEPARATORB>
 ---------------
-Het lijkt erop dat er iets
-	vastzit in het toilet.
+Er lijkt iets vast te zitten
+	in het toilet.
 
 Haal je het eruit?<SELECT-YES-OR-NO>
 ---------------
-Het lijkt op een portemonnee.
-	Er zit een of ander briefje in.
+Het lijkt een portemonnee.
+	Er zit een briefje in.
 
 <CENTER-PARAGRAPH><COLOR-BLUE><VARIABLE-01> >> <VARIABLE-02> << <VARIABLE-03> >> <VARIABLE-04><SEPARATORB>
 ---------------
-Er zit een soort briefje in de portemonnee.
+Er zit een briefje in de portemonnee.
 
 <CENTER-PARAGRAPH><COLOR-BLUE><VARIABLE-01> >> <VARIABLE-02> << <VARIABLE-03> >> <VARIABLE-04><SEPARATORB>
 ---------------
-Er is verder niets interessants.
+Er is niets meer te vinden.
 
-Er is geen reden om verder te zoeken.<SEPARATORB>
+Verder zoeken heeft geen zin.<SEPARATORB>
 ---------------
-Het is een kleine kluis.
-	Het zit goed dicht.<SEPARATORB>
+Een kleine kluis.
+	Hij zit stevig dicht.<SEPARATORB>
 ---------------
-Er zit niets in de kluis.<SEPARATORB>
+De kluis is leeg.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van het trappenhuis<COLOR-WHITE> gekregen.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel van het trappenhuis<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>sleutel van Lyne's huis<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>sleutel van het trappenhuis<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
-Er ligt een krantenpagina
+Er ligt een oude krantenpagina
 	op de grond.
-	Hij lijkt heel oud te zijn.
 
-Er staat niets bijzonders
-	in geschreven.<SEPARATORB>
+Er staat niets bijzonders in.<SEPARATORB>
 ---------------
-Er staat een oud,
-	versleten bed.<SEPARATORB>
+Er staat een oud, versleten bed.<SEPARATORB>
 ---------------
 Er lijkt niets nuttigs te zijn.<SEPARATORB>
 ---------------
