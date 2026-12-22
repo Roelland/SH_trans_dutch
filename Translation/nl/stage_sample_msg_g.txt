@@ -42,7 +42,7 @@ Huh?
 ---------------
 Ken je mijn naam?
 ---------------
-Eddie heeft het me verteld.
+Dat zei Eddie.
 ---------------
 Die grote, dikke kletskous.
 ---------------
@@ -50,15 +50,15 @@ Hoe ken je Mary?
 ---------------
 Wat maakt het uit?
 ---------------
-Waarom kun je het me niet gewoon vertellen?
+Waarom zeg je het niet gewoon?
 ---------------
-Ga je tegen me schreeuwen als ik het niet doe?
+Ga je anders tegen me schreeuwen?
 ---------------
 Nee... dat doe ik niet.
 ---------------
 Ik was bevriend met Mary...
 ---------------
-We hebben elkaar ontmoet in het ziekenhuis.
+We kenden elkaar in het ziekenhuis.
 ---------------
 Het was vorig jaar...
 ---------------
@@ -74,8 +74,8 @@ Het spijt me, Laura.
 ---------------
 Dit is geen plek voor een kind.
 ---------------
-Er zijn hier allerlei vreemde
-	dingen...
+Er zijn hier allerlei
+	vreemde dingen...
 ---------------
 Hoe is het mogelijk dat je
 	geen schrammetje hebt.

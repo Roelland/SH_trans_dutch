@@ -3,12 +3,12 @@
 Is hij kapot? Ik druk op de knoppen,
 	maar de lift reageert niet.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van de ziekenhuislobby<COLOR-WHITE>
-	gebruikt.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel
+	van de ziekenhuislobby<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van de ziekenhuislobby<COLOR-WHITE> gekregen.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel van de ziekenhuislobby<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb ze op mijn kaart gekopieerd.<SEPARATORB>
+Ik heb ze op mijn kaart overgenomen.<SEPARATORB>
 ---------------
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Wie niet moedig genoeg is
 	om vanuit de afgrond aangestaard
@@ -27,5 +27,5 @@ Er ligt hier een oud boek over de
 Boeken over geneeskunde, de stad
 	en de regio staan hier op een rij.
 
-Ik heb geen tijd om dat
-	allemaal te gaan staan lezen.<SEPARATORB>
+Ik heb geen tijd
+	om dit allemaal te lezen.<SEPARATORB>

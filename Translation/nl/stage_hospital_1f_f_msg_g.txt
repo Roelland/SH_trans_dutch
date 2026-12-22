@@ -1,10 +1,9 @@
 ﻿--------------- strings=49 language=german
 ---------------
-Maria en Laura zijn nog steeds
-	hier binnen. Ik kan ze niet
-	zomaar achterlaten.<SEPARATORB>
+Maria en Laura zijn hier nog.
+	Ik kan ze niet zomaar achterlaten.<SEPARATORB>
 ---------------
-Er ligt hier iets als een kaart.<SEPARATORB>
+Er ligt hier een soort kaart.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>[Jack Davis]
 
@@ -95,12 +94,13 @@ Ik druk op de knoppen,
 ---------------
 Ik heb de <COLOR-GREEN>"Paarse Stier"-sleutel<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van de onderzoekskamer<COLOR-WHITE>
-	gebruikt.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel van de
+	onderzoekskamer<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
-Ik heb een <COLOR-GREEN>plattegrond van het ziekenhuis<COLOR-WHITE>.<SEPARATORB>
+Ik heb een <COLOR-GREEN>plattegrond
+	van het ziekenhuis<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Waar ben je van plan heen te gaan?
+Waar wil je heen?
 ---------------
 Maar we hebben Laura nog niet gevonden.
 ---------------
@@ -110,7 +110,7 @@ Huh?
 ---------------
 Ken je mijn naam?
 ---------------
-Eddie heeft het me verteld.
+Dat zei Eddie.
 ---------------
 Die grote, dikke kletskous.
 ---------------
@@ -118,17 +118,17 @@ Hoe ken je Mary?
 ---------------
 Wat maakt het uit?
 ---------------
-Waarom kun je het me niet gewoon vertellen?
+Waarom zeg je het niet gewoon?
 ---------------
-Ga je tegen me schreeuwen als ik het niet doe?
+Ga je anders tegen me schreeuwen?
 ---------------
 Nee... dat doe ik niet.
 ---------------
 Ik was bevriend met Mary.
 ---------------
-We hebben elkaar ontmoet in het ziekenhuis.
+We kenden elkaar in het ziekenhuis.
 ---------------
-Het was vorig jaar.
+Dat was vorig jaar.
 ---------------
 Leugenaar!!
 ---------------
@@ -140,35 +140,32 @@ Maar vorig jaar... Mary was al...
 ---------------
 Het spijt me, Laura.
 ---------------
-Hoe dan ook, laten we gaan.
+Kom, laten we gaan.
 ---------------
-We kunnen later verder praten.
+We praten later verder.
 ---------------
 Dit is geen plek voor een kind.
 ---------------
-Er zijn hier allerlei vreemde
-	dingen...
+Er zijn hier allerlei
+	vreemde dingen...
 ---------------
-Hoe is het mogelijk dat je
-	geen schrammetje hebt!
+Hoe kan het dat je
+	nog geen schrammetje hebt!
 ---------------
 Waarom zou ik?
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Gang patiëntenvleugel 3e verd. - 7335<SEPARATORB>
 ---------------
-Er is iets op het
-	prikbord geplakt. Maar het is
-	niets interessants.<SEPARATORB>
+Er hangt iets op het prikbord,
+	maar niets interessants.<SEPARATORB>
 ---------------
-Verschillende soorten papieren en
-	documenten. Maar er is niets
-	interessants voor mij.<SEPARATORB>
+Allerlei papieren en documenten.
+	Niets interessants voor mij.<SEPARATORB>
 ---------------
 Er is niets interessants.<SEPARATORB>
 ---------------
-Er hangen allerlei memo's
-	op. Maar er zit niets bijzonders
-	tussen.<SEPARATORB>
+Er hangen allerlei memo's,
+	maar niets bijzonders.<SEPARATORB>
 ---------------
 Er zit niets in.<SEPARATORB>
 ---------------
@@ -179,16 +176,15 @@ Er hangt een memo
 ---------------
 Het slot van het kluisje is kapot.<SEPARATORB>
 ---------------
-Documenten liggen verspreid
-	over de tafel. Er is niets
-	bijzonders bij.<SEPARATORB>
+Er liggen overal documenten
+	op tafel. Niets bijzonders.<SEPARATORB>
 ---------------
-Er liggen medische dossiers op
-	het bureau. Niets bijzonders.<SEPARATORB>
+Er liggen medische dossiers
+	op het bureau. Niets bijzonders.<SEPARATORB>
 ---------------
-De glazen kastdeur is open.
+De glazen kastdeur staat open.
 
-Wat is dit dossier?
+Wat is dit voor dossier?
 
 <COLOR-BLUE>Labuitslagen van een test op
 	persoonlijkheidsstoornissen.
