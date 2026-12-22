@@ -1,22 +1,21 @@
 ﻿--------------- strings=18 language=german
 ---------------
-Er staat iets wat op
-	een koelkast lijkt.
+Dit lijkt wel een koelkast.
 
 Doe je hem open?<SELECT-YES-OR-NO>
 ---------------
-Er zit niets meer in de koelkast.
-	Er komt een afschuwelijke
-	stank uit.<SEPARATORB>
+De koelkast is leeg.
+	Er komt een afschuwelijke stank uit.<SEPARATORB>
 ---------------
-Het lukt niet. De deur is te
-	zwaar om alleen open te krijgen.<SEPARATORB>
+Het lukt niet. De deur is
+	te zwaar voor mij alleen.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>batterij<COLOR-WHITE> gekregen.<SEPARATORB>
+Ik heb de <COLOR-GREEN>batterij<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van de kelderberging<COLOR-WHITE> gekregen.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel
+	van de kelderberging<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>loden ring<COLOR-WHITE> gekregen.<SEPARATORB>
+Ik heb de <COLOR-GREEN>loden ring<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Krijg je hem niet open?
 ---------------
@@ -25,16 +24,16 @@ Ja...
 ---------------
 Kom op...
 ---------------
-Jij bent toch de grote
-	sterke vent?
+Jij bent toch
+	de grote sterke vent?
 ---------------
 Hoe moet een klein meisje
-	zoals ik nou helpen?
+	als ik je helpen?
 ---------------
 Wat is dit?
 	Niet echt schattig, hè?
 ---------------
-Hier James, neem jij het maar.
+Hier, James. Neem jij het maar.
 ---------------
 Mmm, bedankt.
 ---------------
@@ -46,12 +45,11 @@ Mmm, bedankt.
 	Maar ik zal nooit,
 	ooit meer teruggaan.<SEPARATORB>
 ---------------
-Een deel van het behang is gescheurd.
-	Ik kan iets zien dat
-	op de muur eronder is getekend.
+Het behang is deels gescheurd.
+	Eronder is iets op de muur getekend.
 
-Zijn dat handen die zoeken
-	naar iets?
+Zijn dat handen
+	die iets zoeken?
 
 Of zijn ze gewoon een teken van pijn?<SEPARATORB>
 ---------------

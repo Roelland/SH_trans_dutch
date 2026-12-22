@@ -7,7 +7,7 @@ Er staat iets op geschreven.<SEPARATORB>
 	sleutel van die kist.<SEPARATORB>
 ---------------
 Er hangt een witte doktersjas.
-	Er is niets bijzonders aan.<SEPARATORB>
+	Niets bijzonders.<SEPARATORB>
 ---------------
 Er staat iets op
 	de muur geschreven.<SEPARATORB>
@@ -57,11 +57,10 @@ Zo krijg ik het er nooit
 ---------------
 Het is niet lang genoeg.<SEPARATORB>
 ---------------
-Er zit een kap over de
-	liftknop.
+Er zit een kap over de liftknop.
 
-Hij zit op slot en ik krijg hem
-	niet open.<SEPARATORB>
+Hij zit op slot.
+	Ik krijg hem niet open.<SEPARATORB>
 ---------------
 Ik druk op de knoppen,
 	maar de lift doet niets.<SEPARATORB>
