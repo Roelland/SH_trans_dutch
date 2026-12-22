@@ -512,6 +512,24 @@ Wat er per update aan de Nederlandse vertaling is veranderd. **Ben je het ergens
 | Appartementen, buiten (*The door won't open. It feels as if something is pushing on it from the other side.*) | `stage_apart_out_msg_g` | Alsof er aan de andere kant iets tegenaan duwt. | Alsof iets aan de andere kant ertegenaan duwt. | Gelijk aan de deur op het dak van het ziekenhuis |
 | Ziekenhuis, dak (*The metal net is rusty and falling apart. It looks like if I push hard I could move it away.*) | `stage_hospital_rf_f_msg_g` | Het metalen gaas is roestig en valt uit elkaar. Als ik hard duw, kan ik het waarschijnlijk wegduwen. | Het metalen gaas is roestig en valt uit elkaar. Als ik hard duw, krijg ik het misschien weg. | Korter; geen 'duw... wegduwen' meer |
 | Ziekenhuis, dak (ook elders) (*It doesn't look like I can go past here.*) | `stage_tgs_trial_msg_g`, `stage_hospital_rf_f_msg_g` | Het ziet er niet naar uit dat ik hier verder kan. | Hier kan ik niet verder. | Korter en natuurlijker |
+| Bowlingbaan (*Oh... umm, yer...*) | `stage_bowling_msg_g` | Oh... uhm, jij bent...? | Oh... eh, jij bent...? | NPO: 'eh', zoals overal elders |
+| Bowlingbaan (*Uh, no...*) | `stage_bowling_msg_g` | Uh, nee... | Eh, nee... | NPO: 'eh', zoals overal elders |
+| Bowlingbaan (*It's just a bowling ball. I can't waste time on something like this right now.*) | `stage_bowling_msg_g` | Ik kan nu geen tijd verspillen aan dingen zoals dit. | Ik heb nu geen tijd voor dit soort dingen. | Korter en natuurlijker |
+| Bowlingbaan (*So what'd you do?*) | `stage_bowling_msg_g` | Dus, wat heb je gedaan? | En, wat heb je gedaan? | Korter en natuurlijker |
+| Bowlingbaan (*I thought you said the cops were after you.*) | `stage_bowling_msg_g` | Ik dacht dat je zei dat de politie achter je aanzat. | Je zei toch dat de politie achter je aanzat? | Korter en natuurlijker |
+| Bowlingbaan (*No, I just ran 'cause I was scared.*) | `stage_bowling_msg_g` | Lange regel met een heel korte regel eronder | Regels beter verdeeld, zelfde tekst | Leest rustiger |
+| Bowlingbaan (*I don't know what the cops are doing.*) | `stage_bowling_msg_g` | Ik weet niet wat de politie aan het doen is. | Ik weet niet wat de politie doet. | Korter en natuurlijker |
+| Bowlingbaan (*It's no good. They wouldn't listen.*) | `stage_bowling_msg_g` | Het heeft geen zin. Ze willen toch niet luisteren. | Het heeft geen zin. Ze luisteren toch niet. | Korter en natuurlijker |
+| Bowlingbaan (*We met in the apartment building.*) | `stage_bowling_msg_g` | We hebben elkaar ontmoet in het appartementencomplex. | We kwamen elkaar tegen in het appartementencomplex. | Korter en natuurlijker |
+| Bowlingbaan (*Eddie! Let's go after her!*) | `stage_bowling_msg_g` | Eddie! Kom, we gaan achter haar aan! | Eddie! We gaan achter haar aan! | Korter en natuurlijker |
+| Bowlingbaan (*This town is full of monsters!*) | `stage_bowling_msg_g` | Deze stad zit vol met monsters! | Deze stad zit vol monsters! | Korter en natuurlijker |
+| Bowlingbaan (*How can you sit there and eat pizza!?*) | `stage_bowling_msg_g` | Hoe kun je daar nou zitten pizza eten!? | Hoe kun je hier nou pizza zitten eten!? | Korter en natuurlijker |
+| Bowlingbaan (*She said she was fine by herself.*) | `stage_bowling_msg_g` | Lange regel met een heel korte regel eronder | Regels beter verdeeld, zelfde tekst | Leest rustiger |
+| Het meer (*I can't live without you, Mary.*) | `stage_lake_msg_g` | Ik kan niet leven zonder jou, Mary. | Ik kan niet zonder jou leven, Mary. | Gewonere woordvolgorde |
+| Het meer (*The Old Gods haven't left this place.*) | `stage_lake_msg_g` | Lange regel met een heel korte regel eronder | Regels beter verdeeld, zelfde tekst | Leest rustiger |
+| Het meer (*And they still grant power to those who venerate them.*) | `stage_lake_msg_g` | Lange regel met een heel korte regel eronder | Regels beter verdeeld, zelfde tekst | Leest rustiger |
+| Het meer (*There's a fountain in the shape of a bird. No water is coming out of it right now.*) | `stage_lake_msg_g` | Er staat een fontein in de vorm van een vogel. Er komt nu geen water uit. | Een fontein in de vorm van een vogel. Er komt nu geen water uit. | Korter en natuurlijker |
+| Bowlingbaan: losse en dubbele spaties | `stage_bowling_msg_g` | (onzichtbare spaties) | weg | Netjes |
 | Kleine meldingen gelijkgemaakt: papier op bed, prikbord, "niets interessants" | o.a. `stage_hospital_2f_b_msg_g`, `stage_hospital_1f_f_msg_g` | Er ligt een stuk papier op het bed. / …eigenlijk niets interessants. / Niets interessants hier. | Er ligt een papiertje op het bed. / …niets interessants. / Niets interessants. | Zelfde tekst op elke plek |
 | Overal: antwoordknoppen bij een vraag (*Yes.* / *No.*), ook in de opties en bij de start van Geboren Uit Een Wens | `common_msg_g`, `option_msg_g`, `stage_x_heaven_msg_g` | Ja. / Nee. | Ja / Nee | Een keuzeknop heeft geen punt nodig |
 

@@ -14,15 +14,15 @@ Je ziet er zo vredig uit.
 Maar zonder jou
 	kan ik gewoon niet verder.
 ---------------
-Ik kan niet leven zonder jou, Mary.
+Ik kan niet zonder jou leven, Mary.
 ---------------
 Deze stad, Silent Hill...
 ---------------
-De Oude Goden hebben deze plek
-	niet verlaten.
+De Oude Goden hebben
+	deze plek niet verlaten.
 ---------------
-En ze geven nog steeds macht aan
-	wie hen vereert.
+En ze geven nog steeds macht
+	aan wie hen vereert.
 ---------------
 Macht om zelfs de dood te trotseren.
 ---------------
@@ -31,6 +31,5 @@ Ah... Mary.
 <COLOR-BLUE>WAARSCHUWING
 	VERBODEN TOEGANG<SEPARATORB>
 ---------------
-Er staat een fontein in de vorm van
-	een vogel. Er komt nu geen water
-	uit.<SEPARATORB>
+Een fontein in de vorm van een vogel.
+	Er komt nu geen water uit.<SEPARATORB>
