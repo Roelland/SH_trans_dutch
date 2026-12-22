@@ -6,16 +6,16 @@ Wat was dat!?
 Hij is dood.
 	Wie kan dit gedaan hebben!?<SEPARATORB>
 ---------------
-Het is te donker om het zeker te weten,
-	maar ik denk dat er iets aan de andere
-	kant van het gat zit.
+Het is te donker,
+	maar volgens mij zit er
+	iets achterin het gat.
 
 Onderzoek je het?<SELECT-YES-OR-NO>
 ---------------
 Er zit niets meer in het gat.<SEPARATORB>
 ---------------
-Dit briefje? Het moet zijn van
-	de persoon die hier woonde.<SEPARATORB>
+Dit briefje?
+	Vast van degene die hier woonde.<SEPARATORB>
 ---------------
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Drie wijzers, van
 	drie verschillende lengtes.
@@ -25,8 +25,7 @@ Dit briefje? Het moet zijn van
 	Scott rust niet op drie,
 	maar op vijftien.<SEPARATORB>
 ---------------
-Er staat iets geschreven
-	op de klok.
+Er staat iets op de klok.
 
 <COLOR-BLUE>Littekens uit het verleden verwijderen
 	de spijker die de Tijd stilzet.<SEPARATORB>
@@ -52,44 +51,43 @@ De klok is gestopt om <VARIABLE-01>:<VARIABLE-02>
 De klok is gestopt om <VARIABLE-01>:<VARIABLE-02>
 	en 15 seconden.
 
-De afdekplaat is gesloten.
-	Het is op slot.
+De afdekplaat is dicht.
+	Hij zit op slot.
 
-Ik kan de wijzers van de
-	klok zo niet aanraken.<SEPARATORB>
+Zo kan ik niet
+	bij de wijzers.<SEPARATORB>
 ---------------
-Er zijn krassen op de vloer
-	en muren. Het lijkt erop dat hier
-	iets zwaars is gesleept.<SEPARATORB>
+Er zitten krassen op de vloer
+	en de muren. Hier is iets
+	zwaars gesleept.<SEPARATORB>
 ---------------
 Duw je de klok?<SELECT-YES-OR-NO>
 ---------------
 Hoe hard ik ook duw,
 	hij beweegt niet.
-	Het is alsof hij aan de grond vastzit.<SEPARATORB>
+	Alsof hij aan de grond vastzit.<SEPARATORB>
 ---------------
-Dit is een vuilstortkoker.
+Een vuilstortkoker.
 
-Er zit een soort vreemd
-	afval vast in het gat.<SEPARATORB>
+Er zit vreemd afval
+	vast in de koker.<SEPARATORB>
 ---------------
-Misschien als ik iets zwaars
-	van boven laat vallen...<SEPARATORB>
+Als ik er van boven iets
+	zwaars in laat vallen...<SEPARATORB>
 ---------------
-Het lijkt erop dat het afval in de
-	vuilstortkoker naar beneden is gevallen.<SEPARATORB>
+Het afval in de vuilstortkoker
+	lijkt naar beneden te zijn gevallen.<SEPARATORB>
 ---------------
-Er liggen armen en benen verspreid
-	over de bank.
+Er liggen armen en benen
+	verspreid over de bank.
 
-Gelukkig komen ze van
-	een etalagepop...<SEPARATORB>
+Gelukkig van een etalagepop...<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>kloksleutel<COLOR-WHITE> gekregen.<SEPARATORB>
+Ik heb de <COLOR-GREEN>kloksleutel<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb een <COLOR-GREEN>zaklamp<COLOR-WHITE> gekregen.<SEPARATORB>
+Ik heb een <COLOR-GREEN>zaklamp<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van kamer 202<COLOR-WHITE> gekregen.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel van kamer 202<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>kloksleutel<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
@@ -100,11 +98,10 @@ Ik heb de <COLOR-GREEN>brandtrapsleutel<COLOR-WHITE> gebruikt.<SEPARATORB>
 Oh god...
 	Wie zou...!?
 ---------------
-Er zit een notitie vast aan een
-	uitgeknipt tijdschriftartikel.
+Aan een notitie zit
+	een uitgeknipt tijdschriftartikel.
 
-Er staat een titel op de voorkant
-	geschreven.
+Op de voorkant staat een titel:
 
 <COLOR-BLUE>"Op Zoek Naar Een Andere
 	Conclusie"<SEPARATORB>
@@ -183,36 +180,35 @@ Er staat een titel op de voorkant
 	en het deerde me niet eens toen
 	vriendschappen verwaterden.<SEPARATORB>
 ---------------
-Hier is niets te doen.<SEPARATORB>
+Hier valt niets te doen.<SEPARATORB>
 ---------------
-Er is niets dat nuttig lijkt.<SEPARATORB>
+Er is niets nuttigs.<SEPARATORB>
 ---------------
 Er ligt een krant op de grond.
-	Maar er staat niets interessants
-	in geschreven.<SEPARATORB>
+	Er staat niets interessants in.<SEPARATORB>
 ---------------
 Een grote klok.
 	Het is te donker om hem goed te zien.<SEPARATORB>
 ---------------
-Er is hier een krant.
-	Hij lijkt erg oud te zijn.<SEPARATORB>
+Er ligt hier een krant.
+	Hij lijkt erg oud.<SEPARATORB>
 ---------------
 Een televisie.
-	Er is niets ongewoons aan.<SEPARATORB>
+	Niets bijzonders.<SEPARATORB>
 ---------------
 Gewoon een etalagepop.
 	Maar die kleren...<SEPARATORB>
 ---------------
 Een naaimachine.
-	Er is niets speciaals aan.<SEPARATORB>
+	Niets bijzonders.<SEPARATORB>
 ---------------
 Er lijkt niets nuttigs te zijn.<SEPARATORB>
 ---------------
-Er liggen dode vlinders op het
-	bed en de grond. Er is hier niets
-	anders interessants.<SEPARATORB>
+Er liggen dode vlinders
+	op het bed en de grond.
+	Verder niets interessants.<SEPARATORB>
 ---------------
 Er zit niets in de kooi.<SEPARATORB>
 ---------------
-Gewoon een normale wasmachine.
-	Er is niets interessants aan.<SEPARATORB>
+Gewoon een wasmachine.
+	Niets bijzonders.<SEPARATORB>

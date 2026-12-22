@@ -75,8 +75,8 @@ Wat is dit...?
 ---------------
 De deur gaat niet open.
 
-Het voelt alsof er iets van de andere
-	kant tegenaan duwt.<SEPARATORB>
+Alsof er aan de andere kant
+	iets tegenaan duwt.<SEPARATORB>
 ---------------
 Afval.
 	Daar heb ik niets aan.<SEPARATORB>
@@ -84,19 +84,18 @@ Afval.
 Er zit geen brandtrap achter
 	deze deur.
 
-Misschien hebben ze hem weggehaald toen
-	ze het gebouw ernaast bouwden?
+Misschien weggehaald
+	toen ze hiernaast bouwden?
 
-Ik denk dat ik het gebouw hiernaast in
-	kan als ik door het
-	raam voor me ga.<SEPARATORB>
+Via het raam voor me
+	kom ik vast in het gebouw hiernaast.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>Slangenmunt<COLOR-WHITE>.<SEPARATORB>
 ---------------
-De vuilniszak is gescheurd en de
-	inhoud ligt overal verspreid.<SEPARATORB>
+De vuilniszak is gescheurd.
+	De inhoud ligt overal.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>Oudemannenmunt<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik denk dat ik nog even wat rondkijk.
-	Er klopt hier iets niet.<SEPARATORB>
+Ik kijk hier nog even rond.
+	Er klopt iets niet.<SEPARATORB>

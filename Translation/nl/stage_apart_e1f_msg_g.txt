@@ -26,7 +26,7 @@
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Redactie: Roger Widmark<SEPARATORB>
 ---------------
-Hier ligt een toeristische brochure
+Hier ligt een toeristenfolder
 	over de stad.<SEPARATORB>
 ---------------
 Ik was het niet! 
@@ -40,10 +40,10 @@ Ik heb niets gedaan.
 Zo was hij al
 	toen ik hier kwam...
 ---------------
-Mijn, uh, mijn naam is James.
+Mijn, eh, mijn naam is James.
 	James Sunderland.
 ---------------
-Umm... Eddie.
+Eh... Eddie.
 ---------------
 Eddie, wie is die dode vent
 	in de keuken?
@@ -51,26 +51,27 @@ Eddie, wie is die dode vent
 Ik heb het niet gedaan.
 	Ik zweer dat ik niemand heb vermoord.
 ---------------
-Je bent toch niet bevriend met dat rode
-	piramideding, of wel?
+Je bent toch niet bevriend
+	met dat rode piramideding?
 ---------------
-Rood piramideding? Ik weet niet
-	waar je het over hebt.
+Rood piramideding?
+	Ik weet niet waar je het over hebt.
 ---------------
 Echt waar.
 ---------------
-Maar ik zag wel wat vreemd uitziende
-	monsters.
+Maar ik heb wel
+	rare monsters gezien.
 ---------------
 Ze joegen me de stuipen op het lijf,
 	dus rende ik hierheen...
 ---------------
-Nou, ik denk dat deze plek 
-	ook niet veilig is.
+Nou, hier is het
+	ook niet veilig.
 ---------------
-Wat is hier in vredesnaam gebeurd?
+Wat is hier eigenlijk gebeurd?
 ---------------
-Uh... Ik, ik zei toch dat ik het niet weet.
+Eh... Ik, ik zei toch
+	dat ik het niet weet.
 ---------------
 Ik kom niet eens uit deze stad.
 	Ik ben, ik ben...
@@ -78,12 +79,12 @@ Ik kom niet eens uit deze stad.
 Jij ook, hè? Iets heeft je gewoon...
 	hierheen gebracht, toch?
 ---------------
-Umm... ja. Dat kun je wel zeggen.
+Eh... ja. Dat kun je wel zeggen.
 ---------------
 Wat het ook is,
 ---------------
-Ik denk dat je hier beter
-	snel weg kunt gaan.
+je kunt hier beter
+	snel weggaan.
 ---------------
 Ja, je hebt gelijk. En jij dan?
 ---------------
@@ -93,32 +94,32 @@ Eddie... wees voorzichtig.
 ---------------
 James, ik...
 ---------------
-Ik, uh... Wees ook voorzichtig.
+Ik, eh... Wees jij ook voorzichtig.
 ---------------
-Eddie, gaat het goed met je?
+Eddie, gaat het?
 ---------------
 Ja, ik denk het...
 ---------------
 Ben je hier nog steeds?
 ---------------
-Ja, ik voel me een beetje ziek...
-	Ik ben zo wel in orde.
+Ja, ik ben een beetje misselijk...
+	Het gaat zo wel weer.
 ---------------
-Je zou deze stad moeten verlaten
-	als je kunt...
+Je moet deze stad verlaten
+	zodra het kan...
 ---------------
 Ja, ik weet het, maar...
 ---------------
 Wat is dit!?
 	Wie kan dit gedaan hebben?<SEPARATORB>
 ---------------
-De muur is bedekt met voetbalposters
-	en betekenisloze graffiti.
+De muur hangt vol footballposters
+	en zinloze graffiti.
 
-Geen van beide kan me
-	ook maar iets schelen.<SEPARATORB>
+Ze kunnen me allebei
+	gestolen worden.<SEPARATORB>
 ---------------
 Er zit niets in.<SEPARATORB>
 ---------------
 Er hangt hier een schilderij.
-	Er is niets bijzonders aan.<SEPARATORB>
+	Niets bijzonders.<SEPARATORB>
