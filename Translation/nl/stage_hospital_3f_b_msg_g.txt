@@ -1,9 +1,9 @@
 ﻿--------------- strings=11 language=german
 ---------------
-Er ligt een stuk papier op het bed.
+Er ligt een papiertje op het bed.
 
 Gewoon wat krabbeltjes...
-	He, wacht... er staat iets geschreven.
+	Hé, er staat iets op geschreven.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Zij is een engel die niemand kent
 	alleen ik zie de Vrouwe van de Deur
@@ -40,11 +40,11 @@ Ik heb de <COLOR-GREEN>loden ring<COLOR-WHITE> om de "hand"
 Ik druk op de knoppen,
 	maar de lift doet niets.<SEPARATORB>
 ---------------
-Er hangt een schilderij van een vrouw
-	op de deur.
+Op de deur hangt een schilderij
+	van een vrouw.
 
-Vreemd genoeg steekt een echte hand
-	van het schilderij naar buiten.<SEPARATORB>
+Vreemd genoeg steekt de hand
+	echt uit het schilderij.<SEPARATORB>
 ---------------
 Ik druk op de knop.
 	Er gebeurt niets.<SEPARATORB>
@@ -54,13 +54,12 @@ Er ligt een papiertje op het bed.
 Er staat iets op geschreven,
 	maar het is te donker om te lezen.<SEPARATORB>
 ---------------
-Er staan lege
-	medicijnflesjes.
+Er staan hier lege medicijnflesjes.
 	Nam Maria deze in?
 
 Is Maria nu ook ziek?<SEPARATORB>
 ---------------
 Maria is hier niet...
-	Waar zou ze heen zijn gegaan?<SEPARATORB>
+	Waar zou ze heen zijn?<SEPARATORB>
 ---------------
 Er is hier niets nuttigs.<SEPARATORB>
