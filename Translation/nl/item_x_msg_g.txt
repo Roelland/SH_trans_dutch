@@ -66,7 +66,7 @@ Kogels voor een pistool.
 ---------------
 Shotgun
 ---------------
-Max. 6 patronen. Lastig te gebruiken,
+Maximaal 6 patronen. Lastig te gebruiken,
 	maar raakt meerdere vijanden tegelijk.
 ---------------
 Shotgunmunitie
@@ -75,7 +75,7 @@ Hagelpatronen voor een shotgun.
 ---------------
 Jachtgeweer
 ---------------
-Max. 4 patronen. Lange tijd tussen de schoten,
+Maximaal 4 patronen. Lange tijd tussen de schoten,
 	maar elk schot is zeer krachtig.
 ---------------
 Jachtgeweermunitie
@@ -84,8 +84,8 @@ Munitie voor een jachtgeweer.
 ---------------
 Revolver 
 ---------------
-Max. 10 patronen. 
-	Gemakkelijk te gebruiken, maar niet krachtig. 
+Maximaal 10 patronen.
+	Gemakkelijk te gebruiken, maar niet krachtig.
 ---------------
 Revolverpatronen
 ---------------
@@ -114,7 +114,7 @@ Enorm wapen, gehanteerd door Piramidekop.
 Kettingzaag
 ---------------
 Benzine-aangedreven kettingzaag.
-	Extreem hoge aanvalskracht. 
+	Extreem hoge aanvalskracht.
 ---------------
 Chinees hakmes 
 ---------------
@@ -138,7 +138,7 @@ Een foto van haar toen ze nog gezond was.
 Brief van Mary
 ---------------
 Op de voorkant staat Mary's naam,
-	met haar handschrift geschreven.
+	in haar eigen handschrift.
 ---------------
 Laura's brief
 ---------------
@@ -146,13 +146,13 @@ Brief die Mary aan Laura zou hebben gegeven.
 ---------------
 Videoband
 ---------------
-Videoband die ik drie jaar geleden in het
-	hotel heb laten liggen.
+Videoband die ik drie jaar geleden
+	in het hotel heb laten liggen.
 ---------------
 Angela's mes
 ---------------
-Het mes van Angela. Ik ben niet van
-	plan om dit als wapen te gebruiken.
+Het mes van Angela.
+	Ik ga het niet als wapen gebruiken.
 ---------------
 Hondensleutel
 ---------------
@@ -181,11 +181,11 @@ Sleutel van de deur tussen de gang bij het
 Brandtrapsleutel
 ---------------
 Sleutel van de deur van de gang naar de
-	brandtrap. Lag op de gang van de 3e verdieping.
+	brandtrap. Lag op de gang van de derde verdieping.
 ---------------
 Sleutel van Lyne's huis
 ---------------
-Het lag in het bureau met de muntenpuzzel.
+Hij lag in het bureau met de muntenpuzzel.
 	Op het label staat "Lyne."
 ---------------
 Sleutel van het trappenhuis
@@ -202,7 +202,7 @@ Sleutel van de onderzoekskamer
 Daksleutel
 ---------------
 Sleutel van het dak van de kantoorvleugel.
-	Lag in de kamer op de 3e verdieping
+	Lag in de kamer op de derde verdieping
 	waar Maria rust.
 ---------------
 "Paarse Stier"-sleutel
@@ -218,11 +218,11 @@ Bovenop de sleutel is een oog uitgesneden.
 Liftsleutel
 ---------------
 "Lift patiëntenvleugel" staat op het label.
-	Het zat vast in de afvoer van het bad.
+	Hij zat vast in de afvoer van het bad.
 ---------------
 Sleutel van de kelderberging
 ---------------
-Het zat in de muur met dat vreemde schilderij.
+Hij zat in de muur met dat vreemde schilderij.
 	Het is de sleutel van de berging in
 	de kelder van het ziekenhuis.
 ---------------
@@ -243,13 +243,13 @@ Sleutel met een slanke cilinder van 8 cm.
 ---------------
 Sleutel van de Vervolgden
 ---------------
-Sleutel achtergelaten door een gevangene die 
-	ten onrechte is geëxecuteerd.
+Sleutel van een gevangene
+	die onschuldig is geëxecuteerd.
 ---------------
 Sleutel van hotelkamer 312
 ---------------
 De sleutel van kamer 312 in het hotel.
-	Het lag achter de balie van de receptie.
+	Hij lag achter de balie van de receptie.
 ---------------
 Sleutel van hotelkamer 204
 ---------------
@@ -269,12 +269,12 @@ Sleutel van de deur tussen de ondergrondse
 "Vis"-sleutel
 ---------------
 Sleutel met een visvormige sleutelhanger.
-	Het lag op een tafel in het restaurant.
+	Hij lag op een tafel in het restaurant.
 ---------------
 Sleutel van het hoteltrappenhuis
 ---------------
 Sleutel van de deur tussen het trappenhuis
-	en de gang op de 3e verdieping. Lag verstopt
+	en de gang op de derde verdieping. Lag verstopt
 	in de grote muziekdoos in de lobby.
 ---------------
 Sixpack frisdrank
@@ -284,8 +284,8 @@ Een zware sixpack frisdrank, over de datum.
 ---------------
 Slangenmunt
 ---------------
-Grote munt met de afbeelding van een slang. 
-	Gevonden in het zwembad zonder water. 
+Grote munt met de afbeelding van een slang.
+	Gevonden in het zwembad zonder water.
 ---------------
 Oudemannenmunt
 ---------------
@@ -319,8 +319,8 @@ Ik vond hem in de kelder van het ziekenhuis.
 ---------------
 Loden ring
 ---------------
-Ring uit de koelkast. Er staat een
-	walgelijk, opgezwollen gezicht in gegraveerd.
+Ring uit de koelkast.
+	Er staat een walgelijk, opgezwollen gezicht in.
 ---------------
 Moersleutel
 ---------------
@@ -329,18 +329,18 @@ Gevonden op een veranda in Lindsey Street.
 ---------------
 Tablet van "De Onderdrukker"
 ---------------
-Metalen tablet met aan één kant "De Onderdrukker"
-	erop getekend. Gevonden in de cel.
+Metalen tablet met "De Onderdrukker"
+	op één kant. Gevonden in de cel.
 ---------------
 Tablet van "Gulzig Varken"
 ---------------
-Metalen tablet met aan één kant "Gulzig Varken"
-	erop getekend. Gevonden in de eetkamer.
+Metalen tablet met "Gulzig Varken"
+	op één kant. Gevonden in de eetkamer.
 ---------------
 Tablet van "De Verleidster"
 ---------------
-Metalen tablet met aan één kant "Verleidster"
-	erop getekend. Gevonden in de doucheruimte.
+Metalen tablet met "Verleidster"
+	op één kant. Gevonden in de doucheruimte.
 ---------------
 Hoefijzer
 ---------------
@@ -370,7 +370,7 @@ Klein blikje gevuld met verdunner.
 ---------------
 Muziekdoos met een figuur uit het
 	sprookje "De Kleine Zeemeermin".
-	Gevonden bij de tuinfontein. 
+	Gevonden bij de tuinfontein.
 ---------------
 "Assepoester"-muziekdoos
 ---------------
@@ -419,8 +419,8 @@ Glazen flesje met melkwitte zalfolie.
 ---------------
 Kelk van obsidiaan
 ---------------
-Oud uitziende kelk gesneden uit puur
-	obsidiaan. Gevonden in het oude museum.
+Oude kelk van puur obsidiaan.
+	Gevonden in het oude museum.
 ---------------
 Blauwe edelsteen
 ---------------
@@ -428,21 +428,20 @@ Misschien kan ik het ergens gebruiken...
 ---------------
 Wit bord
 ---------------
-Wit metalen bord met vierkante gaten
-	erin gestanst. Gevonden in de hal
-	op de 2e verdieping.
+Wit metalen bord met vierkante gaten.
+	Gevonden in de hal op de tweede verdieping.
 ---------------
 Zwart bord
 ---------------
-Zwart metalen bord met vierkante gaten
-	erin gestanst. Gevonden in de tuin op
-	de 2e verdieping van de villa.
+Zwart metalen bord met vierkante gaten.
+	Gevonden in de tuin op de tweede verdieping
+	van de villa.
 ---------------
 Rood bord
 ---------------
-Rood metalen bord met vierkante gaten
-	erin gestanst. Gevonden in de tuin op
-	de 2e verdieping van de villa.
+Rood metalen bord met vierkante gaten.
+	Gevonden in de tuin op de tweede verdieping
+	van de villa.
 ---------------
 Acaciasleutel
 ---------------
@@ -462,16 +461,16 @@ Een verjaardagskaart en een ongeopend
 Witte vloeistof
 ---------------
 Klein flesje gevuld met een onbekende
-	witte vloeistof. Op het etiket staat: 
+	witte vloeistof. Op het etiket staat:
 	"Ik ontken u."
 ---------------
-Het lijkt hetzelfde type batterij te zijn
+Zo te zien hetzelfde type batterij
 	als in de zaklamp.
 ---------------
 Het lemmet is bevlekt met iets roods.
 ---------------
-Nu ik eraan denk, er stond een
-	grote klok in kamer 208...
+Nu ik eraan denk: in kamer 208
+	stond een grote klok...
 ---------------
 Op de achterkant van de munt staat een halve maan.
 ---------------
@@ -481,15 +480,15 @@ De gevangene lijkt op een vrouw.
 ---------------
 Er staat "binnenplaats."
 ---------------
-De eerste keer dat ik dit probeerde te pakken,
-	trapte iemand op mijn hand. Wat zou er met
-	dat kind gebeurd zijn?
+Toen ik dit de eerste keer wilde pakken,
+	trapte iemand op mijn hand.
+	Wat zou er met dat kind gebeurd zijn?
 ---------------
 Op het label staat
 	"brandtrap."
 ---------------
-Aan het westelijke eind van de gang op
-	de 2e verdieping was een brandtrap.
+Aan het westelijke eind van de gang
+	op de tweede verdieping was een brandtrap.
 	Misschien kan ik hem daar gebruiken?
 ---------------
 Dit moet de sleutel uit dat briefje zijn.
@@ -500,8 +499,8 @@ Er staat "Noordzijde Trappenhuis."
 Er staat "'t Is de twijfel die u
 	naar het vagevuur leidt."
 ---------------
-Kamer 312 is de kamer waar Mary en
-	ik drie jaar geleden verbleven.
+In kamer 312 verbleven Mary en ik
+	drie jaar geleden.
 ---------------
 Op het label staat "Silent Hill",
 	in mijn handschrift.
@@ -524,8 +523,7 @@ In de steel is een slang gekerfd.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Wachtend op jou...<SEPARATORB>
 ---------------
-Er is niets geschreven op
-	het briefpapier.<SEPARATORB>
+Er staat niets op het briefpapier.<SEPARATORB>
 ---------------
 Er zit niets in de envelop.
 ---------------
@@ -562,7 +560,7 @@ Er zit niets in de envelop.
 <CENTER-PARAGRAPH><COLOR-BLUE>Als het anders was gelopen,
 	had ik je graag geadopteerd.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Fijne 8e verjaardag, Laura.
+<CENTER-PARAGRAPH><COLOR-BLUE>Fijne achtste verjaardag, Laura.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Jouw beste vriendin voor het leven,
 	Mary<SEPARATORB>
