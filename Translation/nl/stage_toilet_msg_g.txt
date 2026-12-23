@@ -22,8 +22,8 @@ Er ligt een briefje op de bank.
 ---------------
 Er ligt hier een kaart.<SEPARATORB>
 ---------------
-Wat is dat symbool aan het eind van
-	Martin Street?<SEPARATORB>
+Wat is dat symbool
+	aan het eind van Martin Street?<SEPARATORB>
 ---------------
 Ik heb het op mijn
 	eigen kaart overgetekend.<SEPARATORB>

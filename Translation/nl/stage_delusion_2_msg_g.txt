@@ -1,12 +1,11 @@
 ﻿--------------- strings=5 language=german
 ---------------
-Het gat is donker en ik zie
-	niets.
+Het gat is donker.
+	Ik zie niets.
 
-Spring je naar beneden?<SELECT-YES-OR-NO>
+Daal je af?<SELECT-YES-OR-NO>
 ---------------
-Er ligt een of
-	ander document hier.
+Hier ligt een soort document.
 
 <COLOR-BLUE>11 september 1820
 	Gevangenennummer: C-221

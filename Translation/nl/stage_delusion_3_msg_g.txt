@@ -2,8 +2,8 @@
 ---------------
 Het is gewoon een muur.
 
-Het zou onmogelijk zijn om omhoog
-	te klimmen.<SEPARATORB>
+Deze muur kan ik
+	onmogelijk beklimmen.<SEPARATORB>
 ---------------
 Het is gewoon een muur.
 
@@ -12,13 +12,13 @@ Huh, dit is anders...
 Deze plek hier voelt anders aan
 	dan de rest van de muur.
 
-Zou ik het op de een of
-	andere manier kunnen breken?<SEPARATORB>
+Kan ik er misschien
+	doorheen breken?<SEPARATORB>
 ---------------
 Ik kan de deur niet openen vanaf hier.<SEPARATORB>
 ---------------
-Er is een deur onderaan.
-	De deur is op slot.<SEPARATORB>
+Onderaan zit een deur.
+	Hij zit op slot.<SEPARATORB>
 ---------------
 Het is pikzwart achter deze deur.
 
@@ -29,8 +29,8 @@ Daal je af?<SELECT-YES-OR-NO>
 ---------------
 Ik heb de <COLOR-GREEN>sleutel met spiraaltekst<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel met spiraaltekst<COLOR-WHITE>
-	gebruikt.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel
+	met spiraaltekst<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>batterij<COLOR-WHITE> van
-	de zaklamp vervangen.<SEPARATORB>
+Ik heb de <COLOR-GREEN>batterij<COLOR-WHITE>
+	van de zaklamp vervangen.<SEPARATORB>
