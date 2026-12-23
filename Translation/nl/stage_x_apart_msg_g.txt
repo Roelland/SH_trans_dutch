@@ -10,12 +10,12 @@ Er staat iets op het bureau geschreven.
 
 Maar het is te donker om te lezen.<SEPARATORB>
 ---------------
-Vanuit het raam kan ik het
-	appartement hiernaast zien.<SEPARATORB>
+Vanuit het raam zie ik
+	het appartement hiernaast.<SEPARATORB>
 ---------------
 Het zit op slot.
 
-Er zit een briefje op de deur geplakt.
+Er zit een briefje op de deur.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Lieve Tim,
 	Even boodschappen doen.
@@ -33,6 +33,6 @@ Ik heb een <COLOR-GREEN>plattegrond
 Ik heb de <COLOR-GREEN>witte vloeistof<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Het is een kluis.
-	Maar ik weet niet hoe ik hem open krijg.<SEPARATORB>
+	Ik weet niet hoe hij opengaat.<SEPARATORB>
 ---------------
 Walgelijk...<SEPARATORB>
