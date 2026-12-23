@@ -28,13 +28,13 @@ Ja.
 O, dat wist ik niet.
 ---------------
 Ik wil alleen zijn.
-	Andere mensen irriteren me alleen maar.
+	Andere mensen irriteren me.
 ---------------
-Ik wil gewoon een ander
-	menselijk gezicht zien.
+Ik wil gewoon weer
+	een mens zien.
 ---------------
-Weet je wat er in deze
-	stad aan de hand is?
+Weet je wat er
+	in deze stad gebeurt?
 ---------------
 Er is hier niemand... alleen monsters.
 ---------------
@@ -43,19 +43,17 @@ Ja, dat weet ik.
 Maar wat dan nog?
 ---------------
 Het heeft niets met mij te maken.
-	Als hier niemand is, is er ook
-	niemand die me stoort.
+	Als hier niemand is, stoort niemand me.
 ---------------
 Wil je alleen zijn in dit
 	gekkenhuis?
 ---------------
 Ja, precies.
 ---------------
-Maar hoe kun je zeggen dat het
-	deze stad is die gek is?
+Maar hoe weet je
+	dat juist deze stad gek is?
 ---------------
-Misschien zijn wij
-	het wel die gek zijn?
+Misschien zijn wij wel gek?
 ---------------
 Wij allebei, hopeloos gek...
 ---------------
@@ -134,7 +132,7 @@ Er staat hier een klok.
 Hij is vast kapot.
 	De wijzers bewegen niet.<SEPARATORB>
 ---------------
-Er staan geen bijzonder interessante
+Er staan geen interessante
 	boeken in de kast.<SEPARATORB>
 ---------------
 Er is niets interessants in
@@ -143,21 +141,20 @@ Er is niets interessants in
 De kast staat vol met sprookjes
 	en andere kinderboeken.
 
-Ik weet zeker dat ik dit nooit heb
-	gelezen, maar het komt me
-	toch bekend voor.<SEPARATORB>
+Ik weet zeker dat ik dit nooit las,
+	maar het komt me toch bekend voor.<SEPARATORB>
 ---------------
 Een klein kinderbed.<SEPARATORB>
 ---------------
 Er zit een pop op de stoel.
 
-Nu ik beter kijk, is hij heel vies.
+Van dichtbij is hij heel vies.
 
 Wie hier ook woonde, moet echt
 	dol op dit ding zijn geweest.<SEPARATORB>
 ---------------
-Er staan knuffels boven op de
-	kast. Niets bijzonders.
+Boven op de kast staan knuffels.
+	Niets bijzonders.
 
 O, is dit een teddybeer?
 
@@ -178,11 +175,11 @@ Er staat hier een kaars.<SEPARATORB>
 Ik zie niets.
 	Had ik maar wat licht...<SEPARATORB>
 ---------------
-Een brandende kaars geeft
-	hier wat licht.<SEPARATORB>
+De brandende kaars
+	geeft hier wat licht.<SEPARATORB>
 ---------------
 Er staat hier een houten kist.
-	Er is niets bijzonders aan.<SEPARATORB>
+	Niets bijzonders.<SEPARATORB>
 ---------------
 Er liggen stapels boeken op de vloer.
 	Niets erg interessants.
@@ -190,15 +187,14 @@ Er liggen stapels boeken op de vloer.
 Ik had toch nooit veel met
 	literatuur en filosofie.<SEPARATORB>
 ---------------
-Het is een stapel rommel.
-	Er lijkt niets nuttigs
-	tussen te zitten.<SEPARATORB>
+Een stapel rommel.
+	Er lijkt niets nuttigs tussen te zitten.<SEPARATORB>
 ---------------
-Het is een vaas en een leeuwenbeeld.
+Een vaas en een leeuwenbeeld.
 	Daar heb ik nu niets aan.<SEPARATORB>
 ---------------
 Er hangen schilderijen aan de muur.
-	Er is hier niets bijzonders.<SEPARATORB>
+	Niets bijzonders.<SEPARATORB>
 ---------------
 Hier kan ik niet door.
 	Er staat een muur in de weg.<SEPARATORB>
@@ -207,5 +203,5 @@ Geef het...
 ---------------
 aan mijn papa...
 ---------------
-Ik heb met een <COLOR-GREEN>lucifer<COLOR-WHITE>
-	de kaars aangestoken.<SEPARATORB>
+Ik heb de kaars
+	met een <COLOR-GREEN>lucifer<COLOR-WHITE> aangestoken.<SEPARATORB>
