@@ -1,12 +1,12 @@
 ﻿--------------- strings=115 language=german
 ---------------
-<CENTER-PER-LINE>Monument bij het Moeras
+<CENTER-PER-LINE>Monument bij het moeras
 ---------------
-<CENTER-PER-LINE>"De Weg Naar Morgen"
+<CENTER-PER-LINE>"De weg naar morgen"
 ---------------
-<CENTER-PER-LINE>"Hoe Blijf Je Een Gelukkig Stel"
+<CENTER-PER-LINE>"Hoe blijf je een gelukkig stel"
 ---------------
-<CENTER-PER-LINE>"De Gekozen Dood"
+<CENTER-PER-LINE>"Kiezen voor de dood"
 ---------------
 <CENTER-PER-LINE>Muurkrassen
 ---------------
@@ -42,23 +42,23 @@
 ---------------
 <CENTER-PER-LINE>Dagboek op het dak
 ---------------
-<CENTER-PER-LINE>"Draai draai draai de nummers"
+<CENTER-PER-LINE>"Draaj draaj draaj de nummurs"
 ---------------
 <CENTER-PER-LINE>"Louise"
 ---------------
-<CENTER-PER-LINE>"Ze is een engel"
+<CENTER-PER-LINE>"Zij is een engel"
 ---------------
-<CENTER-PER-LINE>"Ik heb de sleutel van de direkteur"
+<CENTER-PER-LINE>"Ik heb de museum sleutol"
 ---------------
 <CENTER-PER-LINE>"Snoep of je leven"
 ---------------
 <CENTER-PER-LINE>"Landschap aan het water"
 ---------------
-<CENTER-PER-LINE>Piramidekop Schilderij
+<CENTER-PER-LINE>Schilderij van Piramidekop
 ---------------
 <CENTER-PER-LINE>Inscriptie op de galg
 ---------------
-<CENTER-PER-LINE>Legende van het Meer
+<CENTER-PER-LINE>Legende van het meer
 ---------------
 <CENTER-PER-LINE>Bloeddoordrenkte krant
 ---------------
@@ -116,7 +116,7 @@
 	om<HIDDEN-TEXT>geving<HIDDEN-TEXT> geesten te h<HIDDEN-TEXT>ebben<HIDDEN-TEXT>
 	gezien.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>"De Weg Naar Morgen"
+<CENTER-PARAGRAPH><COLOR-BLUE>"De weg naar morgen"
 
 <CENTER-PARAGRAPH><COLOR-BLUE>  De eerste stap naar een gezond
 	leven is ziekte vermijden. Dat
@@ -138,7 +138,7 @@
 	in plaats van alleen maar binnen
 	moeilijke boeken te lezen.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>"Hoe Blijf Je Een Gelukkig Stel"
+<CENTER-PARAGRAPH><COLOR-BLUE>"Hoe blijf je een gelukkig stel"
 
 <CENTER-PARAGRAPH><COLOR-BLUE>  Hou je echt van haar?
 	In ziekte en gezondheid?
@@ -162,7 +162,7 @@
 	wat geluk komt alles uiteindelijk
 	goed.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>"De Gekozen Dood"
+<CENTER-PARAGRAPH><COLOR-BLUE>"Kiezen voor de dood"
 
 <CENTER-PARAGRAPH><COLOR-BLUE>  Wanneer het leven gevuld is met
 	niets dan wanhoop, kiezen sommige
@@ -374,7 +374,7 @@
 	En als het geluk hem gunstig gezind is,
 	moge zijn ziel gezalfd worden.<SEPARATORB>
 ---------------
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE> Rechts staat de dame.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Rechts staat de dame.
 	Links is de oude.
 
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>In het midden kruipt de andere.
@@ -961,11 +961,11 @@ Er zijn veel pagina's uitgescheurd.
 	leven en bestaan ook moge zijn, de
 	menselijke aard is blijvend.<SEPARATORB>
 ---------------
-<CENTER-PER-LINE>Binnenste Tuin Grafsteen
+<CENTER-PER-LINE>Grafsteen in de binnentuin
 ---------------
 <CENTER-PER-LINE>Plantenencyclopedie: Acacia
 ---------------
-<CENTER-PER-LINE>"Verloren Herinneringen"
+<CENTER-PER-LINE>"Verloren herinneringen"
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Met jou stierf de vreugde.
 	Alleen wanhoop en een toekomst
@@ -1013,10 +1013,10 @@ Er zijn veel pagina's uitgescheurd.
 	het een vreedzame dood en een
 	verlossing van verdriet betekende.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>"Verloren Herinneringen"
+<CENTER-PARAGRAPH><COLOR-BLUE>"Verloren herinneringen"
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb het sterkste vertrouwen - je
-	mag het zelfs geloof noemen - in het
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb het sterkste vertrouwen, je
+	mag het zelfs geloof noemen, in het
 	wonder genaamd "Opstanding van de
 	Doden."
 

@@ -233,10 +233,10 @@ Haal je het bord eruit?<SELECT-YES-OR-NO>
 ---------------
 Er zitten drie borden in.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>"Verloren Herinneringen"
+<CENTER-PARAGRAPH><COLOR-BLUE>"Verloren herinneringen"
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb het sterkste vertrouwen - je
-	mag het zelfs geloof noemen - in het
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb het sterkste vertrouwen, je
+	mag het zelfs geloof noemen, in het
 	wonder genaamd "Opstanding van de
 	Doden."
 

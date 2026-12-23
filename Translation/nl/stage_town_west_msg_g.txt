@@ -46,7 +46,7 @@ Er hangt een oud,
 	stevig hangslot aan.<SEPARATORB>
 ---------------
 Ik heb het <COLOR-GREEN>boek
-	"Verloren Herinneringen"<COLOR-WHITE>.<SEPARATORB>
+	"Verloren herinneringen"<COLOR-WHITE>.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>De naam komt van de legende van
 	het volk van wie het land werd

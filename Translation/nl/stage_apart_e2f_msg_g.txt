@@ -106,7 +106,7 @@ Op de voorkant staat een titel:
 <COLOR-BLUE>"Op Zoek Naar Een Andere
 	Conclusie"<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>"De Weg Naar Morgen"
+<CENTER-PARAGRAPH><COLOR-BLUE>"De weg naar morgen"
 
 <CENTER-PARAGRAPH><COLOR-BLUE>  De eerste stap naar een gezond
 	leven is ziekte vermijden. Dat
@@ -128,7 +128,7 @@ Op de voorkant staat een titel:
 	in plaats van alleen maar binnen
 	moeilijke boeken te lezen.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>"Hoe Blijf Je Een Gelukkig Stel"
+<CENTER-PARAGRAPH><COLOR-BLUE>"Hoe blijf je een gelukkig stel"
 
 <CENTER-PARAGRAPH><COLOR-BLUE>  Hou je echt van haar?
 	In ziekte en gezondheid?
@@ -152,7 +152,7 @@ Op de voorkant staat een titel:
 	wat geluk komt alles uiteindelijk
 	goed.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>"De Gekozen Dood"
+<CENTER-PARAGRAPH><COLOR-BLUE>"Kiezen voor de dood"
 
 <CENTER-PARAGRAPH><COLOR-BLUE>  Wanneer het leven gevuld is met
 	niets dan wanhoop, kiezen sommige

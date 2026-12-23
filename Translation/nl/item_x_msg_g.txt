@@ -403,7 +403,7 @@ Scharlakenrood ei
 Ongeveer zo groot als een kwartelei.
 	Piramidekop hield het vast.
 ---------------
-Boek "Verloren Herinneringen"
+Boek "Verloren herinneringen"
 ---------------
 Een boek over de geschiedenis en legendes
 	van deze stad en de omgeving.
@@ -691,7 +691,7 @@ Ik heb de <COLOR-GREEN>"De Kleine Zeemeermin"-muziekdoos<COLOR-WHITE>
 Ik heb de <COLOR-GREEN>"Assepoester"-muziekdoos<COLOR-WHITE>
 	in de kast gelegd.<SEPARATORB>
 ---------------
-Ik heb het <COLOR-GREEN>boek "Verloren Herinneringen"<COLOR-WHITE>
+Ik heb het <COLOR-GREEN>boek "Verloren herinneringen"<COLOR-WHITE>
 	in de kast gelegd.<SEPARATORB>
 ---------------
 Ik heb het <COLOR-GREEN>witte chrisma<COLOR-WHITE> in de kast gelegd.<SEPARATORB>
