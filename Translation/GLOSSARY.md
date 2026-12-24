@@ -2,6 +2,7 @@
 
 Use this for every file (also the files that still need translating). When a term is missing, add it here first, then use it.
 All decisions below were made by Roel and applied on 2026-11-28.
+For **sentence length and shortening** (NPO subtitle method), see [VERKORTEN.md](VERKORTEN.md).
 
 ## 1. General rules
 
@@ -33,7 +34,7 @@ All decisions below were made by Roel and applied on 2026-11-28.
 
 ### Floors
 
-**Roel's choice (2026-11-29, after playtesting): 1F = begane grond, higher floors keep the game's number**, so they still match the maps and elevator buttons: 1st floor / 1F = **begane grond** (save names: **BG**), 2F = **2e verdieping** (2E), 3F = **3e verdieping** (3E), basement = **kelder**. It is unusual (in Dutch 2F would normally be the 1e verdieping), but it worked well in play: the ground floor reads naturally and the numbered floors match the map. Write **2e / 3e verdieping** (not "tweede", "derde").
+**Roel's choice (2026-11-29, after playtesting): 1F = begane grond, higher floors keep the game's number**, so they still match the maps and elevator buttons: 1st floor / 1F = **begane grond** (save names: **BG**), 2F = **tweede verdieping** (2E), 3F = **derde verdieping** (3E), basement = **kelder**. It is unusual (in Dutch 2F would normally be the 1e verdieping), but it worked well in play: the ground floor reads naturally and the numbered floors match the map. In running text write **tweede / derde verdieping** (NPO: numbers up to ten in full; changed in Update 3, was "2e / 3e"). Only the save names keep the short form **2E / 3E**.
 
 ### Endings (Roel's choice: Dutch names everywhere)
 
