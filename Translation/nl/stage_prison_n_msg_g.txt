@@ -1,13 +1,12 @@
 ﻿--------------- strings=44 language=german
 ---------------
-Het is een lijk. Het lichaam
-	zit vol kogelgaten.<SEPARATORB>
+Een lijk, vol kogelgaten.<SEPARATORB>
 ---------------
-Er ligt hier een tijdschrift.
+Een tijdschrift.
 
-Dat heb ik nog nooit gezien.
-	Waarschijnlijk een plaatselijk
-	tijdschrift.<SEPARATORB>
+Nooit eerder gezien.
+	Waarschijnlijk een
+	plaatselijk blad.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Toluca Lake, de belangrijkste
 	toeristische attractie van de stad.
@@ -16,9 +15,8 @@ Dat heb ik nog nooit gezien.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Het lijkt misschien een typisch
 	spookverhaal, zoals je dat in veel
-	oude stadjes in het hele land
-	vindt. Maar in dit geval is de
-	legende waar.
+	oude stadjes in het hele land vindt.
+	Maar in dit geval is de legende waar.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Op een mistige novemberdag in
 	1918 keerde de Little Baroness,
@@ -31,12 +29,11 @@ Dat heb ik nog nooit gezien.
 	gezonken." Ondanks een uitgebreide
 	zoektocht door de politie is tot
 	op heden geen enkel wrakstuk
-	gevonden, noch een van de 14
-	lichamen van passagiers of
-	bemanning.
+	gevonden, noch een van de 14 lichamen
+	van passagiers of bemanning.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>In 1939 vond er een nog vreemder
-	incident plaats.
+<CENTER-PARAGRAPH><COLOR-BLUE>In 1939 vond er een
+	nog vreemder incident plaats.
 
 Er zijn veel pagina's uitgescheurd.
 
@@ -52,17 +49,17 @@ Alleen de was smelten heeft geen zin.<SEPARATORB>
 ---------------
 Hiermee alleen kan ik niets.<SEPARATORB>
 ---------------
-Als ik deze was in het gat wil doen,
-	moet ik hem eerst smelten.<SEPARATORB>
+Deze was past niet zo in het gat.
+	Ik moet hem eerst smelten.<SEPARATORB>
 ---------------
-Er zit een deksel in de grond,
-	maar ik krijg hem niet open.
+Een deksel in de grond.
+	Ik krijg hem niet open.
 
-Er is alleen een kuiltje over waar
-	vroeger waarschijnlijk een handvat zat.<SEPARATORB>
+Het handvat is weg.
+	Er zit alleen nog een kuiltje.<SEPARATORB>
 ---------------
-Ik heb een <COLOR-GREEN>plattegrond van de
-	gevangenis<COLOR-WHITE>.<SEPARATORB>
+Ik heb een <COLOR-GREEN>plattegrond
+	van de gevangenis<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>tablet van "Gulzig Varken"<COLOR-WHITE>.<SEPARATORB>
 ---------------
@@ -72,28 +69,27 @@ Ik heb een <COLOR-GREEN>jachtgeweer<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Ik heb een <COLOR-GREEN>aansteker<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Iemand vermoorden is niks bijzonders.
+Iemand vermoorden stelt niks voor.
 ---------------
-Gewoon het pistool tegen z'n
-	hoofd... pang!
+Pistool tegen z'n kop... pang!
 ---------------
-Jij... heb jij hem vermoord?
+Heb jij... hem vermoord?
 ---------------
-M, maar... het was mijn schuld niet!
+M-maar... het was mijn schuld niet!
 ---------------
 Hij, hij dwong me ertoe!
 ---------------
 Rustig, Eddie.
 ---------------
-Vertel me wat er gebeurd is.
+Vertel, wat is er gebeurd?
 ---------------
-Die vent... hij, hij had het verdiend!
+Die vent... hij, hij vroeg erom!
 ---------------
 Ik heb niks gedaan!
 	Hij kwam gewoon op me af!
 ---------------
-Bovendien lachte hij me uit
-	met zijn ogen!
+En hij lachte me uit
+	met z'n ogen!
 ---------------
 Net als die andere...
 ---------------
@@ -101,26 +97,26 @@ Alleen daarom heb je hem vermoord?
 ---------------
 Hoe bedoel je, "alleen daarom"?
 ---------------
-Eddie, je kunt niet zomaar iemand
-	vermoorden om hoe hij naar je keek!
+Eddie, je vermoordt toch
+	niemand om een blik!
 ---------------
 O nee? Waarom niet?
 ---------------
-Tot nu toe liet ik altijd
-	over me heen lopen.
+Ik liet altijd over me heen lopen.
+	Tot nu.
 ---------------
 Net als die stomme hond...
 ---------------
-Die had het ook verdiend!
+Die vroeg er ook om!
 ---------------
 Eddie!
 ---------------
-Ik maakte maar een grapje, James.
+Grapje, James.
 ---------------
-Hij was al dood toen ik hier kwam.
+Hij was al dood toen ik kwam.
 	Echt.
 ---------------
-Hoe dan ook, ik moet gaan.
+Nou, ik moet gaan.
 ---------------
 Ga je daar alleen naar buiten?
 ---------------
@@ -139,26 +135,23 @@ Er ligt hier een dagboek.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>En zulke nietige dromen hebben ze,
 	zelfs in het donker bloeiend.
-	Gevangenen zijn daarop geen
-	uitzondering.
+	Gevangenen zijn daarop
+	geen uitzondering.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Hoe vuil of weerzinwekkend het eigen
 	leven en bestaan ook moge zijn, de
 	menselijke aard is blijvend.<SEPARATORB>
 ---------------
-Een schoolbord. Wat erop
-	stond is helemaal vervaagd en
-	ik kan het niet lezen.<SEPARATORB>
+Een schoolbord. De tekst is
+	vervaagd en onleesbaar.<SEPARATORB>
 ---------------
-Er liggen documenten op het bureau.
-	Ze hebben verder niets
-	met mij te maken.<SEPARATORB>
+Documenten op het bureau.
+	Ze gaan niet over mij.<SEPARATORB>
 ---------------
-Niets interessants hier.<SEPARATORB>
+Niets interessants.<SEPARATORB>
 ---------------
-Ik klop op de deur,
-	maar er komt geen antwoord.<SEPARATORB>
+Ik klop op de deur.
+	Geen antwoord.<SEPARATORB>
 ---------------
-Er is hier een douche.
-	Maar hij is kapot en er komt
-	geen water uit.<SEPARATORB>
+Een douche. Kapot,
+	er komt geen water uit.<SEPARATORB>

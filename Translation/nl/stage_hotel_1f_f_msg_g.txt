@@ -1,29 +1,29 @@
 ﻿--------------- strings=95 language=german
 ---------------
-Ik druk op de knop, maar er
-	gebeurt niets.<SEPARATORB>
+Ik druk op de knop.
+	Er gebeurt niets.<SEPARATORB>
 ---------------
-Gewoon een normale piano.
-	Niets om me zorgen over te maken.<SEPARATORB>
+Gewoon een piano.
+	Niets bijzonders.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Dhr. James Sunderland,
-	De videoband die u hier vergeten bent
-	wordt bewaard op het kantoor op
-	de begane grond.<SEPARATORB>
+	De videoband die u hier
+	vergeten bent, wordt bewaard
+	op het kantoor op de begane grond.<SEPARATORB>
 ---------------
-Er staat hier een muziekdoos.<SEPARATORB>
+Een muziekdoos.<SEPARATORB>
 ---------------
 Laat je de muziekdoos spelen?<SELECT-YES-OR-NO>
 ---------------
-Dit klinkt niet helemaal goed.
+Dit klinkt niet goed.
 
-Is deze muziekdoos kapot?
+Is hij kapot?
 	Of misschien...<SEPARATORB>
 ---------------
-Er zit een rechthoekige uitsparing.
+Een rechthoekige uitsparing.
 
-Voor de uitsparing zit een plaatje
-	waar iets in is gegraveerd.<SEPARATORB>
+Ervoor zit een plaatje
+	met een gravure.<SEPARATORB>
 ---------------
 <COLOR-BLUE>Wanneer de Verlorene weer teruggaat,
 	zal de bittere noot zoet worden.<SEPARATORB>
@@ -46,16 +46,16 @@ Voor de uitsparing zit een plaatje
 <COLOR-BLUE>Troon van de Prinses
 	die ontwaakte uit de Dood.<SEPARATORB>
 ---------------
-Ik kan dit hotel nog niet verlaten.<SEPARATORB>
+Ik kan hier nog niet weg.<SEPARATORB>
 ---------------
-Er zit hier niets meer in.<SEPARATORB>
+Er zit niets meer in.<SEPARATORB>
 ---------------
 <COLOR-BLUE>"Wachtend op jou..."
 
 Wat is dit?
 
- Kamer 312. Dat is de kamer
-	 waar Mary en ik verbleven...
+ Kamer 312. Daar logeerden
+	 Mary en ik...
 
  Mary, ben je daar?
 	 Of misschien...
@@ -65,14 +65,13 @@ Ik heb een <COLOR-GREEN>hotelplattegrond
 ---------------
 Ik heb de <COLOR-GREEN>sleutel van hotelkamer 312<COLOR-WHITE>.
 
-De sleutel van de kamer waar
-	Mary en ik verbleven...<SEPARATORB>
+Daar logeerden Mary en ik...<SEPARATORB>
 ---------------
 Ik heb een <COLOR-GREEN>hotelplattegrond
 	(voor personeel)<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van het
-	hoteltrappenhuis<COLOR-WHITE>.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel
+	van het hoteltrappenhuis<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>videoband<COLOR-WHITE>.<SEPARATORB>
 ---------------
@@ -103,12 +102,11 @@ Een <COLOR-GREEN>"Assepoester"-muziekdoos<COLOR-WHITE>.
 
 Neem je de muziekdoos mee?<SELECT-YES-OR-NO>
 ---------------
-Heb ik je laten schrikken?
+Schrok je van me?
 ---------------
 Ja, zeker.
 ---------------
-Jij bent hier om Mary te vinden,
-	hè, James?
+Jij zoekt Mary, hè, James?
 ---------------
 Nou... heb je haar gevonden?
 ---------------
@@ -118,23 +116,23 @@ Ze is hier, hè?
 ---------------
 Als je weet waar ze is, zeg het me!
 ---------------
-Ik ben het lopen beu.
+Ik ben moe van het lopen.
 ---------------
 Ik wou dat ik het wist...
 ---------------
-Maar ze zei het in haar brief...
+Maar het stond in haar brief...
 ---------------
 Welke brief!?
 ---------------
 Wil je hem lezen?
 ---------------
-Maar niet tegen Rachel zeggen, oké?
+Niet tegen Rachel zeggen, oké?
 ---------------
 Wie is Rachel?
 ---------------
 Zij was onze verpleegster.
 ---------------
-Ik heb hem uit haar kluisje gepakt.
+Ik pakte hem uit haar kluisje.
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Mijn liefste Laura,
 	Ik laat deze brief achter bij Rachel,
@@ -169,7 +167,7 @@ Ik heb hem uit haar kluisje gepakt.
 <CENTER-PARAGRAPH><COLOR-BLUE>Als het anders was gelopen,
 	had ik je graag geadopteerd.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Fijne 8e verjaardag, Laura.
+<CENTER-PARAGRAPH><COLOR-BLUE>Fijne achtste verjaardag, Laura.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Jouw beste vriendin voor het leven,
 	Mary<SEPARATORB>
@@ -178,29 +176,28 @@ Laura, hoe oud ben je?
 ---------------
 Eh... ik ben vorige week acht geworden.
 ---------------
-Dus Mary kan niet drie jaar
-	geleden gestorven zijn...
+Dan is Mary niet
+	drie jaar geleden gestorven...
 ---------------
-Zou, zou ze echt hier zijn?
+Is ze... is ze echt hier?
 ---------------
-Is dit de "rustige, mooie plek"
-	waar ze het over had?
+Is dit wat ze bedoelde met
+	"een rustige, mooie plek"?
 ---------------
-Mary en ik praatten veel over
-	Silent Hill.
+Mary en ik hadden het vaak
+	over Silent Hill.
 ---------------
-Ze liet me zelfs al haar
-	foto's zien. Ze wilde heel graag
-	terug.
+Ze liet me al haar foto's zien.
+	Ze wilde zo graag terug.
 ---------------
 Daarom ben ik hier.
 ---------------
-Misschien snap je het als je
-	de andere brief ziet.
+Lees de andere brief maar.
+	Dan snap je het misschien.
 ---------------
 Die van Mary... hè?
 ---------------
-Ik ben hem vast kwijtgeraakt!
+Ik ben hem kwijt!
 ---------------
 Laura...
 ---------------
@@ -208,128 +205,115 @@ Ik moet hem vinden!
 ---------------
 Laura!
 ---------------
-Er zit een rechthoekige uitsparing.
+Een rechthoekige uitsparing.
 
-Voor de uitsparing zit een plaatje
-	waar iets in is gegraveerd.<SEPARATORB>
+Ervoor zit een plaatje
+	met een gravure.<SEPARATORB>
 ---------------
 <COLOR-BLUE>Troon van de Prinses
 	die geen woord sprak.<SEPARATORB>
 ---------------
-Er zit een rechthoekige uitsparing.
+Een rechthoekige uitsparing.
 
-Voor de uitsparing zit een plaatje
-	waar iets in is gegraveerd.<SEPARATORB>
+Ervoor zit een plaatje
+	met een gravure.<SEPARATORB>
 ---------------
 <COLOR-BLUE>Troon van de Prinses
 	die om middernacht vluchtte.<SEPARATORB>
 ---------------
-Er zit een rechthoekige uitsparing.
+Een rechthoekige uitsparing.
 
-Voor de uitsparing zit een plaatje
-	waar iets in is gegraveerd.<SEPARATORB>
+Ervoor zit een plaatje
+	met een gravure.<SEPARATORB>
 ---------------
 <COLOR-BLUE>Troon van de Prinses
 	die ontwaakte uit de Dood.<SEPARATORB>
 ---------------
-Er ligt een <COLOR-GREEN>blikopener<COLOR-WHITE> onder
-	de <COLOR-GREEN>videoband<COLOR-WHITE>.<SEPARATORB>
+Onder de <COLOR-GREEN>videoband<COLOR-WHITE>
+	ligt een <COLOR-GREEN>blikopener<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Er staat hier een piano.
+Een piano.
 
-Ik weet nog hoe graag Mary
-	piano speelde.
+Mary speelde zo graag.
 
-Ze was er niet zo goed in...
+Goed was ze niet...
 
-Maar ik hoorde haar toch graag spelen.
+Maar ik luisterde graag.
 
-Dat is zo lang geleden, nog voor
-	we getrouwd waren.
+Dat is alweer lang geleden.
+	We waren nog niet eens getrouwd.
 	Waarom denk ik daar nu aan?<SEPARATORB>
 ---------------
 Een leeg bord, een mes en een vork.
-	Dat is alles, niets bijzonders.<SEPARATORB>
+	Verder niets bijzonders.<SEPARATORB>
 ---------------
 Een tekening van Laura.
 	... een kat?<SEPARATORB>
 ---------------
-Er staat hier een schijfmuziekdoos.
+Een schijfmuziekdoos.
 
-Er lijkt iets op de voorkant
-	geschreven te staan, maar het is
-	te donker om te zien.<SEPARATORB>
+Er lijkt iets op te staan,
+	maar het is te donker.<SEPARATORB>
 ---------------
-Er staat hier een bel.
-	Ook als ik erop druk, komt er
-	vast niemand.<SEPARATORB>
+Op de bel drukken heeft geen zin.
+	Er komt toch niemand.<SEPARATORB>
 ---------------
-Er is hier niets wat
-	bijzonder nuttig lijkt.<SEPARATORB>
+Er is hier niets nuttigs.<SEPARATORB>
 ---------------
-De telefoon lijkt kapot te zijn.<SEPARATORB>
+De telefoon lijkt kapot.<SEPARATORB>
 ---------------
 Het sleutelkastje is leeg.<SEPARATORB>
 ---------------
-Er hangt hier een schilderij.
-	Er is niets bijzonders aan.<SEPARATORB>
+Een schilderij.
+	Niets bijzonders.<SEPARATORB>
 ---------------
-Er staat niets interessants
-	in de kast.<SEPARATORB>
+Niets interessants in de kast.<SEPARATORB>
 ---------------
-Het slot is kapot en
-	ik krijg het niet open.<SEPARATORB>
+Het slot is kapot.
+	Ik krijg het niet open.<SEPARATORB>
 ---------------
-Er staat niets nuttigs in de
-	documenten op het bureau.<SEPARATORB>
+Documenten op het bureau.
+	Er staat niets nuttigs in.<SEPARATORB>
 ---------------
-Hier liggen aardappelen en uien.
+Aardappelen en uien.
 	Ze ruiken een beetje rot.<SEPARATORB>
 ---------------
-Hier liggen appels en
-	pompoenen.<SEPARATORB>
+Appels en pompoenen.<SEPARATORB>
 ---------------
-Er staan blikken fruit op een rij.
-	De houdbaarheidsdatum is
-	vast al lang verstreken.<SEPARATORB>
+Blikken fruit op een rij.
+	Vast allang over de datum.<SEPARATORB>
 ---------------
-Hier liggen theezakjes en koekjes.
-	Ze zijn allemaal over
-	de datum.<SEPARATORB>
+Theezakjes en koekjes.
+	Allemaal over de datum.<SEPARATORB>
 ---------------
-Er staan blikjes sap op een rij.
-	Ik hoef die niet
-	mee te nemen.<SEPARATORB>
+Blikjes sap op een rij.
+	Die heb ik niet nodig.<SEPARATORB>
 ---------------
-Er staan blikken soep op een rij.
-	Ze zijn vast nog goed,
+Blikken soep op een rij.
+	Vast nog goed,
 	maar ik heb geen honger.<SEPARATORB>
 ---------------
 Er is hier niets.
-	Maar alles ruikt
-	een beetje muf.<SEPARATORB>
+	Alles ruikt een beetje muf.<SEPARATORB>
 ---------------
-Er hangt hier een prikklok.
-	De klok werkt niet, dus
-	hij is vast kapot.<SEPARATORB>
+Een prikklok.
+	Hij doet het niet.<SEPARATORB>
 ---------------
-Niets interessants hier.<SEPARATORB>
+Niets interessants.<SEPARATORB>
 ---------------
-Er staat hier een kachel.
+Een kachel.
 
 Achterop staat in kleine letters:
 	<COLOR-BLUE>"Ik ben Johnny, een hete gast."<SEPARATORB>
 ---------------
-Er ligt hier een agenda.
-	De datum is van een jaar geleden.<SEPARATORB>
+Een agenda van een jaar geleden.<SEPARATORB>
 ---------------
 De rolluiken zijn dicht.<SEPARATORB>
 ---------------
-Een kartonnen doos.
-	Er zit niets in.<SEPARATORB>
+Een lege kartonnen doos.<SEPARATORB>
 ---------------
 Wc-papier.
 	Dat heb ik nu niet nodig.<SEPARATORB>
 ---------------
 Een wasgoedkar.
-	Er zit niets nuttigs in.<SEPARATORB>
+	Niets nuttigs.<SEPARATORB>

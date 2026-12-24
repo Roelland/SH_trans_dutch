@@ -53,7 +53,7 @@ De teksten staan in `.mes`-bestanden. Met de tool **sh2msg** worden de bewerkbar
 
 Test bij voorkeur in een **4:3-beeldverhouding**, zodat je ziet of er tekst aan de zijkant wegvalt. Gebruik de savegames in `Saved Files (testing)/`; daarin staat welke save welk einde of welke items heeft. Speciale aandachtspunten:
 
-- "Op de plank leggen" (kleine letters met handmatige letterafstand) in het inventarismenu bij de plank naast de personeelslift in het hotel.
+- "Berg op" (kleine letters met handmatige letterafstand) in het inventarismenu bij de kast naast de personeelslift in het hotel.
 - De vertaalde kopteksten in brede tekens in de opties (ＯＰＴＩＥＳ, ＳＰＥＬＯＰＴＩＥＳ, ＥＸＴＲＡ　ＯＰＴＩＥＳ, ＦＩＬＭＭＥＮＵ): passen ze in de breedte?
 - Mary's brief bij de eindes: loopt de tekst gelijk met haar stem (In Water en één ander einde)?
 - De opnieuw afgebroken notities: zijn ze niet te hoog per pagina?

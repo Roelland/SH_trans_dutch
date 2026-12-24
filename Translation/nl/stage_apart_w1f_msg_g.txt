@@ -95,11 +95,10 @@ Een foto...<SEPARATORB>
 Er staat iets geschreven
 	op het bureau.<SEPARATORB>
 ---------------
-In de tafel zit een rij van vijf
-	ronde kuiltjes van 2,5 cm.<SEPARATORB>
+In de tafel zit een rij
+	van vijf ronde gaten van 2,5 cm.<SEPARATORB>
 ---------------
-In welk gat zet je de
-	munt?<SEPARATORB>
+In welk gat zet je de munt?<SEPARATORB>
 ---------------
 Welke munt neem je eruit?<SEPARATORB>
 ---------------
@@ -109,7 +108,7 @@ Ik heb de <COLOR-GREEN>sleutel van Lyne's huis<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Ik heb het <COLOR-GREEN>witte chrisma<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Er is niets interessants
+Er ligt niets interessants
 	op het bureau.<SEPARATORB>
 ---------------
 Oh... jij bent het.
@@ -132,9 +131,9 @@ Maar...
 ---------------
 Je bent net als ik.
 ---------------
-Het is makkelijker om te vluchten.
+Vluchten is makkelijker.
 ---------------
-Bovendien is het wat we verdienen.
+Bovendien, we verdienen dit.
 ---------------
 Nee... ik ben niet zoals jij.
 ---------------
@@ -144,16 +143,16 @@ Het... Het spijt me.
 ---------------
 Het is goed...
 ---------------
-Heb je jouw moeder gevonden?
+Heb je je moeder gevonden?
 ---------------
 Nog niet. Ze is nergens.
 ---------------
-Woonde ze in dit flatgebouw?
+Woonde ze in dit gebouw?
 ---------------
 Ik weet het niet...
 ---------------
-Dus alles wat je weet is dat ze in
-	deze stad woonde?
+Dus je weet alleen
+	dat ze in deze stad woonde?
 ---------------
 Wat zei je?
 ---------------
@@ -161,8 +160,8 @@ Hoe weet je dat?
 ---------------
 Nou...
 ---------------
-Ik dacht gewoon, omdat je
-	haar hier zoekt.
+Dat leek me logisch,
+	omdat je haar hier zoekt.
 ---------------
 Hoe zou ik het anders weten?
 ---------------
@@ -172,13 +171,13 @@ Heb ik gelijk?
 ---------------
 Ik ben zo moe...
 ---------------
-Waarom ben je eigenlijk naar
-	deze stad gekomen?
+Waarom ben je eigenlijk
+	naar deze stad gekomen?
 ---------------
 Het... Het spijt me.
 ---------------
-Heb je... de persoon gevonden
-	die je zocht?
+Heb je...
+	degene gevonden die je zocht?
 ---------------
 Nog niet.
 ---------------
@@ -188,12 +187,12 @@ Het spijt me.
 ---------------
 Het is al goed.
 ---------------
-Hoe dan ook, ze is dood. Ik weet niet
-	waarom ze hier zou zijn.
+Ze is dood, dus ik weet niet
+	waarom ik denk dat ze hier is.
 ---------------
 Is ze dood?
 ---------------
-Maak je geen zorgen, ik ben niet gestoord.
+Geen zorgen, ik ben niet gek.
 	Denk ik tenminste...
 ---------------
 Ik moet mijn mama vinden...
@@ -202,7 +201,7 @@ Zal ik met je meegaan?
 ---------------
 Deze stad is gevaarlijk.
 ---------------
-Nu begrijp ik wat je bedoelde, daar
+Nu snap ik wat je bedoelde
 	op de begraafplaats.
 ---------------
 Ik red me wel alleen.
@@ -220,10 +219,10 @@ Als ik het zou houden...
 ---------------
 Nee!!
 ---------------
-Het spijt me... Ik ben stout geweest...
-	Alsjeblieft, niet doen...
+Het spijt me... Ik was stout...
+	Alsjeblieft, doe het niet...
 ---------------
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE> Rechts staat de dame.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Rechts staat de dame.
 	Links is de oude.
 
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>In het midden kruipt de andere.
@@ -235,29 +234,26 @@ Het spijt me... Ik ben stout geweest...
 ---------------
 De deur gaat niet open.
 
-Het voelt alsof een kracht
-	de deur vanaf de
-	andere kant gesloten houdt.
+Het voelt alsof de andere kant
+	hem met kracht dichthoudt.
 
-Bijna alsof ik eerst iets... of
-	iemand... moet vinden voordat
-	hij me binnenlaat.<SEPARATORB>
+Alsof ik eerst iets, of iemand,
+	moet vinden voor hij me binnenlaat.<SEPARATORB>
 ---------------
-Er staat niets in de boekenkast
-	wat nuttig lijkt te zijn.<SEPARATORB>
+Er staat niets nuttigs
+	in de boekenkast.<SEPARATORB>
 ---------------
 Een knuffeldier.
 	Die was vast van het kind
 	dat hier vroeger woonde.<SEPARATORB>
 ---------------
 Een kaart van de Verenigde Staten.
-	Er is niets bijzonders aan.<SEPARATORB>
+	Niets bijzonders.<SEPARATORB>
 ---------------
 Er liggen tijdschriften op de vloer.
-	Er is hier niets ongewoons.<SEPARATORB>
+	Niets bijzonders.<SEPARATORB>
 ---------------
-Het lijkt er niet op dat hier iets
-	nuttigs is.<SEPARATORB>
+Er lijkt hier niets nuttigs te zijn.<SEPARATORB>
 ---------------
 Er lijkt niets nuttigs te zijn.<SEPARATORB>
 ---------------

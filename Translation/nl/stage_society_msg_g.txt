@@ -1,7 +1,7 @@
 ﻿--------------- strings=13 language=german
 ---------------
-Hier hing vroeger waarschijnlijk een
-	schilderij.
+Hier hing vroeger
+	waarschijnlijk een schilderij.
 
 Alleen de uitleg is er nog.
 
@@ -31,20 +31,18 @@ Alleen de uitleg is er nog.
 	en er stonden maar een handvol
 	gebouwen.<SEPARATORB>
 ---------------
-<COLOR-BLUE>"Mistige dag,
+<COLOR-BLUE>"Een mistige dag,
 	 overblijfselen van het Oordeel"
 
-Hij is het...<SEPARATORB>
+Het is... hem.<SEPARATORB>
 ---------------
-Er is niets bijzonders aan
-	deze foto.<SEPARATORB>
+Niets bijzonders aan deze foto.<SEPARATORB>
 ---------------
 Er zit niets bijzonders
 	in de vitrine.<SEPARATORB>
 ---------------
-Er staan veel antiek uitziende foto's
-	op een rij. Het lijken oude
-	foto's van deze stad.<SEPARATORB>
+Er staan veel oude foto's op een rij.
+	Het lijken foto's van deze stad.<SEPARATORB>
 ---------------
 Er staat niets nuttigs op.<SEPARATORB>
 ---------------
@@ -54,8 +52,8 @@ Hier hangt een foto.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Wiltse-kolenmijn<SEPARATORB>
 ---------------
-Een foto van een diep,
-	diep gat. Wat zou dit zijn?<SEPARATORB>
+Een foto van een diep, diep gat.
+	Wat zou dit zijn?<SEPARATORB>
 ---------------
 Hier hangt een foto.
 
@@ -69,9 +67,9 @@ Hier hangt een foto.
 	dan een schuur, maar het werd
 	steeds groter.<SEPARATORB>
 ---------------
-Een foto van een diep,
-	diep gat. Wat zou dit zijn?<SEPARATORB>
+Een foto van een diep, diep gat.
+	Wat zou dit zijn?<SEPARATORB>
 ---------------
-Een foto van de directeur van het oude
-	Brookhaven Hospital. Hij was blijkbaar
-	een bekend persoon in de stad.<SEPARATORB>
+Een foto van de directeur
+	van het oude Brookhaven Hospital.
+	Hij was blijkbaar bekend in de stad.<SEPARATORB>

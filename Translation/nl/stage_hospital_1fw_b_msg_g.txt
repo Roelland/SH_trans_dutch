@@ -1,7 +1,7 @@
 ﻿--------------- strings=26 language=german
 ---------------
 Wacht! Wacht!
-	Er is iets dat ik moet pakken!
+	Ik moet nog iets halen!
 ---------------
 Later, oké?
 ---------------
@@ -13,11 +13,11 @@ Een brief van Mary.
 ---------------
 Huh?
 ---------------
-Ik wil hem gaan halen. Is dat goed?
+Ik wil hem halen. Is dat goed?
 ---------------
 Ja, ja!
 ---------------
-Kom op, schiet op!
+Kom op, opschieten!
 ---------------
 Ligt hij daarbinnen?
 ---------------
@@ -36,7 +36,7 @@ Doe de deur open, Laura.
 Waarom zou ik?
 	Ik ben een leugenaar, toch?
 ---------------
-Zal ik de deur openen?
+Zal ik hem opendoen?
 	Huh? Huh? Wil je dat?
 ---------------
 Wat is het toverwoord?
@@ -45,8 +45,7 @@ Laura!
 ---------------
 Oké. Dan doe ik hem maar niet open...
 ---------------
-Ik laat je gewoon
-	zo zitten.
+Ik laat je hier gewoon zitten.
 ---------------
 Snotneus! Maak 'm open!
 ---------------

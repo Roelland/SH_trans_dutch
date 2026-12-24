@@ -1,7 +1,6 @@
 ﻿--------------- strings=2 language=german
 ---------------
-Er ligt een soort plaat op
-	de vloer.
+Er ligt een soort plaat op de vloer.
 
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Amy Baldwin
 

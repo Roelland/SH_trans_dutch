@@ -2,20 +2,18 @@
 ---------------
 Het kluisje gaat niet open.<SEPARATORB>
 ---------------
-Het lijkt er niet op dat hier iets
-	nuttigs is.<SEPARATORB>
+Er lijkt hier niets nuttigs te zijn.<SEPARATORB>
 ---------------
-Er zat een naald in het
-	knuffeldier.<SEPARATORB>
+Er zat een naald in het knuffeldier.<SEPARATORB>
 ---------------
-Gewoon een normaal knuffeldier.
-	Verder is er niets.<SEPARATORB>
+Gewoon een knuffeldier.
+	Verder niets.<SEPARATORB>
 ---------------
 Er zit iets in de zak
 	van de witte doktersjas.<SEPARATORB>
 ---------------
 Er hangt een witte doktersjas.
-	Er is niets bijzonders aan.<SEPARATORB>
+	Niets bijzonders.<SEPARATORB>
 ---------------
 Er staat hier een typemachine.
 	Daar heb ik niets aan.<SEPARATORB>
@@ -35,7 +33,7 @@ Ik kan de afdruk erop nog lezen.<SEPARATORB>
 	iets om deze demon te bestrijden
 	bescherming zoeken is zinloos hij
 	is mijn instrument hij moet mijn
-	bevelen opvolgen ja, de kist is
+	bevelen opvolgen ja de kist is
 	nutteloos
 
 <CENTER-PARAGRAPH><COLOR-BLUE>nu mag ik het niet vergeten <VARIABLE-01>
@@ -46,17 +44,16 @@ Ik kan de afdruk erop nog lezen.<SEPARATORB>
 	niemand kan mij stoppen kan
 	stoppen kan stoppen nee nee<SEPARATORB>
 ---------------
-Verspreide papieren.
-	Gewoon blanco wit papier.<SEPARATORB>
+Losse papieren.
+	Gewoon blanco papier.<SEPARATORB>
 ---------------
-Er zit een kap over de
-	liftknop.
+Er zit een kap over de liftknop.
 
-Hij zit op slot en ik krijg hem
-	niet open.<SEPARATORB>
+Hij zit op slot.
+	Ik krijg hem niet open.<SEPARATORB>
 ---------------
-Ik druk op de knoppen, maar de
-	lift beweegt niet.<SEPARATORB>
+Ik druk op de knoppen,
+	maar de lift doet niets.<SEPARATORB>
 ---------------
 Er ligt een <COLOR-GREEN>shotgun<COLOR-WHITE> in het kluisje.<SEPARATORB>
 ---------------
@@ -75,7 +72,7 @@ Au!
 ---------------
 Wat is er?
 ---------------
-Ik prikte me alleen...
+Ik heb me geprikt...
 ---------------
 Gaat het?
 ---------------
@@ -87,29 +84,26 @@ Ja.
 	me niet bang dus niemand kan
 	stoppen wie ik ben ik weet niet
 	wie ik ben is wie ik ben is wie
-	ik ben is<SEPARATORB>
+	ik ben is...<SEPARATORB>
 ---------------
-Niets interessants hier.<SEPARATORB>
+Niets interessants.<SEPARATORB>
 ---------------
 Een televisie.
-	Hij lijkt kapot te zijn.<SEPARATORB>
+	Hij lijkt kapot.<SEPARATORB>
 ---------------
-Er is hier niets wat
-	nuttig lijkt.<SEPARATORB>
+Er is hier niets nuttigs.<SEPARATORB>
 ---------------
-Er is iets op het
-	prikbord geplakt. Maar het is eigenlijk
-	niets interessants.<SEPARATORB>
+Er hangt iets op het prikbord,
+	maar niets interessants.<SEPARATORB>
 ---------------
-Dit is geen moment om naar een
+Geen tijd om naar een
 	stomme poster te kijken.<SEPARATORB>
 ---------------
-Er zit niets bijzonders in
-	het kluisje.<SEPARATORB>
+Er zit niets bijzonders
+	in het kluisje.<SEPARATORB>
 ---------------
 Er ligt hier een tijdschrift.
-	Daar heb ik nu
-	niets aan.<SEPARATORB>
+	Daar heb ik nu niks aan.<SEPARATORB>
 ---------------
 Er staat hier een tas.
 	Er zit niets in.<SEPARATORB>

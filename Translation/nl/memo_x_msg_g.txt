@@ -1,12 +1,12 @@
 ﻿--------------- strings=115 language=german
 ---------------
-<CENTER-PER-LINE>Monument bij het Moeras
+<CENTER-PER-LINE>Monument bij het moeras
 ---------------
-<CENTER-PER-LINE>"De Weg Naar Morgen"
+<CENTER-PER-LINE>"De weg naar morgen"
 ---------------
-<CENTER-PER-LINE>"Hoe Blijf Je Een Gelukkig Stel"
+<CENTER-PER-LINE>"Hoe blijf je een gelukkig stel"
 ---------------
-<CENTER-PER-LINE>"De Gekozen Dood"
+<CENTER-PER-LINE>"Kiezen voor de dood"
 ---------------
 <CENTER-PER-LINE>Muurkrassen
 ---------------
@@ -42,23 +42,23 @@
 ---------------
 <CENTER-PER-LINE>Dagboek op het dak
 ---------------
-<CENTER-PER-LINE>"Draai draai draai de nummers"
+<CENTER-PER-LINE>"Draaj draaj draaj de nummurs"
 ---------------
 <CENTER-PER-LINE>"Louise"
 ---------------
-<CENTER-PER-LINE>"Ze is een engel"
+<CENTER-PER-LINE>"Zij is een engel"
 ---------------
-<CENTER-PER-LINE>"Ik heb de sleutel van de direkteur"
+<CENTER-PER-LINE>"Ik heb de museum sleutol"
 ---------------
 <CENTER-PER-LINE>"Snoep of je leven"
 ---------------
 <CENTER-PER-LINE>"Landschap aan het water"
 ---------------
-<CENTER-PER-LINE>Piramidekop Schilderij
+<CENTER-PER-LINE>Schilderij van Piramidekop
 ---------------
 <CENTER-PER-LINE>Inscriptie op de galg
 ---------------
-<CENTER-PER-LINE>Legende van het Meer
+<CENTER-PER-LINE>Legende van het meer
 ---------------
 <CENTER-PER-LINE>Bloeddoordrenkte krant
 ---------------
@@ -116,7 +116,7 @@
 	om<HIDDEN-TEXT>geving<HIDDEN-TEXT> geesten te h<HIDDEN-TEXT>ebben<HIDDEN-TEXT>
 	gezien.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>"De Weg Naar Morgen"
+<CENTER-PARAGRAPH><COLOR-BLUE>"De weg naar morgen"
 
 <CENTER-PARAGRAPH><COLOR-BLUE>  De eerste stap naar een gezond
 	leven is ziekte vermijden. Dat
@@ -138,7 +138,7 @@
 	in plaats van alleen maar binnen
 	moeilijke boeken te lezen.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>"Hoe Blijf Je Een Gelukkig Stel"
+<CENTER-PARAGRAPH><COLOR-BLUE>"Hoe blijf je een gelukkig stel"
 
 <CENTER-PARAGRAPH><COLOR-BLUE>  Hou je echt van haar?
 	In ziekte en gezondheid?
@@ -162,7 +162,7 @@
 	wat geluk komt alles uiteindelijk
 	goed.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>"De Gekozen Dood"
+<CENTER-PARAGRAPH><COLOR-BLUE>"Kiezen voor de dood"
 
 <CENTER-PARAGRAPH><COLOR-BLUE>  Wanneer het leven gevuld is met
 	niets dan wanhoop, kiezen sommige
@@ -374,7 +374,7 @@
 	En als het geluk hem gunstig gezind is,
 	moge zijn ziel gezalfd worden.<SEPARATORB>
 ---------------
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE> Rechts staat de dame.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Rechts staat de dame.
 	Links is de oude.
 
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>In het midden kruipt de andere.
@@ -397,28 +397,28 @@
 
 <CENTER-PARAGRAPH><COLOR-BLUE>[Joseph Barkin]
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Zijn ziekte lijkt te wortelen in
-	zijn overtuiging dat hij schuldig
-	is aan de dood van zijn dochter.
+<CENTER-PARAGRAPH><COLOR-BLUE>Zijn ziekte lijkt geworteld in
+	zijn schuldgevoel over de dood
+	van zijn dochter.
 	Zijn symptomen wijzen op een
-	psychose en paranoïde wanen.
+	psychose en paranoïde waanbeelden.
 	Normaal kalm, maar neigt tot
 	geweld als hij opgewonden raakt.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>[Joshua Lewis]
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Eerdere opnames en een lange lijst
-	van mishandeling, geweldpleging
-	en andere geweldsdelicten. Hij heeft
-	een sterk vervolgingscomplex en
-	lost dingen graag op met geweld.
-	Uiterste voorzichtigheid geboden.<SEPARATORB>
+	aan mishandelingen, geweldplegingen
+	en andere delicten. Hij heeft
+	een sterk achtervolgingscomplex
+	en lost dingen op met geweld.
+	Uiterste voorzichtigheid is gepast.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>De aanleg voor deze ziekte zit in
 	ieder mens, en onder de juiste
 	omstandigheden zou elke man of
 	vrouw, net als hij, naar "de
-	andere kant" gedreven worden.
+	andere kant" worden gedreven.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>"De andere kant" is misschien niet
 	de beste omschrijving. Er staat
@@ -428,24 +428,23 @@
 	elkaar kruisen. Een plek die zowel
 	dichtbij als ver weg is.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Sommigen zeggen dat het niet eens
+<CENTER-PARAGRAPH><COLOR-BLUE>Men zegt dat het niet eens
 	een ziekte is. Daar ben ik het niet
 	mee eens. Ik ben arts, geen
-	filosoof of zelfs psychiater.
+	filosoof of psychiater.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Maar soms moet ik mezelf deze
-	vraag stellen. Het is waar dat zijn
+<CENTER-PARAGRAPH><COLOR-BLUE>Maar toch stel ik mezelf
+	deze vraag. Het klopt dat zijn
 	fantasieën voor ons niets anders
 	zijn dan verzinsels van een
 	rusteloze geest. Maar voor hem is
-	er simpelweg geen andere
-	werkelijkheid. Bovendien is hij
-	daar gelukkig.
+	er geen andere werkelijkheid.
+	Bovendien, hij is daar gelukkig.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Dus waarom, vraag ik mezelf af,
+<CENTER-PARAGRAPH><COLOR-BLUE>Dus waarom, vraag ik me af,
 	waarom moeten we hem in naam van
 	zijn genezing pijnlijk terugslepen
-	in onze eigen werkelijkheid?
+	in onze werkelijkheid?
 
 Er is nog iets bijgeschreven.
 
@@ -460,7 +459,7 @@ Er is nog iets bijgeschreven.
 	zo'n beetje alles wat ze kunnen
 	uitdrukken met 4 cijfers.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Hoe dan ook, moet de deurcode naar 
+<CENTER-PARAGRAPH><COLOR-BLUE>Hoe dan ook, moet de deurcode naar
 	de patiëntenvleugel echt zo vaak
 	worden veranderd?<SEPARATORB>
 ---------------
@@ -468,7 +467,7 @@ Er is nog iets bijgeschreven.
 	iets om deze demon te bestrijden
 	bescherming zoeken is zinloos hij
 	is mijn instrument hij moet mijn
-	bevelen opvolgen ja, de kist is
+	bevelen opvolgen ja de kist is
 	nutteloos
 
 <CENTER-PARAGRAPH><COLOR-BLUE>nu mag ik het niet vergeten <VARIABLE-01>
@@ -485,78 +484,79 @@ Er is nog iets bijgeschreven.
 	me niet bang dus niemand kan
 	stoppen wie ik ben ik weet niet
 	wie ik ben is wie ik ben is wie
-	ik ben is<SEPARATORB>
+	ik ben is...<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>9 mei
 	  Regen.
-	  De hele dag uit het raam gestaard.
-	  Vredig hier - niets te doen.
+	  Ik heb de hele dag uit het raam
+	  gestaard.
+	  Het is vredig hier en ik heb
+	  niets te doen.
 	  Mag nog steeds niet naar buiten.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>10 mei
 	  Het regent nog steeds.
 	  Een beetje met de dokter gepraat.
-	  Zouden ze me gered hebben als
+	  Zouden ze me ook gered hebben als
 	  ik geen gezin had om te voeden?
 	  Ik weet dat ik zielig ben, zwak.
 	  Niet iedereen kan sterk zijn.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>11 mei
-	  Weer regen.
-	  De medicijnen maakten me vandaag
-	  misselijk.
-	  Als ik alleen beter ben als ik
-	  gedrogeerd ben, wie ben ik dan?
+	  Alweer regen.
+	  De medicijnen maakten me misselijk.
+	  Als ik me alleen beter voel wanneer
+	  ik gedrogeerd ben, wie ben ik dan?
 
 <CENTER-PARAGRAPH><COLOR-BLUE>12 mei
-	  Regen zoals gewoonlijk.
-	  Ik wil niemand nog meer tot last
-	  zijn, maar ik ben hoe dan ook
-	  een last.
-	  Kan het echt zo'n zonde zijn om
-	  te vluchten in plaats van vechten?
+	  Regen, zoals gewoonlijk.
+	  Ik wil niemand nog meer tot last zijn,
+	  maar ik ben hoe dan ook een last.
+	  Is het echt een zonde om te vluchten,
+	  in plaats van te vechten?
 
-<CENTER-PARAGRAPH><COLOR-BLUE>  Sommigen zeggen dat misschien,
+<CENTER-PARAGRAPH><COLOR-BLUE>  Sommigen zeggen van wel,
 	  maar zij hoeven niet in mijn
 	  schoenen te staan.
-	  Het is misschien egoïstisch, maar
-	  het is wat ik wil.
-	  Het is zo te zwaar.
+	  Het is misschien egoïstisch,
+	  maar het is wat ik wil.
+	  Het is gewoon zo zwaar.
 	  Het is gewoon te zwaar....
 
 <CENTER-PARAGRAPH><COLOR-BLUE>13 mei
 	  Het is opgeklaard.
 	  De dokters hebben me verteld dat ik
-	  ontslagen ben - dat ik naar huis
-	  moet.
+	  ontslagen ben - dat ik naar huis mag.
 	  Ik<LONG-LINE-PATIENTS-DIARY><SEPARATORB>
 ---------------
-<CENTER-PER-LINE><COLOR-BLUE><GLOBALYOFFSET-TERNNUMBERS>Draai draai draai de nummers
-	liever niet vergeten
-	Daarom schrijf ik ze hier op
-	De andere, mijn geheime naam<SEPARATORB>
+<CENTER-PER-LINE><COLOR-BLUE><GLOBALYOFFSET-TERNNUMBERS>Draaj draaj draaj de nummurs
+	liever niet vergeeten
+	Daarom schrijv ik se hier
+	De andere is mijn gehijme naam<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Louise
-	Ik zal voor altijt voor je zorgen.
-	Dat is mijn lot!<SEPARATORB>
+	Ik sal voor altijt voor je zorgu.
+	Dat is mijn lod!<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Ze is een engel die niemand kent
-	alleen ik kan de Vrouwe van de Deur
-	zien ze kunnen niet over haar Brug
-	van Draad lopen ze vallen door het
-	gewicht van hun misdaden.
+<CENTER-PARAGRAPH><COLOR-BLUE>Zij is een engel die niemand kent
+	alleen ik zie de Vrouwe van de Deur
+	over haar Brug van Draad
+	komen zij niet
+	ze storten neer onder het gewicht
+	van hun misdaden.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Als opgezwollen en lelijke lijken
-	verslindt ze hun zonden
-	zonde en zondaar allebei ze redt
-	me ze is een engel.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Als opgezwollen lelijke lijken
+	slokt ze hen op zonden en al
+	zonde en zondaar
+	maar mij redt ze
+	ze is een engel.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb de sleutel van de direkteur -
-	van het moeseum. Ik heb het agter de
-	biddende vrouw ferstopt toen we weg
-	ginge voor een uitje. Ik heb het
-	gepakt maar niet gestoolen. Ik ben
-	geen diev.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb de museum sleutol
+	van de direktur. Ik heb het agter de
+	biddende vrou ferstopt tijdens ons
+	uitje. Ik heb het aleen gepakt
+	maar niet gestoolen.
+	Ik ben geen diev.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>"Landschap aan het water"
 
@@ -581,9 +581,8 @@ Er is nog iets bijgeschreven.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Het lijkt misschien een typisch
 	spookverhaal, zoals je dat in veel
-	oude stadjes in het hele land
-	vindt. Maar in dit geval is de
-	legende waar.
+	oude stadjes in het hele land vindt.
+	Maar in dit geval is de legende waar.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Op een mistige novemberdag in
 	1918 keerde de Little Baroness,
@@ -596,12 +595,11 @@ Er is nog iets bijgeschreven.
 	gezonken." Ondanks een uitgebreide
 	zoektocht door de politie is tot
 	op heden geen enkel wrakstuk
-	gevonden, noch een van de 14
-	lichamen van passagiers of
-	bemanning.
+	gevonden, noch een van de 14 lichamen
+	van passagiers of bemanning.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>In 1939 vond er een nog vreemder
-	incident plaats.
+<CENTER-PARAGRAPH><COLOR-BLUE>In 1939 vond er een
+	nog vreemder incident plaats.
 
 Er zijn veel pagina's uitgescheurd.
 
@@ -812,58 +810,50 @@ Er zijn veel pagina's uitgescheurd.
 	een schande voor ons allen.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Dhr. James Sunderland,
-	De videoband die u hier vergeten bent
-	wordt bewaard op het kantoor op
-	de begane grond.<SEPARATORB>
+	De videoband die u hier
+	vergeten bent, wordt bewaard
+	op het kantoor op de begane grond.<SEPARATORB>
 ---------------
-<COLOR-BLUE>"Mistige dag,
+<COLOR-BLUE>"Een mistige dag,
 	 overblijfselen van het Oordeel"<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Gang patiëntenvleugel 3e verd. - 7335<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Ik ga alles opschrijven wat ik tot
-	nu toe heb geleerd. Misschien zal
-	dat jou op de een of andere manier
-	helpen.
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik schrijf alles op wat ik weet.
+	Misschien heb je er iets aan.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Als je dit leest,
-	betekent het waarschijnlijk dat ik
-	al dood ben.<SEPARATORB>
+	ben ik waarschijnlijk al dood.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Ik zag die demonen. Ze waren er,
 	dat weet ik zeker. Maar mijn vriend
-	zegt dat hij niets heeft gezien.
-	Als dat waar is, betekent dit dan
-	dat wat ik zag een illusie was?
+	zegt dat hij niets zag.
+	Was het dan een illusie?
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Maar of die demon die mensen at nu
-	echt was, of slechts een soort
-	hallucinatie die mijn geest heeft
-	verzonnen: één ding weet ik zeker,
-	ik ben alle hoop voorbij.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Of die demon nu echt mensen at,
+	of alleen in mijn hoofd bestond,
+	één ding weet ik zeker:
+	Voor mij is er geen hoop meer.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Het lijkt erop dat ze worden
-	aangetrokken door licht. Daarom zijn
-	mensen die licht nodig hebben hun
-	natuurlijke prooi. Ze reageren ook
-	sterk op geluid.
+<CENTER-PARAGRAPH><COLOR-BLUE>Licht lijkt ze aan te trekken.
+	Daarom zijn mensen, die licht
+	nodig hebben, hun natuurlijke prooi.
+	Ze reageren ook sterk op geluid.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Als je wilt blijven leven, kun je
-	beter gewoon in het donker gaan
-	zitten en stil blijven. Maar zelfs
-	dat zal je waarschijnlijk niet
-	redden.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Wil je blijven leven?
+	Blijf dan stil in het donker zitten.
+	Maar ook dat zal je
+	waarschijnlijk niet redden.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>Als je ze wilt bevechten, is het
-	belangrijkste dat je rustig blijft.
-	Het is gevaarlijk om een wapen af
-	te vuren als je gek bent van angst.
+<CENTER-PARAGRAPH><COLOR-BLUE>Als je tegen ze wilt vechten,
+	blijf dan vooral rustig.
+	Schieten is gevaarlijk
+	als je gek bent van angst.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Richt goed en haal dan de trekker
-	over. En vergeet niet ze af te
-	maken. Ik denk dat je de meeste van
-	die wezens kunt doden, ook al zijn
-	ze taaier dan mensen.<SEPARATORB>
+<CENTER-PARAGRAPH><COLOR-BLUE>Richt goed en haal de trekker over.
+	En vergeet niet ze af te maken.
+	De meeste kun je wel doden,
+	al zijn ze taaier dan mensen.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Ren weg.<SEPARATORB>
 ---------------
@@ -889,8 +879,8 @@ Er zijn veel pagina's uitgescheurd.
 	te worden, is niet moedig genoeg
 	om er zelf in te staren.
 
-<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De waarheid kan alleen worden
-	geleerd door verder te gaan.
+<CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>De waarheid leer je alleen
+	door voorwaarts te gaan.
 
 <CENTER-PER-LINE><CENTER-PARAGRAPH><COLOR-BLUE>Volg de kaart.
 	Er is een brief en een moersleutel.<SEPARATORB>
@@ -906,7 +896,7 @@ Er zijn veel pagina's uitgescheurd.
 	Aan de voet van de biddende
 	vrouw, in de grond,
 	in een kist.
-	Om die te openen heb ik een
+	Om die te openen heb je een
 	moersleutel nodig.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Mijn patiënt heeft het daar
@@ -947,7 +937,7 @@ Er zijn veel pagina's uitgescheurd.
 ---------------
 <COLOR-BLUE>Vrouw in Vlucht<SEPARATORB>
 ---------------
-<COLOR-BLUE>436 Mensen bij een Recital<SEPARATORB>
+<COLOR-BLUE>436 Mensen bij een Voorstelling<SEPARATORB>
 ---------------
 <CENTER-PER-LINE>Kaart gevonden op de bar
 ---------------
@@ -971,11 +961,11 @@ Er zijn veel pagina's uitgescheurd.
 	leven en bestaan ook moge zijn, de
 	menselijke aard is blijvend.<SEPARATORB>
 ---------------
-<CENTER-PER-LINE>Binnenste Tuin Grafsteen
+<CENTER-PER-LINE>Grafsteen in de binnentuin
 ---------------
 <CENTER-PER-LINE>Plantenencyclopedie: Acacia
 ---------------
-<CENTER-PER-LINE>"Verloren Herinneringen"
+<CENTER-PER-LINE>"Verloren herinneringen"
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Met jou stierf de vreugde.
 	Alleen wanhoop en een toekomst
@@ -1023,10 +1013,10 @@ Er zijn veel pagina's uitgescheurd.
 	het een vreedzame dood en een
 	verlossing van verdriet betekende.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>"Verloren Herinneringen"
+<CENTER-PARAGRAPH><COLOR-BLUE>"Verloren herinneringen"
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb het sterkste vertrouwen - je
-	mag het zelfs geloof noemen - in het
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb het sterkste vertrouwen, je
+	mag het zelfs geloof noemen, in het
 	wonder genaamd "Opstanding van de
 	Doden."
 

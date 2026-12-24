@@ -15,40 +15,39 @@ Ik heb een <COLOR-GREEN>roestkleurig ei<COLOR-WHITE>.<SEPARATORB>
 Ik heb een <COLOR-GREEN>scharlakenrood ei<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Ik heb het <COLOR-GREEN>roestkleurige ei<COLOR-WHITE>
-	in de deur gelegd.<SEPARATORB>
+	in de deur gezet.<SEPARATORB>
 ---------------
 Ik heb het <COLOR-GREEN>scharlakenrode ei<COLOR-WHITE>
-	in de deur gelegd.<SEPARATORB>
+	in de deur gezet.<SEPARATORB>
 ---------------
 Piramidekop beweegt niet.
-	Ik hoef me geen zorgen meer
-	om hem te maken.<SEPARATORB>
+	Hij vormt geen gevaar meer.<SEPARATORB>
 ---------------
 James!
 ---------------
 Stop!
 	Laat haar met rust!!
 ---------------
-Laat ons allebei verdomme met rust!
+Laat ons met rust, verdomme!
 ---------------
 Ik was zwak.
 ---------------
 Daarom had ik jou nodig.
 ---------------
-Had ik iemand nodig die me strafte
+Iemand die me strafte
 	voor mijn zonden.
 ---------------
 Maar dat is nu allemaal voorbij...
 ---------------
 Ik ken de waarheid.
-	Nu is het tijd om dit te beëindigen.
+	Dit moet nu eindigen.
 ---------------
 Wat wil je, James?
 ---------------
 Ik, eh, ik heb bloemen voor je.
 ---------------
 Bloemen?
-	Ik wil geen verdomde bloemen.
+	Ik hoef die verdomde bloemen niet.
 ---------------
 Ga nou maar naar huis.
 ---------------
@@ -57,22 +56,21 @@ Mary, wat zeg je nou?
 Kijk dan! Ik ben walgelijk!
 	Ik verdien geen bloemen.
 ---------------
-Door de ziekte en de
-	medicijnen zie ik eruit als een monster.
+Door de ziekte en de medicijnen
+	lijk ik wel een monster.
 ---------------
-Nou, waar kijk je naar?
+Nou, wat kijk je?
 ---------------
 Maak dat je wegkomt!
 ---------------
 Laat me nou eens met rust!
 ---------------
-Ik heb voor niemand nut.
-	Ik ben toch binnenkort dood.
+Niemand heeft iets aan mij.
+	Ik ga toch snel dood.
 ---------------
 Misschien vandaag, misschien morgen...
 ---------------
-Het zou makkelijker zijn als ze
-	me gewoon zouden doden.
+Maakten ze me maar gewoon dood.
 ---------------
 Maar het ziekenhuis verdient vast
 	een aardige cent aan mij.
@@ -81,7 +79,7 @@ Ze willen me in leven houden...
 ---------------
 Ben je hier nog steeds?
 ---------------
-Ik zei dat je moest gaan!
+Ik zei: ga weg!
 	Ben je doof?!
 ---------------
 Kom niet meer terug!
@@ -106,5 +104,4 @@ Help me...
 ---------------
 Piramidekop beweegt niet meer.
 
-Het lijkt erop dat hij iets
-	vasthoudt.<SEPARATORB>
+Hij lijkt iets vast te houden.<SEPARATORB>

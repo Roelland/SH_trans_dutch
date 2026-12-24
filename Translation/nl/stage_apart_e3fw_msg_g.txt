@@ -1,21 +1,21 @@
 ﻿--------------- strings=10 language=german
 ---------------
-Ik heb een <COLOR-GREEN>pistool<COLOR-WHITE> gekregen.<SEPARATORB>
+Ik heb een <COLOR-GREEN>pistool<COLOR-WHITE>.<SEPARATORB>
 ---------------
-De muur is bezaaid met kogelgaten.<SEPARATORB>
+De muur zit vol kogelgaten.<SEPARATORB>
 ---------------
 Er liggen lege hulzen op de grond.<SEPARATORB>
 ---------------
-Er ligt een sleutel op de grond aan
-	de andere kant van de tralies.
+Aan de andere kant van de tralies
+	ligt een sleutel op de grond.
 
-Als ik mijn arm uitstrek, kan ik
-	hem misschien net bereiken.
+Als ik mijn arm uitstrek,
+	kan ik er misschien net bij.
 
 Raap je hem op?<SELECT-YES-OR-NO>
 ---------------
-Ik kan hem niet bereiken, hoe ver ik
-	ook reik.
+Hoe ver ik ook reik,
+	ik kan er niet bij.
 
 Maar wie is dat kind?<SEPARATORB>
 ---------------
@@ -27,5 +27,5 @@ Hé, wacht!
 ---------------
 Verdomme!
 ---------------
-Het is een winkelwagen.
+Een winkelwagen.
 	Wat doet die hier?<SEPARATORB>

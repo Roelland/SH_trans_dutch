@@ -38,40 +38,39 @@ De titel is "Bloedrode Ceremonie"
 	tot de rand gevuld met de witste
 	wijn, in u begint alles.<SEPARATORB>
 ---------------
-Ik heb het <COLOR-GREEN>boek "Bloedrode
-	Ceremonie"<COLOR-WHITE>.<SEPARATORB>
+Ik heb het <COLOR-GREEN>boek
+	"Bloedrode Ceremonie"<COLOR-WHITE>.<SEPARATORB>
 ---------------
 Gaat Mary dood?
-	Je... je maakt zeker een grap...
+	Dat... dat is een grap, toch?
 ---------------
 Het spijt me heel erg.
 ---------------
-Maar jij bent dokter!
-	Het is jouw werk om mensen te genezen!
+Maar u bent dokter!
+	U moet mensen genezen!
 ---------------
-Hoe kun je haar zomaar laten sterven!?
+Hoe kunt u haar
+	zomaar laten sterven!?
 ---------------
-Kalmeer alsjeblieft.
+Rustig, alstublieft.
 ---------------
-Als haar arts beloof ik je dat ik
-	doe wat ik kan.
+Als haar arts beloof ik u
+	dat ik doe wat ik kan.
 ---------------
-Maar... er is nog altijd geen goede
-	behandeling voor haar ziekte.
+Maar... er is nog altijd
+	geen goede behandeling.
 ---------------
 Hoe lang heeft ze nog?
 ---------------
-Dat weet ik helaas niet zeker.
+Dat weet ik helaas niet.
 ---------------
 Hooguit drie jaar.
 	Misschien zes maanden...
 ---------------
-Dat valt niet met zekerheid
-	te zeggen.
+Ik kan het niet met zekerheid zeggen.
 ---------------
 Er ligt hier een boek.
-	Het lijkt me niet bijzonder
-	nuttig.<SEPARATORB>
+	Het lijkt me niet nuttig.<SEPARATORB>
 ---------------
 Hier liggen toeristenfolders.
-	Daar heb ik nu geen interesse in.<SEPARATORB>
+	Die interesseren me nu niet.<SEPARATORB>

@@ -114,14 +114,14 @@ Hand names stay as in the original game: **Henry** (hour hand), **Mildred** (min
 | Book: "Lost Memories" / "Crimson Ceremony" | Boek "Verloren Herinneringen" / Boek "Bloedrode Ceremonie" | boek "Verloren Herinneringen" |
 | White chrism | Wit chrisma | het witte chrisma |
 | Acacia key | Acaciasleutel | |
-| Put on shelf | Op de plank leggen (small font, XOFFSET spacing — test in game) | |
-| Options (item_x #251) | Opties | |
+| Put on shelf | **Berg op**; messages: "in de kast gelegd", never "plank" — it is a metal cabinet (Roel's choice, 2026-12-21) (small font, XOFFSET spacing — test in game) | |
+| Options (item_x #251) | Optie | |
 
 ## 4. Recurring words
 
 | English | Dutch |
 |---|---|
-| Memo (menu) | Notities |
+| Memo (menu) | Notitie |
 | memo / note (in text) | notitie; "briefje" for a small note on a door |
 | riddle / puzzle | raadsel (the poem), puzzel (the mechanism) |
 | elevator | lift |
@@ -132,7 +132,7 @@ Hand names stay as in the original game: **Henry** (hour hand), **Mildred** (min
 | ammo | munitie |
 | Lady (riddles) | Dame |
 | Patient Wing (hospital) | patiëntenvleugel |
-| Inventory menu: Use / Equip / Unequip / Examine / Combine / Command | **Gebruik** / **Gebruik** / Afleggen / **Onderzoek** / Combineren / Acties (Roel's choice after playtest, 2026-11-29) |
+| Inventory menu: Use / Equip / Unequip / Examine / Combine / Command | Gebruik / Gebruik / Leg af / Onderzoek / Combineer / Actie; also Herlaad, Pas volume aan. **Whole inventory menu in the singular / verb stem** (Gebruik, not Gebruiken; Notitie, not Notities) — Roel's choice, 2026-12-21 |
 | Item descriptions | max **52 characters per line, 3 lines** (same as English) |
 
 ## 5. Text that appears in several files — master copy

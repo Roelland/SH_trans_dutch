@@ -1,8 +1,8 @@
 ﻿--------------- strings=28 language=german
 ---------------
-Ja.
+Ja
 ---------------
-Nee.
+Nee
 ---------------
 Het is te donker
 	om de kaart te lezen.<SEPARATORB>

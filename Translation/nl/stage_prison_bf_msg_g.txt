@@ -1,46 +1,45 @@
 ﻿--------------- strings=10 language=german
 ---------------
-Ik kan daar maar beter niet in
-	rondneuzen. Ik wil niet weten
+Ik laat het met rust.
+	Ik wil niet weten
 	wat erin zit.<SEPARATORB>
 ---------------
 Er zit een gat in de vloer.
-	Ik kan de bodem niet zien.
+	De bodem is niet zichtbaar.
 
 Hoe diep zou het zijn?
 
-Ga je naar beneden?<SELECT-YES-OR-NO>
+Daal je af?<SELECT-YES-OR-NO>
 ---------------
-Nog een gat... Moet ik daar echt
-	doorheen springen?
+Nog een gat...
+	Moet ik erin springen?
 
-Ga je naar beneden?<SELECT-YES-OR-NO>
+Daal je af?<SELECT-YES-OR-NO>
 ---------------
 Het slot is kapot.
-	Ik krijg het niet open.
+	Het gaat niet open.
 
-Als ik bij de deur kom, ruik ik
-	een rottingsgeur van binnen
-	komen.<SEPARATORB>
+Zodra ik bij de deur ben,
+	ruik ik een rottingsgeur.<SEPARATORB>
 ---------------
-Het lijk stinkt misselijkmakend
+Het lichaam stinkt
 	naar rottend vlees.<SEPARATORB>
 ---------------
-Dit lijk... in dit gat?<SEPARATORB>
+Een lichaam... in dit gat?<SEPARATORB>
 ---------------
-Bewoog dat nou, of was het
-	maar mijn verbeelding?<SEPARATORB>
+Bewoog hij!? Of was het
+	mijn verbeelding?<SEPARATORB>
 ---------------
 Mijn god...
 	In het gat...
 
 ... Dat heb ik niet gezien.<SEPARATORB>
 ---------------
-Er komt een afschuwelijke stank
-	uit het gat.<SEPARATORB>
+Een afschuwelijke stank
+	komt uit het gat.<SEPARATORB>
 ---------------
 Er zit iets in het gat.
 	Het lijkt wel...
 
 Het is helemaal in stukken...
-	Nee, ik kan niet meer kijken...<SEPARATORB>
+	Nee, ik kan het niet aanzien...<SEPARATORB>

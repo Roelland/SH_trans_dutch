@@ -1,13 +1,13 @@
 ﻿--------------- strings=5 language=german
 ---------------
 Er staat hier een videorecorder.
-	Die kan ik volgens mij gebruiken.<SEPARATORB>
+	Die kan ik gebruiken.<SEPARATORB>
 ---------------
-Ik heb een videoband uit de
-	videorecorder gehaald.<SEPARATORB>
+Ik heb een videoband
+	uit de videorecorder gehaald.<SEPARATORB>
 ---------------
-Ik druk op de knop, maar er
-	gebeurt niets.<SEPARATORB>
+Ik druk op de knop.
+	Er gebeurt niets.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>hondensleutel<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------

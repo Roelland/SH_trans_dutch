@@ -2,8 +2,8 @@
 ---------------
 Mary!
 ---------------
-Wanneer houd je nou eens op
-	die fout te maken?
+Hoe vaak maak je
+	die fout nog?
 ---------------
 Mary is dood.
 	Jij hebt haar gedood.
@@ -11,27 +11,28 @@ Mary is dood.
 Maria?
 ---------------
 Jij bent het...
-	Maar ik heb jou niet meer nodig.
+	Maar ik heb je niet meer nodig.
 ---------------
 Wat?
-	Je maakt zeker een grap!
+	Dat meen je niet!
 ---------------
 Maar ik kan van jou zijn...
 	Ik zal er altijd voor je zijn.
 ---------------
-En ik zal nooit tegen je schreeuwen
-	of je slecht laten voelen.
+Ik zal nooit tegen je
+	schreeuwen of je kwetsen.
 ---------------
-Dat is wat je wilde.
+Dat wilde je toch.
 ---------------
 Ik ben anders dan Mary...
 	Hoe kun je me zo weggooien?
 ---------------
 Ik begrijp het nu.
 ---------------
-Het is tijd om deze nachtmerrie te stoppen.
+Deze nachtmerrie
+	moet nu stoppen.
 ---------------
-Nee! Dat laat ik je niet doen!
+Nee! Dat laat ik niet gebeuren!
 ---------------
 Je verdient het ook om te sterven, James.
 ---------------
@@ -41,27 +42,27 @@ James...
 ---------------
 Vergeef me...
 ---------------
-Ik zei toch dat ik wilde sterven,
-	James.
+Ik zei toch dat ik
+	wilde sterven, James.
 ---------------
-Ik wilde dat de pijn ophield.
+Ik wilde dat de pijn stopte.
 ---------------
 Daarom deed ik het, lieverd.
-	Ik kon gewoon niet toezien hoe je leed.
+	Ik kon je niet zien lijden.
 ---------------
 Nee.
 	Dat is niet waar...
 ---------------
-Je zei ook dat je 
+Je zei ook dat je
 	niet wilde sterven.
 ---------------
-De waarheid is, ik haatte je.
-	Ik wilde dat je verdween.
+De waarheid is... ik haatte je.
+	Ik wilde van je af.
 ---------------
 Ik wilde mijn leven terug...
 ---------------
-James... Als dat waar was, waarom
-	kijk je dan zo verdrietig?
+James... Als dat waar was,
+	waarom kijk je dan zo verdrietig?
 ---------------
 Mary...
 ---------------
@@ -73,4 +74,4 @@ Alsjeblieft...
 Ga verder met je leven.
 ---------------
 Ik kan nu niet meer terug.
-	Dit is niet het moment om weg te lopen.<SEPARATORB>
+	Ik mag nu niet weglopen.<SEPARATORB>

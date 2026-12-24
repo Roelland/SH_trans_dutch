@@ -5,9 +5,8 @@ Ken jij een klein meisje
 ---------------
 Waarom vraag je me dat?
 ---------------
-Deze brief, "AAN MIJN LIEFSTE
-	PAPA..." Hij is van een meisje dat
-	Amy Baldwin heet.
+Deze brief, "AAN MIJN LIEFSTE PAPA..."
+	Hij is van een meisje, Amy Baldwin.
 ---------------
 Ben jij "PAPA"?
 ---------------
@@ -34,18 +33,18 @@ Ernest,
 Het spijt me.
 	Het spijt me dat ik je eraan herinnerde.
 ---------------
-Je hoeft je niet te verontschuldigen.
+Je hoeft geen sorry te zeggen.
 	Je hebt me nergens aan herinnerd.
 ---------------
 Ik ben het nooit vergeten...
 ---------------
 Maria.
 ---------------
-Sommige dingen vergeten we en
-	sommige dingen kunnen we nooit vergeten.
+Sommige dingen vergeten we,
+	andere kunnen we nooit vergeten.
 ---------------
-Het is vreemd... Ik weet niet welke
-	van de twee droeviger is.
+Het is vreemd...
+	Ik weet niet wat droeviger is.
 ---------------
 Het is tien jaar geleden, maar toch...
 ---------------
@@ -77,7 +76,7 @@ In het appartement hiernaast staat
 	een flesje met een witte vloeistof.
 ---------------
 Ik weet niet precies waar,
-	maar ik weet dat het daar ergens is.
+	maar het is daar ergens.
 ---------------
 Ik moet het hebben.
 ---------------
@@ -87,41 +86,39 @@ Alsjeblieft...
 ---------------
 Waarom haal je het niet zelf?
 ---------------
-Als ik kon, geloof me, dan deed ik het.
+Geloof me, als ik kon, deed ik het.
 	Maar ik...
 ---------------
 ... Wit?
 ---------------
-Ik doe de deur naar het
-	trappenhuis open.
+Ik open de deur naar het trappenhuis.
 ---------------
 Ernest, geloof je echt
 	dat het zal werken?
 ---------------
 Ik weet het niet...
 ---------------
-Nou, dat geeft niet. Ik vecht best
-	voor een onmogelijke zaak.
+Nou, dat geeft niet.
+	Ik vecht best voor een verloren zaak.
 ---------------
-Het is in elk geval beter dan opgeven
+Het is beter dan opgeven
 	en niets doen.
 ---------------
 Maria... dank je.
 ---------------
-Denk je dat wonderen echt
-	kunnen gebeuren?
+Geloof je echt in wonderen?
 ---------------
 Dit is Silent Hill.
 ---------------
-Ja, misschien is dat juist het probleem.
+Ja, misschien is dat het probleem.
 ---------------
 Ach Maria... Je denkt te veel na.
 	Ik kom hier vandaan. Dit is mijn stad.
 ---------------
 Dank je, Maria.
 ---------------
-Dat is het enige wat ik niet
-	zelf kon halen.
+Dat is het enige
+	wat ik niet zelf kon halen.
 ---------------
 Toen ik erachter kwam,
 	kon ik dit huis niet meer uit.
@@ -135,8 +132,8 @@ Maria, de Goden zijn hier.
 Dat weet jij ook.
 	Jij bent in deze stad geboren.
 ---------------
-Ik weet niet of "God" het
-	juiste woord is.
+Ik weet niet of "God"
+	het juiste woord is.
 ---------------
 Geloof jij in het Lot?
 ---------------
@@ -146,7 +143,7 @@ Dan is het goed.
 ---------------
 Ernest, mag ik dit openmaken?
 ---------------
-Dit is een doodlopend stuk.
+Dit loopt dood.
 	Hierachter is niets.
 ---------------
 Dat weet ik.
@@ -171,8 +168,8 @@ Weet jij... iets?
 Ja.
 	Maria, jij bent...
 ---------------
-Hoe dan ook, dat denk jij maar.
-	Je weet eigenlijk helemaal niets.
+Dat denk jij maar.
+	Eigenlijk weet je helemaal niets.
 ---------------
 Dat is goed.
 ---------------
@@ -183,20 +180,20 @@ Ik heb een <COLOR-GREEN>plattegrond van de villa<COLOR-WHITE>.<SEPARATORB>
 De open haard is dichtgetimmerd.
 	Er staat <COLOR-BLUE>"Niet gebruiken"<COLOR-WHITE> op.<SEPARATORB>
 ---------------
-Om de een of andere reden staat er een
-	ladder in de open haard die omhoog gaat.
+Vreemd genoeg staat er een ladder
+	in de open haard, naar boven.
 
-Halverwege zie ik iets wat
-	op een gat lijkt.
+Halverwege zie ik iets
+	wat op een gat lijkt.
 
 Klim je de ladder op?<SELECT-YES-OR-NO>
 ---------------
 Ga je de ladder af?<SELECT-YES-OR-NO>
 ---------------
-Er zit een vierkante uitsparing in het
-	midden van de grafsteen.
+Midden in de grafsteen zit
+	een vierkante uitsparing.
 
-En daarboven staat een zorgvuldig
+Daarboven staat een zorgvuldig
 	uitgehakt grafschrift.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Met jou stierf de vreugde.
@@ -229,18 +226,17 @@ Haal je het bord eruit?<SELECT-YES-OR-NO>
 ---------------
 Het bord zit erin.
 
-De gaten in de borden overlappen
-	elkaar. Ik kan de andere kant
-	nog zien.
+De gaten in de borden overlappen.
+	Ik kan de andere kant nog zien.
 
 Haal je het bord eruit?<SELECT-YES-OR-NO>
 ---------------
 Er zitten drie borden in.<SEPARATORB>
 ---------------
-<CENTER-PARAGRAPH><COLOR-BLUE>"Verloren Herinneringen"
+<CENTER-PARAGRAPH><COLOR-BLUE>"Verloren herinneringen"
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb het sterkste vertrouwen - je
-	mag het zelfs geloof noemen - in het
+<CENTER-PARAGRAPH><COLOR-BLUE>Ik heb het sterkste vertrouwen, je
+	mag het zelfs geloof noemen, in het
 	wonder genaamd "Opstanding van de
 	Doden."
 
@@ -289,8 +285,8 @@ De luiken zijn dicht.
 ---------------
 Dood...<SEPARATORB>
 ---------------
-Toen de drie borden elkaar
-	overlapten, kwam de sleutel los.<SEPARATORB>
+Toen de drie borden overlapten,
+	kwam de sleutel los.<SEPARATORB>
 ---------------
 Ik heb het <COLOR-GREEN>witte bord<COLOR-WHITE> eruit gehaald.<SEPARATORB>
 ---------------
@@ -315,11 +311,11 @@ Gewoon een rij servies.
 Er zit niets in.
 	Jammer...<SEPARATORB>
 ---------------
-Het is een schilderij van bloemen.<SEPARATORB>
+Een schilderij van bloemen.<SEPARATORB>
 ---------------
-Het is een stilleven.<SEPARATORB>
+Een stilleven.<SEPARATORB>
 ---------------
-Het is een wereldbol.
+Een wereldbol.
 	Daar heb ik niets aan.<SEPARATORB>
 ---------------
 Ik heb geen reden om te bellen.<SEPARATORB>
@@ -328,27 +324,25 @@ Een vitrine met siervaatwerk.
 	Niet erg interessant.<SEPARATORB>
 ---------------
 Hier staan een dweil en een emmer.
-	Ik heb toch geen zin
-	om schoon te maken.<SEPARATORB>
+	Ik heb toch geen zin om schoon te maken.<SEPARATORB>
 ---------------
-Hier is niets wat ik nu kan gebruiken.<SEPARATORB>
+Hier heb ik nu niets aan.<SEPARATORB>
 ---------------
 Hier kan ik niet door.
 	Er staat een muur in de weg.<SEPARATORB>
 ---------------
-De boekenkast staat vol met
-	complete reeksen
-	moeilijk uitziende boeken.
+De boekenkast staat vol met complete
+	reeksen moeilijk uitziende boeken.
 
-Daar heb ik geen interesse in.<SEPARATORB>
+Dat interesseert me niet.<SEPARATORB>
 ---------------
-Er staat hier een klok, maar hij
-	loopt niet meer.
+Er staat hier een klok,
+	maar hij loopt niet meer.
 
 Hier heb ik niets aan.<SEPARATORB>
 ---------------
 Er liggen boeken op het bureau.
-	Niets ziet er erg interessant uit.<SEPARATORB>
+	Niets lijkt erg interessant.<SEPARATORB>
 ---------------
 Amy's cadeau voor haar vader, Ernest.
 	Gevonden bij de verjaardagskaart.

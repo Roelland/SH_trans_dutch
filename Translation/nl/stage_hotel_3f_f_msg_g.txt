@@ -1,39 +1,39 @@
 ﻿--------------- strings=61 language=german
 ---------------
-Ik druk op de knop, maar er
-	gebeurt niets.<SEPARATORB>
+Ik druk op de knop.
+	Er gebeurt niets.<SEPARATORB>
 ---------------
 Er staat hier een videorecorder.
-	Die kan ik volgens mij gebruiken.<SEPARATORB>
+	Die kan ik gebruiken.<SEPARATORB>
 ---------------
-Ik heb een videoband uit de
-	videorecorder gehaald.<SEPARATORB>
+Ik heb een videoband
+	uit de videorecorder gehaald.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van het
-	hoteltrappenhuis<COLOR-WHITE> gebruikt.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel
+	van het hoteltrappenhuis<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van hotelkamer 312<COLOR-WHITE>
-	gebruikt.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel
+	van hotelkamer 312<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
-Ben je weer aan het filmen?
-	Kom op...
+Film je me weer?
+	Toe nou...
 ---------------
-Ik weet niet waarom, maar ik
-	vind het hier heerlijk.
+Ik weet niet waarom,
+	maar ik vind het hier heerlijk.
 ---------------
 Het is zo vredig.
 ---------------
 Weet je wat ik gehoord heb?
 ---------------
-Deze hele omgeving was vroeger
+Vroeger was dit hele gebied
 	een heilige plek.
 ---------------
 Ik snap wel waarom.
 ---------------
 Jammer dat we weg moeten...
 ---------------
-Beloof alsjeblieft dat je me er
-	nog eens mee naartoe neemt, James.
+Beloof me dat je me
+	nog eens meeneemt, James.
 ---------------
 Mary...
 ---------------
@@ -65,14 +65,14 @@ Ik heb haar vermoord.
 ---------------
 Moordenaar!
 ---------------
-Waarom heb je dat gedaan?!
+Waarom deed je dat?!
 	Ik haat je!!
 ---------------
 Ik wil haar terug!
-	Geef haar aan me terug!
+	Geef haar terug!
 ---------------
 Ik wist het!
-	Ze kon je niets schelen!
+	Je gaf niets om haar!
 ---------------
 Ik haat je, James!
 	Ik haat je! Ik haat je! Ik haat je!
@@ -100,7 +100,7 @@ Kom je daarom niet?
 ---------------
 Die stem...
 ---------------
-Schiet alsjeblieft op...
+Kom snel, alsjeblieft...
 ---------------
 Ben je verdwaald?
 ---------------
@@ -118,23 +118,23 @@ James...
 James... James... James...
 ---------------
 Er staat hier een televisie.
-	Ook al zit de stekker erin,
-	ik krijg alleen sneeuw.<SEPARATORB>
+	De stekker zit erin,
+	maar ik zie alleen ruis.<SEPARATORB>
 ---------------
 Er is niets te zien.<SEPARATORB>
 ---------------
-Ik heb de videorecorder niet meer nodig.<SEPARATORB>
+De videorecorder
+	heb ik niet meer nodig.<SEPARATORB>
 ---------------
 Er staat niets interessants
 	in het notitieboekje.<SEPARATORB>
 ---------------
-Er hangt een schilderij
-	aan de muur. Het lijkt op een
-	landschap van dit gebied.<SEPARATORB>
+Er hangt hier een schilderij.
+	Het lijkt op deze omgeving.<SEPARATORB>
 ---------------
 Sorry... Ah...
 ---------------
-Wie... wie ben jij..?
+Wie... wie ben jij...?
 ---------------
 Heb je hier een klein meisje gezien?
 ---------------
@@ -142,9 +142,9 @@ Kort, zwart haar...
 ---------------
 Waar heb je het over...?
 ---------------
-Hoe dan ook, luister...
+Maar goed, luister...
 ---------------
-Heb je mijn vrouw gezien...
-	ze heet Mary?
+Heb je mijn vrouw gezien?
+	Ze heet Mary.
 ---------------
 Aaarrgghhh!!!

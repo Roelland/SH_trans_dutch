@@ -181,9 +181,9 @@ Herstellen
 ---------------
 Instellingen wijzigen?
 ---------------
-Ja.
+Ja
 ---------------
-Nee.
+Nee
 ---------------
 Rondzoeken
 ---------------

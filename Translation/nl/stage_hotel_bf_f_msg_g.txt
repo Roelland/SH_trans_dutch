@@ -1,10 +1,9 @@
 ﻿--------------- strings=22 language=german
 ---------------
-Ik druk op de knop, maar er
-	gebeurt niets.<SEPARATORB>
+Ik druk op de knop.
+	Er gebeurt niets.<SEPARATORB>
 ---------------
-Hier staan allerlei soorten
-	blikvoer.<SEPARATORB>
+Hier staan allerlei conserven.<SEPARATORB>
 ---------------
 Er staat een blik zonder etiket.<SEPARATORB>
 ---------------
@@ -15,11 +14,11 @@ Een blik met gloeilampen.
 ---------------
 Er staat een lamp op de bar.
 
-Maar er zit geen gloeilamp in, dus
-	ik kan hem niet aandoen.<SEPARATORB>
+Maar hij gaat niet aan.
+	Er zit geen gloeilamp in.<SEPARATORB>
 ---------------
-Ik wilde de <COLOR-GREEN>barsleutel<COLOR-WHITE> gebruiken, maar
-	het is te donker voor het sleutelgat.<SEPARATORB>
+Het is te donker voor de <COLOR-GREEN>barsleutel<COLOR-WHITE>.
+	Ik zie het sleutelgat niet.<SEPARATORB>
 ---------------
 Ik heb een blik <COLOR-GREEN>verdunner<COLOR-WHITE>.<SEPARATORB>
 ---------------
@@ -36,38 +35,34 @@ Ik heb de <COLOR-GREEN>gloeilamp<COLOR-WHITE> erin gedraaid.<SEPARATORB>
 De koelkastdeur lijkt kapot.
 	Ik krijg hem niet open.<SEPARATORB>
 ---------------
-Het slot is kapot en
-	ik krijg het niet open.<SEPARATORB>
+Het slot is kapot.
+	Ik krijg het niet open.<SEPARATORB>
 ---------------
 Een vitrine met kunstaas.
 
-Vissen op het meer is blijkbaar
-	populair bij de
-	toeristen.
+Toeristen vissen blijkbaar
+	graag op het meer.
 
-Ik ben er niet goed in, dus ik heb
-	het hier nooit geprobeerd.<SEPARATORB>
+Ik ben er niet goed in,
+	dus ik heb het nooit geprobeerd.<SEPARATORB>
 ---------------
 Er staat hier een jukebox.
-	Hij speelt niet, dus hij is
-	vast kapot.<SEPARATORB>
+	Hij doet het niet.<SEPARATORB>
 ---------------
 De bar.
 
-Mary en ik hebben hier samen
-	heel wat lekkere drankjes gedronken.
+Hier hebben Mary en ik
+	samen wat gedronken.
 
-Soms lijkt het zo lang
-	geleden, en soms is het alsof
-	het gisteren was.<SEPARATORB>
+Soms lijkt het jaren geleden,
+	soms voelt het als gisteren.<SEPARATORB>
 ---------------
 Er staan lege wijnflessen.<SEPARATORB>
 ---------------
 Er staat hier een vaas.
-	Daar kan ik nu
-	niets mee.<SEPARATORB>
+	Daar heb ik nu niets aan.<SEPARATORB>
 ---------------
-Er hangt hier een schilderij.
-	Er is niets bijzonders aan.<SEPARATORB>
+Een schilderij.
+	Niets bijzonders.<SEPARATORB>
 ---------------
 <COLOR-BLUE>Venus Tears<SEPARATORB>

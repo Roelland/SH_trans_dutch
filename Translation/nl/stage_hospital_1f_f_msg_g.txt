@@ -1,10 +1,9 @@
 ﻿--------------- strings=49 language=german
 ---------------
-Maria en Laura zijn nog steeds
-	hier binnen. Ik kan ze niet
-	zomaar achterlaten.<SEPARATORB>
+Maria en Laura zijn hier nog.
+	Ik kan ze niet zomaar achterlaten.<SEPARATORB>
 ---------------
-Er ligt hier iets als een kaart.<SEPARATORB>
+Er ligt hier een soort kaart.<SEPARATORB>
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>[Jack Davis]
 
@@ -19,22 +18,22 @@ Er ligt hier iets als een kaart.<SEPARATORB>
 
 <CENTER-PARAGRAPH><COLOR-BLUE>[Joseph Barkin]
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Zijn ziekte lijkt te wortelen in
-	zijn overtuiging dat hij schuldig
-	is aan de dood van zijn dochter.
+<CENTER-PARAGRAPH><COLOR-BLUE>Zijn ziekte lijkt geworteld in
+	zijn schuldgevoel over de dood
+	van zijn dochter.
 	Zijn symptomen wijzen op een
-	psychose en paranoïde wanen.
+	psychose en paranoïde waanbeelden.
 	Normaal kalm, maar neigt tot
 	geweld als hij opgewonden raakt.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>[Joshua Lewis]
 
 <CENTER-PARAGRAPH><COLOR-BLUE>Eerdere opnames en een lange lijst
-	van mishandeling, geweldpleging
-	en andere geweldsdelicten. Hij heeft
-	een sterk vervolgingscomplex en
-	lost dingen graag op met geweld.
-	Uiterste voorzichtigheid geboden.<SEPARATORB>
+	aan mishandelingen, geweldplegingen
+	en andere delicten. Hij heeft
+	een sterk achtervolgingscomplex
+	en lost dingen op met geweld.
+	Uiterste voorzichtigheid is gepast.<SEPARATORB>
 ---------------
 Het lijkt te gaan over de patiënten
 	die hier zijn opgenomen. <SEPARATORB>
@@ -45,7 +44,7 @@ Er staat iets op geschreven.<SEPARATORB>
 	ieder mens, en onder de juiste
 	omstandigheden zou elke man of
 	vrouw, net als hij, naar "de
-	andere kant" gedreven worden.
+	andere kant" worden gedreven.
 
 <CENTER-PARAGRAPH><COLOR-BLUE>"De andere kant" is misschien niet
 	de beste omschrijving. Er staat
@@ -55,24 +54,23 @@ Er staat iets op geschreven.<SEPARATORB>
 	elkaar kruisen. Een plek die zowel
 	dichtbij als ver weg is.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Sommigen zeggen dat het niet eens
+<CENTER-PARAGRAPH><COLOR-BLUE>Men zegt dat het niet eens
 	een ziekte is. Daar ben ik het niet
 	mee eens. Ik ben arts, geen
-	filosoof of zelfs psychiater.
+	filosoof of psychiater.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Maar soms moet ik mezelf deze
-	vraag stellen. Het is waar dat zijn
+<CENTER-PARAGRAPH><COLOR-BLUE>Maar toch stel ik mezelf
+	deze vraag. Het klopt dat zijn
 	fantasieën voor ons niets anders
 	zijn dan verzinsels van een
 	rusteloze geest. Maar voor hem is
-	er simpelweg geen andere
-	werkelijkheid. Bovendien is hij
-	daar gelukkig.
+	er geen andere werkelijkheid.
+	Bovendien, hij is daar gelukkig.
 
-<CENTER-PARAGRAPH><COLOR-BLUE>Dus waarom, vraag ik mezelf af,
+<CENTER-PARAGRAPH><COLOR-BLUE>Dus waarom, vraag ik me af,
 	waarom moeten we hem in naam van
 	zijn genezing pijnlijk terugslepen
-	in onze eigen werkelijkheid?
+	in onze werkelijkheid?
 
 Er is nog iets bijgeschreven.
 
@@ -91,17 +89,18 @@ Er is nog iets bijgeschreven.
 	de patiëntenvleugel echt zo vaak
 	worden veranderd?<SEPARATORB>
 ---------------
-Ik druk op de knoppen, maar de
-	lift beweegt niet.<SEPARATORB>
+Ik druk op de knoppen,
+	maar de lift doet niets.<SEPARATORB>
 ---------------
 Ik heb de <COLOR-GREEN>"Paarse Stier"-sleutel<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Ik heb de <COLOR-GREEN>sleutel van de onderzoekskamer<COLOR-WHITE>
-	gebruikt.<SEPARATORB>
+Ik heb de <COLOR-GREEN>sleutel van de
+	onderzoekskamer<COLOR-WHITE> gebruikt.<SEPARATORB>
 ---------------
-Ik heb een <COLOR-GREEN>plattegrond van het ziekenhuis<COLOR-WHITE>.<SEPARATORB>
+Ik heb een <COLOR-GREEN>plattegrond
+	van het ziekenhuis<COLOR-WHITE>.<SEPARATORB>
 ---------------
-Waar ben je van plan heen te gaan?
+Waar wil je heen?
 ---------------
 Maar we hebben Laura nog niet gevonden.
 ---------------
@@ -111,7 +110,7 @@ Huh?
 ---------------
 Ken je mijn naam?
 ---------------
-Eddie heeft het me verteld.
+Dat zei Eddie.
 ---------------
 Die grote, dikke kletskous.
 ---------------
@@ -119,17 +118,17 @@ Hoe ken je Mary?
 ---------------
 Wat maakt het uit?
 ---------------
-Waarom kun je het me niet gewoon vertellen?
+Waarom zeg je het niet gewoon?
 ---------------
-Ga je tegen me schreeuwen als ik het niet doe?
+Ga je anders tegen me schreeuwen?
 ---------------
 Nee... dat doe ik niet.
 ---------------
 Ik was bevriend met Mary.
 ---------------
-We hebben elkaar ontmoet in het ziekenhuis.
+We kenden elkaar in het ziekenhuis.
 ---------------
-Het was vorig jaar.
+Dat was vorig jaar.
 ---------------
 Leugenaar!!
 ---------------
@@ -141,35 +140,32 @@ Maar vorig jaar... Mary was al...
 ---------------
 Het spijt me, Laura.
 ---------------
-Hoe dan ook, laten we gaan.
+Kom, laten we gaan.
 ---------------
-We kunnen later verder praten.
+We praten later verder.
 ---------------
 Dit is geen plek voor een kind.
 ---------------
-Er zijn hier allerlei vreemde
-	dingen...
+Er zijn hier allerlei
+	vreemde dingen...
 ---------------
-Hoe is het mogelijk dat je
-	geen schrammetje hebt!
+Hoe kan het dat je
+	nog geen schrammetje hebt!
 ---------------
 Waarom zou ik?
 ---------------
 <CENTER-PARAGRAPH><COLOR-BLUE>Gang patiëntenvleugel 3e verd. - 7335<SEPARATORB>
 ---------------
-Er is iets op het
-	prikbord geplakt. Maar het is eigenlijk
-	niets interessants.<SEPARATORB>
+Er hangt iets op het prikbord,
+	maar niets interessants.<SEPARATORB>
 ---------------
-Verschillende soorten papieren en
-	documenten. Maar er is niets
-	interessants voor mij.<SEPARATORB>
+Allerlei papieren en documenten.
+	Niets interessants voor mij.<SEPARATORB>
 ---------------
 Er is niets interessants.<SEPARATORB>
 ---------------
-Er hangen allerlei memo's
-	op. Maar er zit niets bijzonders
-	tussen.<SEPARATORB>
+Er hangen allerlei memo's,
+	maar niets bijzonders.<SEPARATORB>
 ---------------
 Er zit niets in.<SEPARATORB>
 ---------------
@@ -180,16 +176,15 @@ Er hangt een memo
 ---------------
 Het slot van het kluisje is kapot.<SEPARATORB>
 ---------------
-Documenten liggen verspreid
-	over de tafel. Er is niets
-	bijzonders bij.<SEPARATORB>
+Er liggen overal documenten
+	op tafel. Niets bijzonders.<SEPARATORB>
 ---------------
-Er liggen medische dossiers op
-	het bureau. Niets bijzonders.<SEPARATORB>
+Er liggen medische dossiers
+	op het bureau. Niets bijzonders.<SEPARATORB>
 ---------------
-De glazen kastdeur is open.
+De glazen kastdeur staat open.
 
-Wat is dit dossier?
+Wat is dit voor dossier?
 
 <COLOR-BLUE>Labuitslagen van een test op
 	persoonlijkheidsstoornissen.
