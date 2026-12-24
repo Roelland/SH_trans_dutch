@@ -35,7 +35,7 @@ De teksten staan in `.mes`-bestanden. Met de tool **sh2msg** worden de bewerkbar
 | `Translation/en/` | Het Engelse origineel van elk bestand, als referentie |
 | `Translation/GLOSSARY.md` | Vaste afspraken: termen, namen, itemnamen, opmaakregels |
 | `Translation/PROGRESS.md` | Logboek van het vertaal- en reviewwerk |
-| `Release/sh2e/etc/message/` | Hier komen de gebouwde `.mes`-bestanden. Bevat al de drie originele bestanden die het spel niet gebruikt (`item_msg_g`, `memo_msg_g`, `m_card_msg_g`), zodat het pakket compleet is, zoals de vertaalgids aanraadt |
+| `Release (plaats mij in gamefolder)/sh2e/etc/message/` | Hier komen de gebouwde `.mes`-bestanden. Bevat al de drie originele bestanden die het spel niet gebruikt (`item_msg_g`, `memo_msg_g`, `m_card_msg_g`), zodat het pakket compleet is, zoals de vertaalgids aanraadt |
 | `build.bat` | Bouwt de ondertitels in één keer (Windows) |
 | `RELEASE_NOTES.md` | Wat er per update is veranderd; reacties van testers zijn welkom |
 | `Software/sh2msg.exe` | Conversietool `.txt` ⇄ `.mes` (zie `Software/README.md` en `Software/ControlCodes.md`) |
@@ -45,8 +45,8 @@ De teksten staan in `.mes`-bestanden. Met de tool **sh2msg** worden de bewerkbar
 
 ## Bouwen en installeren
 
-1. Dubbelklik op **`build.bat`** (Windows). Die zet alle bestanden uit `Translation/nl/` om met sh2msg en zet de `.mes`-bestanden in `Release/sh2e/etc/message/`. Gaat er iets mis, dan meldt het script welk bestand niet is omgezet.
-2. Kopieer de map **`Release/sh2e`** naar de map van het spel, zodat de bestanden in `<map-van-het-spel>\sh2e\etc\message\` staan. Laat Windows bestaande bestanden vervangen.
+1. Dubbelklik op **`build.bat`** (Windows). Die zet alle bestanden uit `Translation/nl/` om met sh2msg en zet de `.mes`-bestanden in `Release (plaats mij in gamefolder)/sh2e/etc/message/`. Gaat er iets mis, dan meldt het script welk bestand niet is omgezet.
+2. Kopieer de map **`Release (plaats mij in gamefolder)/sh2e`** naar de map van het spel, zodat de bestanden in `<map-van-het-spel>\sh2e\etc\message\` staan. Laat Windows bestaande bestanden vervangen.
 3. Start het spel en kies in de opties de taal **Duits** (in het Nederlands: "Nederlands").
 
 ## In het spel testen

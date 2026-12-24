@@ -1,6 +1,7 @@
-# gebouwde ondertitels (maak ze met build.bat)
-Release/sh2e/etc/message/*.mes
-# originele, door het spel ongebruikte bestanden horen wel in het pakket
-!Release/sh2e/etc/message/item_msg_g.mes
-!Release/sh2e/etc/message/memo_msg_g.mes
-!Release/sh2e/etc/message/m_card_msg_g.mes
+# De gebouwde ondertitels (.mes) in "Release (plaats mij in gamefolder)" staan
+# bewust in git, zodat spelers ze direct kunnen downloaden. Na een wijziging
+# in Translation/nl: draai build.bat en commit de nieuwe .mes-bestanden mee.
+
+# tijdelijke bestanden van Python
+__pycache__/
+*.pyc
